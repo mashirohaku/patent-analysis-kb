@@ -140,7 +140,8 @@ def check_item(item: Item) -> None:
 
 def load_all(kb: Path = KB) -> list[Item]:
     """kb/ の全項目を読み、個別の検査と相互参照の検査をする."""
-    items = [parse(p) for p in sorted(kb.glob("*/*.md"))]
+    # 先頭が _ のフォルダ（手元の道具が作る補助フォルダなど）は項目として扱わない
+    items = [parse(p) for p in sorted(kb.glob("*/*.md")) if not p.parent.name.startswith("_")]
     for it in items:
         check_item(it)
     ids: dict[str, Path] = {}

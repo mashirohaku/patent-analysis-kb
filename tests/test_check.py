@@ -107,3 +107,9 @@ def test_index_lists_items(tmp_path: Path) -> None:
     assert "### 分析手法（1 件）" in out
     assert "### 分析（1 件）" in out
     assert "### 経営戦略（1 件）" in out
+
+
+def test_underscore_folder_is_skipped(tmp_path: Path) -> None:
+    write(tmp_path, "分析手法", "a", GOOD.format(id="a", related=""))
+    write(tmp_path, "_tool", "x", "メモ")
+    assert errors(tmp_path) == {"a": []}

@@ -51,7 +51,7 @@ def fix_text(text: str) -> str | None:
 def main() -> int:
     """kb/ の全項目を直し、直せなかったものを表示する."""
     fixed, failed = 0, []
-    for p in sorted((ROOT / "kb").glob("*/*.md")):
+    for p in sorted(q for q in (ROOT / "kb").glob("*/*.md") if not q.parent.name.startswith("_")):
         text = p.read_text(encoding="utf-8")
         new = fix_text(text)
         if new is not None:
