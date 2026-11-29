@@ -86,3 +86,11 @@ uv venv .venv && uv pip install --python .venv/bin/python pyyaml pytest
 - 書籍・論文・報告書の中身は自分の言葉で要約したもので、原文の転載はしていない
 - 図表は載せていない。元の資料は各項目の出典から開ける
 - 顧客の実案件・非公開情報は含めていない
+
+## ライセンス
+
+このリポジトリの文章とスクリプトは [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja) で公開している（本文は [LICENSE](LICENSE)）。出典を示せば、複製・改変・商用での利用ができる。表示の例:
+
+> patent-analysis-kb（https://github.com/muu4649/patent-analysis-kb）、CC BY 4.0
+
+対象はこのリポジトリで書いた要約と整理だけで、出典の資料そのものの権利はそれぞれの作成者にある。
