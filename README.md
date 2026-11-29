@@ -47,7 +47,7 @@
 
 ## 更新のしかた
 
-週 1 回、新しい分析レポート・手法・事例を探して足している。方針は [collect/README.md](collect/README.md)、記録は [CHANGELOG.md](CHANGELOG.md)。
+2026 年 11 月から、週 1 回、新しい分析レポート・手法・事例を探して足していく。方針は [collect/README.md](collect/README.md)、記録は [CHANGELOG.md](CHANGELOG.md)。
 
 項目を足すとき:
 
