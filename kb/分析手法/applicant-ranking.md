@@ -8,7 +8,7 @@ purpose: [経営戦略, 事業開発, 投資・提携]
 level: 入門
 tags: [競合分析, 出願動向, 統計, 可視化]
 origin: 特許分析の基本手法として広く普及（特定の提唱者なし）
-related: [applicant-name-normalization, portfolio-analysis, count-is-not-value, applicant-change, family-double-counting]
+related: [applicant-name-normalization, portfolio-analysis, count-is-not-value, applicant-change, family-double-counting, epo-iea-batteries-2020, jpo-ai-inventions-survey, uspto-inventing-ai-2020, wipo-ai-trends-2019, wipo-genai-landscape-2024, wipo-plr-collection]
 sources:
   - title: The WIPO Patent Analytics Handbook (Paul Oldham, 2022)
     url: https://wipo-analytics.github.io/handbook/
@@ -21,6 +21,7 @@ relations:
   requires: [applicant-name-normalization]
   precedes: [portfolio-analysis]
   limited_by: [count-is-not-value, applicant-change, family-double-counting]
+  demonstrated_by: [epo-iea-batteries-2020, jpo-ai-inventions-survey, uspto-inventing-ai-2020, wipo-ai-trends-2019, wipo-genai-landscape-2024, wipo-plr-collection]
 method:
   questions: [この分野の主要プレイヤーは誰か, 上位の数者に出願が集中しているか, 直近で伸びている新規参入者は誰か, 期間ごとに勢力の交代が起きているか]
   input:

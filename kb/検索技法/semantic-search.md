@@ -8,7 +8,7 @@ purpose: [知財実務, 研究開発, 事業開発]
 level: 応用
 tags: [母集団, テキスト分析, 機械学習, キーワード]
 origin: 文の意味をベクトルにする Sentence-BERT 系の手法を特許に適用（2021 年ごろから研究が増加）
-related: [keyword-design, recall-precision, prior-art-search, embedding-clustering, llm-patent-analysis, noise-reduction]
+related: [keyword-design, recall-precision, prior-art-search, embedding-clustering, llm-patent-analysis, noise-reduction, wipo-genai-landscape-2024]
 sources:
   - title: PatentSBERTa - A Deep NLP based Hybrid Model for Patent Distance and Classification using Augmented SBERT（Bekamiri, Hain, Jurowetzki, 2021）
     url: https://arxiv.org/abs/2103.11933
@@ -23,6 +23,7 @@ updated: 2026-11-29
 relations:
   complements: [keyword-design]
   precedes: [recall-precision]
+  demonstrated_by: [wipo-genai-landscape-2024]
 method:
   questions: [別の言葉で書かれた意味の近い特許はどれか, 式で作った母集団に意味の近い取りこぼしはないか, 検索式に足すべき用語や分類は何か]
   input:

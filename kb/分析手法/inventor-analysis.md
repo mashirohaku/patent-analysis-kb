@@ -8,7 +8,7 @@ purpose: [研究開発, 事業開発, 投資・提携]
 level: 実務
 tags: [可視化, 統計, 研究開発, 提携, データ整備]
 origin: 特許統計・技術経営の分野で広く使われる手法（特定の提唱者はない）
-related: [applicant-name-normalization, co-applicant-network, talent-scouting, applicant-ranking, count-is-not-value]
+related: [applicant-name-normalization, co-applicant-network, talent-scouting, applicant-ranking, count-is-not-value, uspto-inventing-ai-2020]
 sources:
   - title: WIPO Manual on Open Source Patent Analytics（オンライン版）
     url: https://wipo-analytics.github.io/manual/introduction.html
@@ -21,6 +21,7 @@ relations:
   requires: [applicant-name-normalization]
   complements: [co-applicant-network, applicant-ranking]
   limited_by: [count-is-not-value]
+  demonstrated_by: [uspto-inventing-ai-2020]
 method:
   questions: [競合や提携候補のキーパーソンは誰か, 研究開発チームの規模と共同の広がりはどうか, 発明者の移動から技術の移転や引き抜きが読めるか, 大学・研究機関の研究者はどんな特許活動をしているか]
   input:

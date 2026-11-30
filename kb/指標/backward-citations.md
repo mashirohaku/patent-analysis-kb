@@ -8,7 +8,7 @@ purpose: [研究開発, 経営戦略, 知財実務]
 level: 実務
 tags: [引用, 特許分類, 統計]
 origin: 'NBER の引用データ研究（Hall・Jaffe・Trajtenberg、2001）などで整備'
-related: [forward-citations, generality-originality, citation-analysis, citation-search, hall-jaffe-trajtenberg-2001]
+related: [forward-citations, generality-originality, citation-analysis, citation-search, hall-jaffe-trajtenberg-2001, oecd-patent-quality-indicators]
 sources:
   - title: 'NBER Working Paper 8498 "The NBER Patent Citations Data File: Lessons, Insights and Methodological Tools"'
     url: https://www.nber.org/papers/w8498
@@ -19,7 +19,7 @@ next_review: 2027-02-28
 updated: 2026-11-29
 relations:
   precedes: [generality-originality]
-  validated_by: [hall-jaffe-trajtenberg-2001]
+  validated_by: [hall-jaffe-trajtenberg-2001, oecd-patent-quality-indicators]
 method:
   questions: [この特許は何の上に立っているか, 先行技術が厚く積み上がった分野か, 科学研究と近い分野か]
   input:

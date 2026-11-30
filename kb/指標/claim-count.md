@@ -8,7 +8,7 @@ purpose: [知財実務, 経営戦略, 投資・提携]
 level: 入門
 tags: [価値評価, 権利情報, 統計]
 origin: Tong と Davidson（1994）、Lanjouw と Schankerman（2001・2004）が価値の代理として利用。OECD が 2013 年に計算手順を整理
-related: [patent-scope, family-size, backward-citations, forward-citations, count-is-not-value, country-filing-differences]
+related: [patent-scope, family-size, backward-citations, forward-citations, count-is-not-value, country-filing-differences, oecd-patent-quality-indicators]
 sources:
   - title: OECD, Measuring Patent Quality - Indicators of Technological and Economic Value（Squicciarini ほか, 2013）
     url: https://www.oecd.org/en/publications/measuring-patent-quality_5k4522wkw1r8-en.html
@@ -24,6 +24,7 @@ relations:
   alternative_to: [patent-scope]
   complements: [family-size, forward-citations, backward-citations]
   limited_by: [count-is-not-value, country-filing-differences]
+  validated_by: [oecd-patent-quality-indicators]
 method:
   questions: [出願人がその特許をどれだけ重く見ているか, 守りたい技術の側面がどれだけ多いか]
   input:

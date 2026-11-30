@@ -8,7 +8,7 @@ purpose: [経営戦略, 投資・提携, 知財実務]
 level: 実務
 tags: [引用, 価値評価, 統計]
 origin: 'Trajtenberg（1990）らの研究で広まる'
-related: [backward-citations, citation-analysis, count-is-not-value, hall-jaffe-trajtenberg-2001, family-size]
+related: [backward-citations, citation-analysis, count-is-not-value, hall-jaffe-trajtenberg-2001, family-size, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators]
 sources:
   - title: 'NBER Working Paper 8498 "The NBER Patent Citations Data File: Lessons, Insights and Methodological Tools"'
     url: https://www.nber.org/papers/w8498
@@ -23,7 +23,7 @@ updated: 2026-11-29
 relations:
   complements: [family-size]
   limited_by: [count-is-not-value]
-  validated_by: [hall-jaffe-trajtenberg-2001]
+  validated_by: [hall-jaffe-trajtenberg-2001, trajtenberg-1990, harhoff-1999, oecd-patent-quality-indicators]
 method:
   questions: [後続の技術開発の土台になった特許はどれか, 件数では見えない質の差はどこにあるか, 同じ時期の中で目立つ特許はどれか]
   input:

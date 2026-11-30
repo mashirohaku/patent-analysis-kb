@@ -8,7 +8,7 @@ purpose: [経営戦略, 研究開発, 事業開発, 政策]
 level: 入門
 tags: [出願動向, 統計, 新規事業, 研究開発]
 origin: 一般的な成長率の計算（特許統計では WIPO などが年次で公表）
-related: [filing-trend, technology-life-cycle, publication-lag, patents-as-leading-indicator, rta, whitespace-analysis]
+related: [filing-trend, technology-life-cycle, publication-lag, patents-as-leading-indicator, rta, whitespace-analysis, epo-4ir-2020, epo-iea-batteries-2020, epo-plastics-2021, jpo-annual-report, wipo-ai-trends-2019, wipo-world-ip-indicators]
 sources:
   - title: Wikipedia, Compound annual growth rate
     url: https://en.wikipedia.org/wiki/Compound_annual_growth_rate
@@ -23,6 +23,7 @@ updated: 2026-11-29
 relations:
   complements: [filing-trend, technology-life-cycle]
   limited_by: [publication-lag]
+  demonstrated_by: [epo-4ir-2020, epo-iea-batteries-2020, epo-plastics-2021, jpo-annual-report, wipo-ai-trends-2019, wipo-world-ip-indicators]
 method:
   questions: [この分野・出願人の出願はどれだけの速さで増減しているか, 件数は少なくても勢いのある技術はどれか, 分野の伸びは全体の伸びより速いか]
   input:

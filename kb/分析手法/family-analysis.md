@@ -8,7 +8,7 @@ purpose: [経営戦略, 事業開発, 知財実務]
 level: 実務
 tags: [国際出願, 出願動向, 競合分析, 統計]
 origin: 特許統計の標準的な手法（パリ条約優先権・PCT の制度に基づく）
-related: [family-size, patent-family-search, family-double-counting, country-filing-differences, filing-trend, applicant-ranking]
+related: [family-size, patent-family-search, family-double-counting, country-filing-differences, filing-trend, applicant-ranking, epo-plastics-2021]
 sources:
   - title: WIPO PCT FAQ（優先期間・国際公開・国内移行の時期）
     url: https://www.wipo.int/pct/en/faqs/faqs.html
@@ -23,6 +23,7 @@ updated: 2026-11-29
 relations:
   complements: [family-size]
   limited_by: [family-double-counting, country-filing-differences]
+  demonstrated_by: [epo-plastics-2021]
 method:
   questions: [発明の数で比べると出願人の差はどうなるか, 競合はどの国の市場を重視しているか, 海外出願の比率や特定国への出願は増えているか]
   input:

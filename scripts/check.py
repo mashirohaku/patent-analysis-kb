@@ -31,6 +31,7 @@ FOLDER_TYPE: dict[str, str] = {
     "文献": "文献",
     "データソース": "データソース",
     "落とし穴": "落とし穴",
+    "分析ワークフロー": "分析ワークフロー",
 }
 STAGES = ("目的設定", "母集団作成", "前処理", "分析", "解釈", "報告・活用")
 PURPOSES = ("経営戦略", "事業開発", "研究開発", "知財実務", "投資・提携", "政策")
@@ -55,6 +56,8 @@ RELATION_TARGETS: dict[str, tuple[str, ...]] = {
 }
 # method 欄を必須にする type と、その欄の必須キー
 METHOD_TYPES = ("検索技法", "分析手法", "指標")
+STEP_KEYS = ("name", "stage", "uses", "output", "gate")
+STEP_REQUIRED = ("name", "stage", "uses", "output")
 METHOD_KEYS = ("questions", "input", "output", "suitable_for", "unsuitable_for",
                "quality_checks", "human_judgment")
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -135,6 +138,7 @@ def check_item(item: Item) -> None:
         if m.get(key) and not DATE_RE.match(str(m[key])):
             item.errors.append(f"{key} は YYYY-MM-DD で書きます")
     check_method(item)
+    check_steps_shape(item)
     sources = m.get("sources") or []
     if not isinstance(sources, list) or not sources:
         item.errors.append("sources が 1 件もありません")
@@ -194,6 +198,36 @@ def check_method(item: Item) -> None:
             item.errors.append(f"method.{key} は文字列のリストで書きます")
 
 
+def check_steps_shape(item: Item) -> None:
+    """分析ワークフローの steps（工程の並び）の形を確かめる. 使う項目の有無は load_all で見る."""
+    m = item.meta
+    steps = m.get("steps")
+    if steps is None:
+        if m.get("type") == "分析ワークフロー":
+            item.errors.append("steps がありません（分析ワークフローは必須）")
+        return
+    if not isinstance(steps, list) or len(steps) < 2:
+        item.errors.append("steps は 2 工程以上のリストで書きます")
+        return
+    for i, st in enumerate(steps, 1):
+        if not isinstance(st, dict):
+            item.errors.append(f"steps {i} は辞書で書きます")
+            continue
+        for key in st:
+            if key not in STEP_KEYS:
+                item.errors.append(f"steps {i} に使えないキー: {key}")
+        for key in STEP_REQUIRED:
+            if not st.get(key):
+                item.errors.append(f"steps {i} に {key} がありません")
+        if st.get("stage") and st["stage"] not in STAGES:
+            item.errors.append(f"steps {i} の stage に使えない値: {st['stage']}")
+        for key in ("name", "output", "gate"):
+            if key in st and not isinstance(st[key], str):
+                item.errors.append(f"steps {i} の {key} は文字列で書きます")
+        if "uses" in st and not _strings(_as_list(st["uses"])):
+            item.errors.append(f"steps {i} の uses は id のリストで書きます")
+
+
 def check_relations(it: Item, by_id: dict[str, Item]) -> None:
     """relations の種類・先・向きを確かめる. 先は related に入っている項目に限る."""
     rel = it.meta.get("relations")
@@ -243,6 +277,14 @@ def load_all(kb: Path = KB) -> list[Item]:
     by_id = {it.meta["id"]: it for it in items if it.meta.get("id")}
     for it in items:
         check_relations(it, by_id)
+        for i, st in enumerate(_as_list(it.meta.get("steps")), 1):
+            if not isinstance(st, dict):
+                continue
+            for u in _as_list(st.get("uses")):
+                if u not in by_id:
+                    it.errors.append(f"steps {i} の uses の {u} が見つかりません")
+                elif by_id[u].meta.get("type") == "分析ワークフロー":
+                    it.errors.append(f"steps {i} の uses に分析ワークフロー（{u}）は置けません")
     return items
 
 
@@ -258,7 +300,8 @@ def build_index(items: list[Item]) -> str:
         "# 一覧", "",
         f"全 {len(items)} 件（{date.today().isoformat()} 生成。`scripts/check.py --index` で作り直す）", "",
         "- [種類ごと](#種類ごと)", "- [段階ごと](#段階ごと)", "- [目的ごと](#目的ごと)",
-        "- [手法の早見表](#手法の早見表)", "- [関係の逆引き](#関係の逆引き)", "",
+        "- [ワークフローの工程](#ワークフローの工程)", "- [手法の早見表](#手法の早見表)",
+        "- [関係の逆引き](#関係の逆引き)", "",
         "## 種類ごと", "",
     ]
     for folder, typ in FOLDER_TYPE.items():
@@ -289,9 +332,32 @@ def build_index(items: list[Item]) -> str:
             lines += [f"### {v}（{len(group)} 件）", ""]
             lines += [f"- {it.meta.get('type', '')}: {_link(it)}" for it in group]
             lines.append("")
+    lines += _workflow_steps(items)
     lines += _method_table(items)
     lines += _reverse_relations(items)
     return "\n".join(lines)
+
+
+def _workflow_steps(items: list[Item]) -> list[str]:
+    """分析ワークフローごとに、工程・使う項目・できあがるもの・進むかの判断を並べる."""
+    by_id = {it.meta.get("id"): it for it in items}
+    flows = sorted((it for it in items if it.meta.get("type") == "分析ワークフロー"),
+                   key=lambda x: str(x.meta.get("title", "")))
+    if not flows:
+        return []
+    lines = ["## ワークフローの工程", "",
+             "目的ごとに、どの段階でどの項目を使い、何ができあがれば次へ進むか。", ""]
+    for it in flows:
+        lines += [f"### {_link(it)}", ""]
+        for i, st in enumerate(_as_list(it.meta.get("steps")), 1):
+            if not isinstance(st, dict):
+                continue
+            uses = "、".join(_link(by_id[u]) for u in _as_list(st.get("uses")) if u in by_id)
+            lines.append(f"{i}. **{st.get('stage', '')}**: {st.get('name', '')}（使う: {uses}）→ {st.get('output', '')}")
+            if st.get("gate"):
+                lines.append(f"   - 進む条件: {st['gate']}")
+        lines.append("")
+    return lines
 
 
 def _cell(values: Any) -> str:
@@ -345,6 +411,21 @@ def _reverse_relations(items: list[Item]) -> list[str]:
                 continue
             srcs = "、".join(_link(s) for s in sorted(back[t], key=lambda x: str(x.meta.get("title", ""))))
             lines.append(f"- {_link(by_id[t])} ← {srcs}")
+        lines.append("")
+    used: dict[str, list[Item]] = {}
+    for it in items:
+        if it.meta.get("type") != "分析ワークフロー":
+            continue
+        for st in _as_list(it.meta.get("steps")):
+            if isinstance(st, dict):
+                for u in _as_list(st.get("uses")):
+                    if it not in used.setdefault(u, []):
+                        used[u].append(it)
+    if used:
+        lines += ["### この項目を使うワークフロー（steps）", ""]
+        for u in sorted(used, key=lambda x: str(by_id[x].meta.get("title", "")) if x in by_id else x):
+            if u in by_id:
+                lines.append(f"- {_link(by_id[u])} ← " + "、".join(_link(w) for w in used[u]))
         lines.append("")
     return lines
 

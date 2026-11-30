@@ -8,7 +8,7 @@ purpose: [経営戦略, 研究開発, 政策]
 level: 入門
 tags: [出願動向, 統計, 可視化, 競合分析]
 origin: 特許統計の基本手法。各国特許庁・EPO・特許庁の技術動向調査が標準的に採用
-related: [patent-map, technology-life-cycle, growth-rate, publication-lag, family-double-counting, applicant-ranking]
+related: [patent-map, technology-life-cycle, growth-rate, publication-lag, family-double-counting, applicant-ranking, epo-iea-batteries-2020, epo-quantum-2023, jpo-ai-inventions-survey, jpo-tech-trend-surveys, uspto-inventing-ai-2020, wipo-ai-trends-2019, wipo-genai-landscape-2024, wipo-plr-collection]
 sources:
   - title: MONOist 競合他社の戦略を読み解くパテントマップ（知財マネジメントの基礎知識 5）
     url: https://monoist.itmedia.co.jp/mn/spv/1006/04/news101_3.html
@@ -27,6 +27,7 @@ relations:
   precedes: [patent-map, technology-life-cycle]
   complements: [growth-rate]
   limited_by: [publication-lag, family-double-counting]
+  demonstrated_by: [epo-iea-batteries-2020, epo-quantum-2023, jpo-ai-inventions-survey, jpo-tech-trend-surveys, uspto-inventing-ai-2020, wipo-ai-trends-2019, wipo-genai-landscape-2024, wipo-plr-collection]
 method:
   questions: [分野の出願は伸びているか横ばいか減っているか, 業界は新しい技術分野にどれだけ力を入れ始めたか, 競合の出願は特定の年から増えたか止まったか]
   input:

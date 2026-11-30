@@ -8,7 +8,7 @@ purpose: [研究開発, 事業開発, 経営戦略]
 level: 実務
 tags: [可視化, 特許分類, テキスト分析, 新規事業]
 origin: 日本の特許マップ実務で普及（技術課題と解決手段を軸にした内容解析型のマップ）。軸を二つ選んで升目で考える手順は一般的なマトリックス法
-related: [patent-map, whitespace-analysis, claim-analysis, llm-patent-analysis, keyword-bias, filing-trend]
+related: [patent-map, whitespace-analysis, claim-analysis, llm-patent-analysis, keyword-bias, filing-trend, jpo-tech-trend-surveys]
 sources:
   - title: MONOist 競合他社の戦略を読み解くパテントマップ（知財マネジメントの基礎知識 5）
     url: https://monoist.itmedia.co.jp/mn/spv/1006/04/news101_3.html
@@ -26,6 +26,7 @@ updated: 2026-11-29
 relations:
   complements: [patent-map, claim-analysis, llm-patent-analysis]
   precedes: [whitespace-analysis]
+  demonstrated_by: [jpo-tech-trend-surveys]
 method:
   questions: [競合はどの課題にどの手段で取り組んでいるか, 各社が集まる升目と手つかずの升目はどこか, 自社の特許はどの課題と手段に偏っているか]
   input:

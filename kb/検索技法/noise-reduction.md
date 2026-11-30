@@ -8,7 +8,7 @@ purpose: [知財実務, 経営戦略, 研究開発]
 level: 実務
 tags: [母集団, 品質管理, キーワード, 特許分類]
 origin: 検索実務で広く使われる作業（特定の提唱者はいない）
-related: [recall-precision, keyword-design, classification-keyword-combination, applicant-name-normalization, keyword-bias]
+related: [recall-precision, keyword-design, classification-keyword-combination, applicant-name-normalization, keyword-bias, jpo-tech-trend-surveys]
 sources:
   - title: Wikipedia "Precision and recall"
     url: https://en.wikipedia.org/wiki/Precision_and_recall
@@ -20,6 +20,7 @@ updated: 2026-11-29
 relations:
   complements: [recall-precision, applicant-name-normalization]
   limited_by: [keyword-bias]
+  demonstrated_by: [jpo-tech-trend-surveys]
 method:
   questions: [母集団にどれだけノイズが混ざっているか, ノイズは何が原因で混ざったか, 除外条件が当たりの文献まで削っていないか]
   input:

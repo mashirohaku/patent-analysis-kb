@@ -8,7 +8,7 @@ purpose: [経営戦略, 研究開発, 政策]
 level: 実務
 tags: [出願動向, 可視化, 研究開発, 政策, 統計]
 origin: 特許庁「特許出願技術動向調査」（毎年度テーマを選んで公表）
-related: [filing-trend, technology-life-cycle, wipo-plr-collection, jpo-tech-trend-surveys, rd-theme-selection, population-determines-conclusion]
+related: [filing-trend, technology-life-cycle, wipo-plr-collection, jpo-tech-trend-surveys, rd-theme-selection, population-determines-conclusion, jpo-ai-inventions-survey, wipo-plr-guidelines]
 sources:
   - title: 特許庁 特許出願技術動向調査（調査の概要と報告書一覧）
     url: https://www.jpo.go.jp/resources/report/gidou-houkoku/tokkyo/index.html
@@ -20,6 +20,9 @@ verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  demonstrated_by: [jpo-ai-inventions-survey, jpo-tech-trend-surveys]
+  validated_by: [wipo-plr-guidelines]
 ---
 # 技術動向調査
 

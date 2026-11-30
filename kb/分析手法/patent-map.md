@@ -8,7 +8,7 @@ purpose: [経営戦略, 研究開発, 知財実務]
 level: 入門
 tags: [可視化, 出願動向, 競合分析]
 origin: 日本の特許庁・日本弁理士会が整備・普及（類型は日本弁理士会の資料で整理）
-related: [filing-trend, problem-solution-matrix, technology-life-cycle, applicant-ranking, portfolio-analysis, co-applicant-network]
+related: [filing-trend, problem-solution-matrix, technology-life-cycle, applicant-ranking, portfolio-analysis, co-applicant-network, nabtesco-ipl]
 sources:
   - title: 日本弁理士会 パテントマップの類型と特性（第三版、2026 年 1 月）
     url: https://www.jpaa.or.jp/cms/wp-content/uploads/2026/02/patentmap_03.pdf
@@ -25,6 +25,7 @@ next_review: 2027-02-28
 updated: 2026-11-29
 relations:
   complements: [filing-trend, problem-solution-matrix, technology-life-cycle, applicant-ranking, portfolio-analysis]
+  demonstrated_by: [nabtesco-ipl]
 method:
   questions: [誰がどの技術に出願しているか, 混んでいる領域と空いている領域はどこか, 競合の出願は増えているか減っているか]
   input:

@@ -179,3 +179,47 @@ def test_index_has_method_table_and_reverse(tmp_path: Path) -> None:
     out = check.build_index(check.load_all(tmp_path))
     assert "| 何が多いか | 権利範囲の判断 |" in out
     assert "(kb/落とし穴/p.md) ← [テスト](kb/分析手法/a.md)" in out
+
+
+FLOW_STEPS = """steps:
+  - name: 目的を決める
+    stage: 目的設定
+    uses: [a]
+    output: 1 文
+    gate: 書ければ進む
+  - name: 分析する
+    stage: {stage}
+    uses: [{use}]
+    output: 表
+"""
+
+
+def flow(stage: str = "分析", use: str = "a") -> str:
+    """テスト用の分析ワークフロー."""
+    text = GOOD.format(id="w", related="a").replace("type: 分析手法", "type: 分析ワークフロー")
+    head, rest = text.split("method:", 1)
+    return head + FLOW_STEPS.format(stage=stage, use=use) + "---" + rest.split("---", 1)[1]
+
+
+def test_workflow_steps_pass_and_index(tmp_path: Path) -> None:
+    write(tmp_path, "分析手法", "a", GOOD.format(id="a", related=""))
+    write(tmp_path, "分析ワークフロー", "w", flow())
+    assert errors(tmp_path) == {"a": [], "w": []}
+    out = check.build_index(check.load_all(tmp_path))
+    assert "## ワークフローの工程" in out
+    assert "   - 進む条件: 書ければ進む" in out
+    assert "(kb/分析手法/a.md) ← [テスト](kb/分析ワークフロー/w.md)" in out
+
+
+def test_workflow_steps_are_checked(tmp_path: Path) -> None:
+    write(tmp_path, "分析手法", "a", GOOD.format(id="a", related=""))
+    write(tmp_path, "分析ワークフロー", "w", flow(stage="探索", use="nope"))
+    errs = errors(tmp_path)["w"]
+    assert any("stage に使えない値: 探索" in e for e in errs)
+    assert any("uses の nope が見つかりません" in e for e in errs)
+
+
+def test_workflow_needs_steps(tmp_path: Path) -> None:
+    text = GOOD.format(id="w", related="").replace("type: 分析手法", "type: 分析ワークフロー")
+    write(tmp_path, "分析ワークフロー", "w", text)
+    assert any("steps がありません" in e for e in errors(tmp_path)["w"])

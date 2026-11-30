@@ -8,7 +8,7 @@ purpose: [知財実務, 研究開発]
 level: 実務
 tags: [特許分類, 母集団]
 origin: 日本の特許庁
-related: [ipc, cpc, classification-keyword-combination, keyword-design, classification-revision]
+related: [ipc, cpc, classification-keyword-combination, keyword-design, classification-revision, jpo-ai-inventions-survey]
 sources:
   - title: 国立国会図書館 リサーチ・ナビ（FI・F ターム）
     url: https://ndlsearch.ndl.go.jp/rnavi/stm/post_398
@@ -21,6 +21,7 @@ relations:
   alternative_to: [ipc, cpc]
   complements: [keyword-design]
   limited_by: [classification-revision]
+  demonstrated_by: [jpo-ai-inventions-survey]
 method:
   questions: [日本の公報だけで精度の高い母集団をどう作るか, 同じ技術を目的・用途・材料などの別の切り口で拾えるか]
   input:

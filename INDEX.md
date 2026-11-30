@@ -1,10 +1,11 @@
 # 一覧
 
-全 136 件（2026-11-30 生成。`scripts/check.py --index` で作り直す）
+全 147 件（2026-11-30 生成。`scripts/check.py --index` で作り直す）
 
 - [種類ごと](#種類ごと)
 - [段階ごと](#段階ごと)
 - [目的ごと](#目的ごと)
+- [ワークフローの工程](#ワークフローの工程)
 - [手法の早見表](#手法の早見表)
 - [関係の逆引き](#関係の逆引き)
 
@@ -57,7 +58,7 @@
 | [概念検索・セマンティック検索](kb/検索技法/semantic-search.md) | 母集団作成・分析 | 知財実務・研究開発・事業開発 | 応用 | 一部未検証 |
 | [近傍演算とトランケーション](kb/検索技法/proximity-operators.md) | 母集団作成 | 知財実務・研究開発 | 実務 | 一部未検証 |
 
-### 分析手法（19 件）
+### 分析手法（24 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -66,20 +67,25 @@
 | [トピックモデル](kb/分析手法/topic-modeling.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 応用 | 確認済み |
 | [パテントマップ](kb/分析手法/patent-map.md) | 分析・報告・活用 | 経営戦略・研究開発・知財実務 | 入門 | 一部未検証 |
 | [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md) | 前処理・分析・解釈 | 経営戦略・事業開発・知財実務 | 実務 | 一部未検証 |
+| [ファミリー単位への集約](kb/分析手法/family-aggregation.md) | 前処理 | 経営戦略・研究開発・知財実務・政策 | 実務 | 確認済み |
 | [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 実務 | 一部未検証 |
 | [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md) | 分析・解釈・報告・活用 | 経営戦略・事業開発・知財実務 | 実務 | 一部未検証 |
 | [主経路分析](kb/分析手法/main-path-analysis.md) | 分析・解釈 | 研究開発・経営戦略・政策 | 応用 | 一部未検証 |
 | [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md) | 分析・解釈 | 事業開発・投資・提携・研究開発・政策 | 応用 | 一部未検証 |
 | [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md) | 分析・解釈 | 経営戦略・事業開発・投資・提携 | 入門 | 一部未検証 |
 | [出願件数の推移分析](kb/分析手法/filing-trend.md) | 分析・解釈 | 経営戦略・研究開発・政策 | 入門 | 一部未検証 |
+| [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md) | 前処理・解釈 | 知財実務・経営戦略・研究開発・事業開発 | 応用 | 一部未検証 |
 | [審査経過の分析](kb/分析手法/prosecution-history-analysis.md) | 分析・解釈 | 知財実務・投資・提携・事業開発 | 応用 | 一部未検証 |
 | [引用分析](kb/分析手法/citation-analysis.md) | 分析・解釈 | 研究開発・事業開発・投資・提携 | 応用 | 一部未検証 |
 | [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md) | 分析・解釈 | 経営戦略・研究開発・事業開発 | 実務 | 一部未検証 |
 | [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 応用 | 一部未検証 |
 | [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 応用 | 確認済み |
+| [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md) | 前処理 | 経営戦略・研究開発・知財実務・事業開発 | 実務 | 確認済み |
+| [独自分類の設計と付与](kb/分析手法/custom-classification.md) | 前処理・分析 | 経営戦略・研究開発・事業開発・知財実務 | 実務 | 一部未検証 |
 | [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md) | 前処理・分析 | 知財実務・研究開発・事業開発 | 応用 | 一部未検証 |
 | [発明者分析](kb/分析手法/inventor-analysis.md) | 前処理・分析・解釈 | 研究開発・事業開発・投資・提携 | 実務 | 一部未検証 |
 | [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 実務 | 一部未検証 |
+| [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md) | 前処理・分析 | 経営戦略・研究開発・政策・知財実務 | 入門 | 確認済み |
 
 ### 指標（12 件）
 
@@ -201,9 +207,20 @@
 | [結論ありきの分析](kb/落とし穴/confirmation-bias.md) | 目的設定・分析・解釈 | 経営戦略・事業開発・投資・提携 | 入門 | 確認済み |
 | [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) | 母集団作成・前処理・分析 | 経営戦略・投資・提携・知財実務 | 実務 | 一部未検証 |
 
+### 分析ワークフロー（6 件）
+
+| 名前 | 段階 | 目的 | レベル | 確認 |
+|---|---|---|---|---|
+| [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 投資・提携・経営戦略・知財実務 | 応用 | 確認済み |
+| [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 研究開発・経営戦略・政策 | 実務 | 確認済み |
+| [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 事業開発・研究開発・経営戦略 | 実務 | 確認済み |
+| [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 投資・提携・事業開発・研究開発 | 実務 | 確認済み |
+| [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 研究開発・経営戦略・事業開発 | 実務 | 確認済み |
+| [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md) | 目的設定・母集団作成・前処理・分析・解釈・報告・活用 | 経営戦略・事業開発・研究開発 | 実務 | 確認済み |
+
 ## 段階ごと
 
-### 目的設定（26 件）
+### 目的設定（32 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)
@@ -231,8 +248,14 @@
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 母集団作成（48 件）
+### 母集団作成（54 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [母集団が結論を決める](kb/考え方/population-determines-conclusion.md)
@@ -282,16 +305,27 @@
 - 落とし穴: [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md)
 - 落とし穴: [分類の改訂](kb/落とし穴/classification-revision.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 前処理（17 件）
+### 前処理（28 件）
 
 - 調査の種類: [パテントファミリー調査](kb/調査の種類/patent-family-search.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
 - 検索技法: [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)
 - 分析手法: [テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)
 - 分析手法: [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)
+- 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
+- 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 文献: [NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）](kb/文献/hall-jaffe-trajtenberg-2001.md)
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
@@ -302,8 +336,14 @@
 - 落とし穴: [分類の改訂](kb/落とし穴/classification-revision.md)
 - 落とし穴: [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 分析（95 件）
+### 分析（103 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -328,9 +368,11 @@
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
@@ -400,8 +442,14 @@
 - 落とし穴: [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 解釈（86 件）
+### 解釈（93 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -427,6 +475,7 @@
 - 分析手法: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)
 - 分析手法: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)
 - 分析手法: [出願件数の推移分析](kb/分析手法/filing-trend.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)
 - 分析手法: [引用分析](kb/分析手法/citation-analysis.md)
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
@@ -489,8 +538,14 @@
 - 落とし穴: [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md)
 - 落とし穴: [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 報告・活用（47 件）
+### 報告・活用（53 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -539,10 +594,16 @@
 - 落とし穴: [件数は価値ではない](kb/落とし穴/count-is-not-value.md)
 - 落とし穴: [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md)
 - 落とし穴: [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
 ## 目的ごと
 
-### 経営戦略（103 件）
+### 経営戦略（113 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -570,15 +631,20 @@
 - 分析手法: [トピックモデル](kb/分析手法/topic-modeling.md)
 - 分析手法: [パテントマップ](kb/分析手法/patent-map.md)
 - 分析手法: [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)
+- 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
 - 分析手法: [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)
 - 分析手法: [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)
 - 分析手法: [主経路分析](kb/分析手法/main-path-analysis.md)
 - 分析手法: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)
 - 分析手法: [出願件数の推移分析](kb/分析手法/filing-trend.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
+- 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
@@ -647,8 +713,13 @@
 - 落とし穴: [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 事業開発（63 件）
+### 事業開発（70 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -676,11 +747,14 @@
 - 分析手法: [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)
 - 分析手法: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)
 - 分析手法: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)
 - 分析手法: [引用分析](kb/分析手法/citation-analysis.md)
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
+- 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
@@ -713,8 +787,12 @@
 - データソース: [グローバル・ドシエ](kb/データソース/global-dossier.md)
 - 落とし穴: [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 研究開発（86 件）
+### 研究開発（96 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -742,17 +820,22 @@
 - 分析手法: [テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)
 - 分析手法: [トピックモデル](kb/分析手法/topic-modeling.md)
 - 分析手法: [パテントマップ](kb/分析手法/patent-map.md)
+- 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
 - 分析手法: [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)
 - 分析手法: [主経路分析](kb/分析手法/main-path-analysis.md)
 - 分析手法: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)
 - 分析手法: [出願件数の推移分析](kb/分析手法/filing-trend.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [引用分析](kb/分析手法/citation-analysis.md)
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
+- 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
 - 指標: [引用数・後方引用](kb/指標/backward-citations.md)
@@ -802,8 +885,13 @@
 - 落とし穴: [分類の改訂](kb/落とし穴/classification-revision.md)
 - 落とし穴: [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md)
 - 落とし穴: [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- 分析ワークフロー: [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 知財実務（71 件）
+### 知財実務（77 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -836,9 +924,14 @@
 - 分析手法: [クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)
 - 分析手法: [パテントマップ](kb/分析手法/patent-map.md)
 - 分析手法: [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)
+- 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
 - 分析手法: [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)
+- 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)
+- 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [ファミリーサイズ](kb/指標/family-size.md)
 - 指標: [引用数・後方引用](kb/指標/backward-citations.md)
 - 指標: [権利維持年数と維持率](kb/指標/patent-renewal.md)
@@ -876,8 +969,9 @@
 - 落とし穴: [分類の改訂](kb/落とし穴/classification-revision.md)
 - 落とし穴: [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 
-### 投資・提携（42 件）
+### 投資・提携（44 件）
 
 - 考え方: [先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md)
 - 考え方: [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)
@@ -921,13 +1015,17 @@
 - 落とし穴: [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
+- 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 
-### 政策（37 件）
+### 政策（40 件）
 
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
+- 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
 - 分析手法: [主経路分析](kb/分析手法/main-path-analysis.md)
 - 分析手法: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)
 - 分析手法: [出願件数の推移分析](kb/分析手法/filing-trend.md)
+- 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - 指標: [一般性指数と独創性指数](kb/指標/generality-originality.md)
 - 指標: [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
 - 指標: [集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
@@ -961,6 +1059,86 @@
 - データソース: [The Lens](kb/データソース/lens-org.md)
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - 落とし穴: [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md)
+- 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+
+## ワークフローの工程
+
+目的ごとに、どの段階でどの項目を使い、何ができあがれば次へ進むか。
+
+### [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+
+1. **目的設定**: 取引の型と重要な前提条件を確かめ、調べる範囲を決める（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)）→ 取引の型（出資・提携・買収）、重要な前提条件、調べる事業・製品と期限、特許情報で答える部分と開示資料・専門家に回す部分の分担
+   - 進む条件: 重要な前提条件（例 中核技術が特許で守られていること）が具体的な文で書け、期限と費用の中で調べる範囲が依頼者と合意できている
+2. **母集団作成**: 対象会社の特許を名義・発明者・技術から洗い出す（使う: [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[パテントファミリー調査](kb/調査の種類/patent-family-search.md)、[分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)）→ 対象会社グループ名義の特許一覧（ファミリー単位、発明者名と技術分類で補ったもの）
+3. **前処理**: 権利の状態・残り期間・帰属をそろえる（使う: [権利状況調査](kb/調査の種類/legal-status-search.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)）→ 番号・状態（登録・係属・消滅）・満了見込み・出願国・現在の権利者の表
+4. **分析**: 中核技術と請求項を対応させ、権利の強さを見る（使う: [クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)、[審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[被引用数](kb/指標/forward-citations.md)）→ 中核技術×請求項の対応表と、権利の広さ・審査経過・被引用の所見
+5. **分析**: 競合・自社との重なりと補い合いを見る（使う: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)、[侵害予防調査（FTO 調査）](kb/調査の種類/fto-search.md)）→ 対象会社・競合・自社の技術別の比較表と、抵触の疑いがある他社特許の候補
+6. **解釈**: 発見事項をリストにし、前提条件への影響を評価する（使う: [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)）→ 発見事項ごとのリスクの高・中・低、対応策の案、公開情報で確認できなかった事項
+   - 進む条件: 各発見事項がどの前提条件に効くかを説明でき、公開情報で確かめた範囲と確かめられなかった範囲が分けてある。足りなければ追加の開示を求め、洗い出しから中核技術の確認までの工程に戻る
+7. **報告・活用**: 報告し、開示の要請と契約での手当てにつなぐ（使う: [検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[M&A・投資の知財デューデリジェンス](kb/ユースケース/ma-due-diligence.md)）→ 要約つきの報告書（確認できた事項・できなかった事項、追加で開示を求める資料、契約で手当てする点）と調査の記録
+
+### [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+
+1. **目的設定**: 誰が何を決めるために動向を知りたいかを決め、問い・範囲・対象外を書く（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[技術動向調査](kb/調査の種類/technology-trend-survey.md)、[仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)）→ 依頼の 1 枚（決める人、問い、技術の範囲と対象外、対象国、期間、数える単位、併せて見る特許以外の情報）
+   - 進む条件: 依頼者と問い・範囲・対象外・数える単位を文書で合意できた。合意できなければ母集団づくりに進まない
+2. **母集団作成**: 分類とキーワードで母集団をつくり、漏れとノイズを抜き取りで測る（使う: [分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)、[キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[再現率と適合率](kb/検索技法/recall-precision.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)）→ 検索式の記録と、精査した母集団
+   - 進む条件: 既知の当たり文献が入っており、抜き取りで測った漏れとノイズが目的に照らして許せる水準にある。足りなければ式を直す
+3. **前処理**: ファミリーにまとめ、出願人をそろえ、集計に使う年を決める（使う: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)、[書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)）→ 1 発明 1 行にまとめ、出願人の名寄せと年の基準を決めたデータ表
+4. **前処理**: 技術区分の枠を決めて各文献に付け、付け方の精度を確かめる（使う: [独自分類の設計と付与](kb/分析手法/custom-classification.md)、[分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)）→ 技術区分の定義表と、区分を付けたデータ表
+5. **分析**: 年次推移・成熟度・国・出願人・区分を集計して動きを描く（使う: [出願件数の推移分析](kb/分析手法/filing-trend.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)）→ 年次推移、成熟度マップ、国別・出願人別・区分別の表と図
+6. **解釈**: 論文・市場・企業発表と並べ、事実から示唆へ持ち上げる（使う: [非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md)、[先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)、[マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)）→ 示唆ごとに、特許の根拠・特許以外の裏付け・仮説のままの部分を分けた表
+   - 進む条件: どの示唆にも根拠の図表があり、特許以外の裏付けが無いものは仮説と明記した。母集団を少し広げても結論が保たれる。保たれなければ母集団づくりに戻る
+7. **報告・活用**: 結論・方法・限界を報告し、同じ式で定点観測に引き継ぐ（使う: [パテントマップ](kb/分析手法/patent-map.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[SDI・定期監視](kb/調査の種類/sdi-monitoring.md)）→ 要約、方法と限界の節、付録の検索式、定期監視に登録する式
+
+### [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+
+1. **目的設定**: 決める内容を合意し、技術を機能と効果の言葉で棚卸しする（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)）→ 決める人・決める内容・期限の 1 枚と、技術要素を機能と効果の言葉で書いた一覧
+   - 進む条件: 何を決めるために用途を探すか（試作する用途を選ぶ、共同研究先に打診する など）が依頼者と合意でき、技術要素が製品名でなく機能と効果の言葉で書けている
+2. **母集団作成**: 機能の言葉で、分野を限らずに母集団を作る（使う: [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[概念検索・セマンティック検索](kb/検索技法/semantic-search.md)、[分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)）→ 技術要素ごとの検索式と母集団、検索の記録
+3. **前処理**: 母集団の混入を除き、出願人をそろえる（使う: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[再現率と適合率](kb/検索技法/recall-precision.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)）→ 精査済みの母集団と、除いた条件・前後の件数の記録
+4. **分析**: 用途の候補に分ける（使う: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)、[文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)）→ 用途（使われる製品・分野）×課題の表と、分類の共起から見た隣接分野の一覧
+5. **分析**: 候補ごとの混み具合と空きを並べる（使う: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)）→ 候補ごとの件数・伸び・主な出願人・空白の一覧
+6. **解釈**: 特許以外の情報で需要と参入の余地を確かめる（使う: [非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)、[侵害予防調査（FTO 調査）](kb/調査の種類/fto-search.md)）→ 候補 3〜5 件の評価表（解決する課題、既存の方式、需要の根拠、参入の余地、他社の権利）
+   - 進む条件: 残した候補それぞれに、特許以外の需要の根拠が 1 つ以上あり、件数が少ない理由（未開拓か、需要が無いか）を説明できる。できなければ用途の分け方の工程か母集団作成に戻る
+7. **報告・活用**: 候補を絞って報告し、次の一手を決める（使う: [パテントマップ](kb/分析手法/patent-map.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)、[提携先・共同研究先の探索](kb/ユースケース/partner-search.md)）→ 用途候補の一覧表と分布図、候補ごとの次の一手（試作、共同研究先への打診、侵害予防調査）
+
+### [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+
+1. **目的設定**: 足りない機能と、相手との関わり方を決める（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md)）→ 足りない機能の記述、関わり方（技術導入・共同研究・出資）、相手の条件（外す相手、国、組織の種類）
+   - 進む条件: 欲しい機能が製品名でなく機能の言葉で書け、関わり方と外す相手（直接の競合を外すか など）が依頼者と合意できている
+2. **母集団作成**: 欲しい機能を持つ特許の母集団を作る（使う: [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)、[引用と被引用をたどる検索](kb/検索技法/citation-search.md)）→ 母集団と検索の記録
+3. **前処理**: 出願人を名寄せし、現在の権利者をそろえる（使う: [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)）→ 出願時の名義と現在の権利者を分けた名寄せの対応表
+4. **分析**: 候補の組織を挙げる（使う: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[顕示技術優位（RTA）](kb/指標/rta.md)）→ 候補一覧（件数、直近の伸び、その技術への特化の度合い）
+5. **分析**: 既存の提携と人のつながりを見る（使う: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[引用分析](kb/分析手法/citation-analysis.md)）→ 候補ごとの共同出願の相手、中心の発明者の所属、引用でつながる組織
+6. **解釈**: 競合か補完か、組める相手かを判断する（使う: [クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)、[権利状況調査](kb/調査の種類/legal-status-search.md)、[特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)）→ 候補ごとの評価（補完の度合い、競合の度合い、既存の提携、権利の状態、事業の実態）
+   - 進む条件: 上位の候補それぞれについて、自社と競合か補完かを請求項と事業の情報で説明でき、既存の提携の有無を確かめてある。できなければ候補を挙げる工程に戻り、候補を入れ替える
+7. **報告・活用**: 候補を絞り、打診の順番と関わり方を報告する（使う: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)、[大学・研究機関の技術移転](kb/ユースケース/university-tech-transfer.md)）→ 候補 5〜10 件の一覧（強い技術、直近の動き、競合か補完か、推奨する関わり方）と打診の順番
+
+### [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+
+1. **目的設定**: 判断の選択肢を確かめ、候補テーマと評価の軸、落とす条件を決める（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)）→ 候補テーマ 3〜10 件、評価の軸（勢い・混み具合・空白・権利の壁・自社の強み）、判断の選択肢（自社で開発・共同・技術の取得・見送り）、テーマを落とす条件の 1 枚
+   - 進む条件: 評価の軸とテーマを落とす条件を分析の前に書き、依頼者と合意した。合意できなければ進まない
+2. **母集団作成**: テーマごとに同じ基準で母集団をつくり、境界を記録する（使う: [分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)、[キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[再現率と適合率](kb/検索技法/recall-precision.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)）→ テーマごとの検索式と母集団、テーマの境界（含めるもの・含めないもの）の記録
+   - 進む条件: すべてのテーマで国・期間・数える単位をそろえ、既知の当たり文献が入ることを確かめた
+3. **前処理**: ファミリーにまとめ、課題と解決手段の区分を付けて精度を確かめる（使う: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)）→ 1 発明 1 行のデータ表と、課題・解決手段の区分の定義と付与結果
+4. **分析**: テーマごとの勢いと混み具合を測る（使う: [出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)）→ テーマ別の段階の判定、出願人数、上位への集中度の表
+5. **分析**: 課題×解決手段の空白と、自社と他社の厚みを探す（使う: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)、[ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)、[ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)）→ 空白の候補に印を付けた課題×解決手段の表、自社と他社の厚みの比較
+6. **解釈**: 空白の理由と権利の壁を確かめ、テーマごとに評価する（使う: [非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md)、[非特許文献調査](kb/調査の種類/non-patent-literature-search.md)、[権利状況調査](kb/調査の種類/legal-status-search.md)、[クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)）→ テーマ×評価軸の判定表（判定・根拠・根拠の強さ・残る懸念）
+   - 進む条件: 空白の候補ごとに、理由（未開拓・技術的に成り立たない・別の言葉で出願・秘匿・未公開）を特許以外の情報か公報の精読で確かめた。確かめられない空白は仮説と書いた。軸の切り方を変えると空白が消えるなら工程 5 に戻る
+7. **報告・活用**: 推奨の順位と次に要る調査を報告し、選んだテーマを監視する（使う: [SDI・定期監視](kb/調査の種類/sdi-monitoring.md)、[侵害予防調査（FTO 調査）](kb/調査の種類/fto-search.md)）→ 推奨の順位と理由、着手前に要る侵害予防調査の範囲、選んだテーマの監視の式
+
+### [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+
+1. **目的設定**: 決める人と判断の選択肢を確かめ、比べる相手・技術範囲・仮説を決める（使う: [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md)、[仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)）→ 比べる 3〜10 社、技術範囲、判断の選択肢、確かめる仮説と「どうなれば誤りか」の 1 枚
+   - 進む条件: 判断の選択肢と比べる相手（グループ会社を含めるか）が決まり、仮説ごとに反証の条件を書いた。決まらなければ進まない
+2. **母集団作成**: 技術範囲の母集団をつくり、そこから競合の出願群を切り出す（使う: [分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md)、[キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)）→ 技術範囲の母集団と、各社の出願群、検索式の記録
+3. **前処理**: 出願人をグループ単位にそろえ、ファミリーにまとめる（使う: [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)、[権利状況調査](kb/調査の種類/legal-status-search.md)）→ 名寄せの対応表（出願時の名義と現在の権利者を分ける）と、ファミリー単位のデータ表
+   - 進む条件: 上位の各社の名寄せを人手で確かめ、合併・買収・譲渡の扱いを記録した
+4. **分析**: 規模・伸び・得意分野・出願先の国を同じ物差しで比べる（使う: [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[顕示技術優位（RTA）](kb/指標/rta.md)、[ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)）→ 社別の推移、社×技術分野の表（件数と RTA）、バブルチャート、出願先の国の比較
+5. **分析**: 連携・発明者・主要特許の中身から、動き方を読む（使う: [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[被引用数](kb/指標/forward-citations.md)、[クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)）→ 連携先と発明者チームの変化、各社の主要特許の一覧（権利者・発明者・年・満了・被引用・区分・請求項の要約）
+6. **解釈**: 製品・投資・提携の発表と突き合わせ、各社の技術戦略を読む（使う: [非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md)、[特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)、[So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)、[定量分析と定性分析の組み合わせ](kb/考え方/quantitative-qualitative.md)）→ 社ごとの読み（注力・参入・撤退・提携）と、根拠の強さ（特許のみ／特許以外でも確認／仮説）
+   - 進む条件: 各社の読みに特許の根拠と特許以外の根拠がそろうか、そろわないものは仮説と明記した。仮説に反する事実も探した。崩れたら工程 1 の仮説に戻る
+7. **報告・活用**: 自社の打ち手として報告し、競合の新しい出願の監視に移す（使う: [SDI・定期監視](kb/調査の種類/sdi-monitoring.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)）→ 結論の 1 枚、社別の打ち手、方法と限界の節、監視に登録する式
 
 ## 手法の早見表
 
@@ -992,20 +1170,25 @@
 | [トピックモデル](kb/分析手法/topic-modeling.md) | 母集団にはどんな技術テーマがどの程度含まれているか／どの話題の出願が伸びているか／分類コードの粒度に合わない新領域の中身は何か | 技術の定義や最終的な分類／割り当て方の約束に依らない 1 件 1 テーマの件数 |
 | [パテントマップ](kb/分析手法/patent-map.md) | 誰がどの技術に出願しているか／混んでいる領域と空いている領域はどこか／競合の出願は増えているか減っているか | 件数の多さからの技術の価値の判断／分類軸に依らない空白の位置の断定 |
 | [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md) | 発明の数で比べると出願人の差はどうなるか／競合はどの国の市場を重視しているか／海外出願の比率や特定国への出願は増えているか | 出願先の数から個別案件の発明への期待を断定すること／国が出そろっていない直近の出願の評価 |
+| [ファミリー単位への集約](kb/分析手法/family-aggregation.md) | この母集団に発明はいくつあるか／公報単位の表をファミリー単位の表にどう直すか／ファミリーの定義を変えると件数はどれだけ動くか | 各国の特許庁の業務量や審査の動きを見ること／1 件ごとの権利範囲や国ごとの権利の状態の判断 |
 | [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md) | 出願が少ない・無い技術の組み合わせはどこか／その空白はなぜ空いているか／自社技術の新しい用途の候補はどこか | 空白が未開拓であることの証明／公開前の直近の領域の空白の判断 |
 | [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md) | 自社と競合はどの分野に厚くどこが薄いか／件数が多く質も高い主力の分野はどこか／件数は少ないが質の高い尖った技術はどこか | 件数が多い分野を価値の高い分野とみなすこと |
 | [主経路分析](kb/分析手法/main-path-analysis.md) | どの特許が技術の発展の節目だったか／技術はどこで枝分かれしどの系統が行き止まりになったか／技術の担い手はいつ変わったか | 最も重要な特許の並びを示すこと／経路に載らない特許の価値が低いと言うこと／公開前の最新の動き |
 | [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md) | 誰と誰が共同研究をしているか／どの組織が橋渡し役になっているか／産学連携は大学と企業のどちらが中心にいるか／競合は単独型か連携型か | 共同研究のすべてを捉えること／中心性から技術的な力の強さを言うこと／慣行の違う国をまたいだ単純な比較 |
 | [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md) | この分野の主要プレイヤーは誰か／上位の数者に出願が集中しているか／直近で伸びている新規参入者は誰か／期間ごとに勢力の交代が起きているか | 件数の多さから出願人の強さや価値を断定すること／公開前の直近の出願の把握 |
 | [出願件数の推移分析](kb/分析手法/filing-trend.md) | 分野の出願は伸びているか横ばいか減っているか／業界は新しい技術分野にどれだけ力を入れ始めたか／競合の出願は特定の年から増えたか止まったか | 右端の落ち込みから衰退を言うこと／件数から発明の価値を言うこと／国内の件数だけで国の技術力を比べること |
+| [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md) | 付けた分類はどれだけ正しいか／区分の定義は人によって判断が割れないか／どの区分がどの区分と取り違えられているか／何件抜き取れば精度を言えるか | 母集団の外にある漏れの発見／件数の少ない区分の精度を少数の抜き取りで言い切ること／カッパ係数で分類器と正解を比べること |
 | [審査経過の分析](kb/分析手法/prosecution-history-analysis.md) | 審査の中で権利範囲はどう絞られたか／審査で使われた資料と使われなかった資料は何か／重要な特許の権利は確かか／分野ごとの拒絶されやすさや補正の傾向はどうか | 査定率の統計だけでの個別特許の範囲の判断／補正の多さからの質の高さの判断 |
 | [引用分析](kb/分析手法/citation-analysis.md) | 分野で広く参照される基本特許の候補はどれか／どの企業の技術がどの企業に参照されているか／被引用数で見て価値の高い特許の候補はどれか | 被引用数だけで事業上の重要さを断定すること／直近の特許の評価／補正なしでの国をまたいだ被引用数の比較 |
 | [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md) | 技術は立ち上がり・成長・成熟・衰退のどの段階にあるか／候補技術にまだ参入余地があるか／競合が集まり始めた時期や撤退し始めた時期はいつか | 市場での普及の段階の判断／直近 2〜3 年の件数の下落からの衰退の断定 |
 | [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md) | 離れた分野の技術が交わり始めているか／自社の技術分野はどの隣接分野と近づいているか／分類が交わる提携先の候補はどこか | 融合の証明（共起は手がかりにとどまる）／まだ分類が無い新しい概念の把握 |
 | [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) | 分類もキーワードも共通しない技術的に近い特許群はどれか／母集団はどんな意味のまとまりに分かれるか／自社の技術と意味が近い他社特許はどれか | 散布図の見た目の距離から近さを言うこと／1 つの設定だけでグループの境界を確定すること／同じグループになった理由の説明 |
+| [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md) | 取り出した書誌のどこが欠け、どこの形が揃っていないか／1 つの欄に複数の値が入った件をどう数えるか／同じ公報や事務的な再公開が二重に入っていないか | 検索の当たり外れ（目的との関係）の判断／文字列だけでの企業グループの判断 |
+| [独自分類の設計と付与](kb/分析手法/custom-classification.md) | 母集団を事業や研究の見方に合う技術の区分にどう分けるか／各件はどの区分に入るか／区分ごとの件数・出願人・時期はどうなっているか | 別の報告書の区分との数字の直接比較／区分の切り方に左右されない結論を出すこと |
 | [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md) | 母集団の各件はどの独自の分類（課題・解決手段・用途）に入るか／数千件の要約を同じ観点で書き揃えられるか／請求項の構成要件はどう分けられるか | 全件の結果を無検証で信じること／番号・出願人・年などの事実を出させること |
 | [発明者分析](kb/分析手法/inventor-analysis.md) | 競合や提携候補のキーパーソンは誰か／研究開発チームの規模と共同の広がりはどうか／発明者の移動から技術の移転や引き抜きが読めるか／大学・研究機関の研究者はどんな特許活動をしているか | 件数から発明者の優劣を言うこと／所属の移動から技術の移転を確定すること／個人の評価や勧誘の根拠 |
 | [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md) | 競合はどの課題にどの手段で取り組んでいるか／各社が集まる升目と手つかずの升目はどこか／自社の特許はどの課題と手段に偏っているか | 空の升目が機会か成り立たない組み合わせかの断定 |
+| [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md) | 年ごとに数えるとき、どの日付で年を決めるか／研究開発の時期に近いのはどの日付か／直近の何年分を切るか | 直近 2〜3 年の動きを件数で言い切ること／基準の違う集計どうしをそのまま並べること |
 
 ### 指標
 
@@ -1030,22 +1213,46 @@
 
 ### この落とし穴に気をつける項目（limited_by）
 
-- [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md) ← [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
-- [ファミリーの二重計上](kb/落とし穴/family-double-counting.md) ← [ファミリーサイズ](kb/指標/family-size.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
-- [件数は価値ではない](kb/落とし穴/count-is-not-value.md) ← [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[引用分析](kb/分析手法/citation-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[被引用数](kb/指標/forward-citations.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
-- [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md) ← [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)
-- [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) ← [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許査定率](kb/指標/grant-rate.md)
+- [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md) ← [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [ファミリーの二重計上](kb/落とし穴/family-double-counting.md) ← [ファミリーサイズ](kb/指標/family-size.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [件数は価値ではない](kb/落とし穴/count-is-not-value.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[引用分析](kb/分析手法/citation-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[被引用数](kb/指標/forward-citations.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
+- [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md) ← [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
+- [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) ← [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許査定率](kb/指標/grant-rate.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - [分類の改訂](kb/落とし穴/classification-revision.md) ← [FI と F ターム](kb/検索技法/fi-fterm.md)、[共通特許分類 CPC](kb/検索技法/cpc.md)、[国際特許分類 IPC](kb/検索技法/ipc.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) ← [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
-- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
-- [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md) ← [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)
-- [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) ← [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
+- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [結論ありきの分析](kb/落とし穴/confirmation-bias.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
 
 ### この文献を根拠にする項目（validated_by）
 
+- [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md) ← [被引用数](kb/指標/forward-citations.md)
 - [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md) ← [主経路分析](kb/分析手法/main-path-analysis.md)
 - [NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）](kb/文献/hall-jaffe-trajtenberg-2001.md) ← [一般性指数と独創性指数](kb/指標/generality-originality.md)、[引用数・後方引用](kb/指標/backward-citations.md)、[被引用数](kb/指標/forward-citations.md)
-- [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md) ← [一般性指数と独創性指数](kb/指標/generality-originality.md)、[急進性指数](kb/指標/radicalness.md)
+- [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md) ← [ファミリーサイズ](kb/指標/family-size.md)、[一般性指数と独創性指数](kb/指標/generality-originality.md)、[引用数・後方引用](kb/指標/backward-citations.md)、[急進性指数](kb/指標/radicalness.md)、[被引用数](kb/指標/forward-citations.md)、[請求項の数](kb/指標/claim-count.md)
+- [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md) ← [被引用数](kb/指標/forward-citations.md)
+- [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md) ← [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[技術動向調査](kb/調査の種類/technology-trend-survey.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+
+### この事例・レポートで使われている項目（demonstrated_by）
+
+- [EPO プラスチックの循環の特許 2021](kb/分析レポート/epo-plastics-2021.md) ← [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
+- [EPO 第 4 次産業革命の特許 2020](kb/分析レポート/epo-4ir-2020.md) ← [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
+- [EPO 量子計算の特許 2023](kb/分析レポート/epo-quantum-2023.md) ← [出願件数の推移分析](kb/分析手法/filing-trend.md)
+- [EPO・IEA 水素の特許 2023](kb/分析レポート/epo-iea-hydrogen-2023.md) ← [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
+- [EPO・IEA 電池と電気の貯蔵の特許 2020](kb/分析レポート/epo-iea-batteries-2020.md) ← [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)
+- [USPTO Inventing AI 2020](kb/分析レポート/uspto-inventing-ai-2020.md) ← [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[発明者分析](kb/分析手法/inventor-analysis.md)
+- [WIPO Technology Trends 2019 人工知能](kb/分析レポート/wipo-ai-trends-2019.md) ← [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)
+- [WIPO 世界知的所有権指標](kb/分析レポート/wipo-world-ip-indicators.md) ← [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
+- [WIPO 特許ランドスケープ報告書の一覧](kb/分析レポート/wipo-plr-collection.md) ← [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)
+- [WIPO 生成 AI の特許ランドスケープ 2024](kb/分析レポート/wipo-genai-landscape-2024.md) ← [ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)、[概念検索・セマンティック検索](kb/検索技法/semantic-search.md)
+- [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md) ← [パテントマップ](kb/分析手法/patent-map.md)、[侵害予防調査（FTO 調査）](kb/調査の種類/fto-search.md)
+- [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md) ← [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [特許庁 AI 関連発明の出願状況調査](kb/分析レポート/jpo-ai-inventions-survey.md) ← [FI と F ターム](kb/検索技法/fi-fterm.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術動向調査](kb/調査の種類/technology-trend-survey.md)
+- [特許庁 特許出願技術動向調査](kb/分析レポート/jpo-tech-trend-surveys.md) ← [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術動向調査](kb/調査の種類/technology-trend-survey.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
+- [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md) ← [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)
 
 ### 同じ問いに答える別の手法（alternative_to）
 
@@ -1057,4 +1264,59 @@
 - [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) ← [トピックモデル](kb/分析手法/topic-modeling.md)
 - [特許の広さ（特許スコープ）](kb/指標/patent-scope.md) ← [請求項の数](kb/指標/claim-count.md)
 - [請求項の数](kb/指標/claim-count.md) ← [特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
+
+### この項目を使うワークフロー（steps）
+
+- [M&A・投資の知財デューデリジェンス](kb/ユースケース/ma-due-diligence.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [SDI・定期監視](kb/調査の種類/sdi-monitoring.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [パテントファミリー調査](kb/調査の種類/patent-family-search.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [パテントマップ](kb/分析手法/patent-map.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [ファミリー単位への集約](kb/分析手法/family-aggregation.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [ホワイトスペース分析](kb/分析手法/whitespace-analysis.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [侵害予防調査（FTO 調査）](kb/調査の種類/fto-search.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [再現率と適合率](kb/検索技法/recall-precision.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [出願人ランキングとシェア](kb/分析手法/applicant-ranking.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [出願件数の推移分析](kb/分析手法/filing-trend.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [分類とキーワードの掛け合わせ](kb/検索技法/classification-keyword-combination.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [大学・研究機関の技術移転](kb/ユースケース/university-tech-transfer.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [定量分析と定性分析の組み合わせ](kb/考え方/quantitative-qualitative.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [審査経過の分析](kb/分析手法/prosecution-history-analysis.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [引用と被引用をたどる検索](kb/検索技法/citation-search.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [引用分析](kb/分析手法/citation-analysis.md) ← [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [技術動向調査](kb/調査の種類/technology-trend-survey.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [提携先・共同研究先の探索](kb/ユースケース/partner-search.md) ← [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) ← [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [概念検索・セマンティック検索](kb/検索技法/semantic-search.md) ← [技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [権利状況調査](kb/調査の種類/legal-status-search.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [権利維持年数と維持率](kb/指標/patent-renewal.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [特許の広さ（特許スコープ）](kb/指標/patent-scope.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [独自分類の設計と付与](kb/分析手法/custom-classification.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [発明者分析](kb/分析手法/inventor-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
+- [目的から逆算する分析設計](kb/考え方/purpose-driven-analysis.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [被引用数](kb/指標/forward-citations.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
+- [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+- [非特許情報と組み合わせる：論文・市場・IR](kb/考え方/combining-nonpatent-info.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)
+- [非特許文献調査](kb/調査の種類/non-patent-literature-search.md) ← [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [顕示技術優位（RTA）](kb/指標/rta.md) ← [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 

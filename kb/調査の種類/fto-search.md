@@ -8,7 +8,7 @@ purpose: [知財実務, 事業開発, 投資・提携]
 level: 実務
 tags: [母集団, 権利情報, 経営判断, 品質管理]
 origin: 特許権の効力（特許法第 68 条・第 70 条）に基づく実務
-related: [prior-art-search, invalidity-search, claim-analysis, legal-status-search, recall-precision]
+related: [prior-art-search, invalidity-search, claim-analysis, legal-status-search, recall-precision, nabtesco-ipl]
 sources:
   - title: 特許法（e-Gov 法令検索）第 68 条・第 70 条・第 100 条
     url: https://laws.e-gov.go.jp/document?lawid=334AC0000000121
@@ -17,6 +17,8 @@ verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  demonstrated_by: [nabtesco-ipl]
 ---
 # 侵害予防調査（FTO 調査）
 

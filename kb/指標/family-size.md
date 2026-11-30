@@ -8,7 +8,7 @@ purpose: [経営戦略, 知財実務, 投資・提携]
 level: 実務
 tags: [国際出願, 価値評価, 権利情報]
 origin: 'Lanjouw・Pakes・Putnam（1998）らが価値の代理指標として使用'
-related: [patent-family-search, family-analysis, family-double-counting, forward-citations, patent-renewal]
+related: [patent-family-search, family-analysis, family-double-counting, forward-citations, patent-renewal, oecd-patent-quality-indicators]
 sources:
   - title: 'NBER Working Paper 5741 "How to Count Patents and Value Intellectual Property: Uses of Patent Renewal and Application Data"'
     url: https://nber.org/papers/w5741
@@ -23,6 +23,7 @@ updated: 2026-11-29
 relations:
   complements: [forward-citations, patent-renewal]
   limited_by: [family-double-counting]
+  validated_by: [oecd-patent-quality-indicators]
 method:
   questions: [出願人が価値を高く見込んでいる発明はどれか, 競合はどこの市場に力を入れているか]
   input:
