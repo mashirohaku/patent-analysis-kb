@@ -17,6 +17,8 @@ sources:
     url: https://www.infoworld.com/article/2270416/apple-microsoft-consortium-beats-google-for-nortel-patents-2.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # ノーテルの特許競売

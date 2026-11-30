@@ -17,7 +17,22 @@ sources:
     url: https://www.j-platpat.inpit.go.jp/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [cpc, fi-fterm, keyword-design]
+  precedes: [recall-precision, noise-reduction]
+method:
+  questions: [抜けとノイズを同時に抑えるには分類と語をどう組むか, 分類だけ・キーワードだけに入る文献に何があるか]
+  input:
+    required: [技術の記述, 定義文を読んで選んだ分類の一覧, キーワード側の式]
+    optional: [代表特許の分類, 再現率を確かめる既知の特許]
+  output: [分類とキーワードを掛け合わせた検索式, 分類単独・キーワード単独・重なりの件数の記録, 片方だけに入る文献の抜き取りの結果]
+  suitable_for: [一般語のノイズが多いキーワードの調査, 分類だけでは広すぎる・観点がずれる調査, 複数の国の特許を同じ式でそろえる調査]
+  unsuitable_for: [分類が未付与の公開直後の文献を分類側で拾うこと, 件数が減ったことだけでの母集団の良し悪しの判断]
+  quality_checks: [片方だけに入る文献を抜き取って読む, 既知の特許で再現率が下がっていないか確かめる, 古い特許と新しい特許で分類の付け方が違わないか確かめる]
+  human_judgment: [定義文を読んでの分類の採否, 組み合わせの型（AND・OR・併用）の選び方, 直近の動向を見るときキーワード側を厚くするか]
 ---
 # 分類とキーワードの掛け合わせ
 

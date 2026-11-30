@@ -20,6 +20,8 @@ sources:
     url: https://www.nber.org/papers/w3301
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
 ---
 # 特許の数と事業の実態のずれ

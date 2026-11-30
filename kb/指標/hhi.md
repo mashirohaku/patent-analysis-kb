@@ -14,7 +14,22 @@ sources:
     url: https://www.justice.gov/atr/herfindahl-hirschman-index
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [applicant-name-normalization]
+  limited_by: [applicant-change]
+method:
+  questions: [この分野の出願は少数の出願人に偏っているか, 集中が進んでいるか、新規参入で分散しているか]
+  input:
+    required: [名寄せ済みの出願人ごとの出願件数]
+    optional: [出願年（推移を見るとき）, 共同出願の出願人の一覧]
+  output: ["HHI の値（% なら 0〜10,000、比なら 0〜1）", 年ごとの HHI の推移, 出願人数を添えた比べ]
+  suitable_for: [上位が突出しているか全体が均等かの判断, 集中度の推移の把握]
+  unsuitable_for: [質や事業の規模の比較, 商品市場向けの目安での集中の断定]
+  quality_checks: [名寄せの精度を確かめる, "% と比のどちらで計算したかを書く", 出願人数と一緒に報告する]
+  human_judgment: [分野の切り方（広さ・狭さ）, 共同出願を全員に数えるか按分するか]
 ---
 # 集中度（HHI）
 

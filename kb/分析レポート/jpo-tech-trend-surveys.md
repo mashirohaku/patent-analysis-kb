@@ -17,6 +17,8 @@ sources:
     url: https://www.meti.go.jp/main/yosangaisan/fy2024/pr/to/tokkyo_16.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 特許庁 特許出願技術動向調査

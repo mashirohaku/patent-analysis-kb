@@ -14,6 +14,8 @@ sources:
     url: https://www.wipo.int/en/web/technology-transfer
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 大学・研究機関の技術移転

@@ -14,6 +14,8 @@ sources:
     url: https://www.biospace.com/article/pfizer-and-biontech-sued-for-patent-infringement-over-mrna-vaccine/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # mRNA ワクチンの特許

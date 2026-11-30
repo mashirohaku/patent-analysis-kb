@@ -14,6 +14,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Hypothetico-deductive_model
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
 ---
 # 仮説思考で進める特許分析

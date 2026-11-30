@@ -17,6 +17,8 @@ sources:
     url: https://developer.uspto.gov/node/93852
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # WIPO オープンソース特許分析マニュアル

@@ -20,7 +20,23 @@ sources:
     url: https://link.springer.com/article/10.1007/s11192-021-04023-9
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [citation-analysis]
+  complements: [technology-life-cycle]
+  validated_by: [hummon-doreian-1989]
+method:
+  questions: [どの特許が技術の発展の節目だったか, 技術はどこで枝分かれしどの系統が行き止まりになったか, 技術の担い手はいつ変わったか]
+  input:
+    required: [特許番号と各特許が引用する特許の番号の対応表]
+    optional: [年・出願人・技術内容（経路の表に添えるため）]
+  output: [主経路となる特許の列, 年・出願人・技術内容を添えた主経路の表]
+  suitable_for: [発展の節目の特許の発見, 技術動向調査で技術のつながりを示す, 研究開発の企画での分岐と行き止まりの確認]
+  unsuitable_for: [最も重要な特許の並びを示すこと, 経路に載らない特許の価値が低いと言うこと, 公開前の最新の動き]
+  quality_checks: [引用の循環を取り除いたか, 母集団の切り方を変えても経路が保たれるか, 引用の多い国の特許に経路が偏っていないか, 主経路上の特許を読み節目の理由を確かめる]
+  human_judgment: [母集団の切り方, 横断の重みの方式の選び方, 節目である理由の説明]
 ---
 # 主経路分析
 

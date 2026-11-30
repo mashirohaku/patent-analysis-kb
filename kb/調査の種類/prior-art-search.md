@@ -14,6 +14,8 @@ sources:
     url: https://laws.e-gov.go.jp/document?lawid=334AC0000000121
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 先行技術調査

@@ -14,6 +14,8 @@ sources:
     url: https://doi.org/10.1787/9789264056442-en
     accessed: 2026-11-29
 verification: 未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # OECD 特許統計マニュアル

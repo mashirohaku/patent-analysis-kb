@@ -17,7 +17,24 @@ sources:
     url: https://ndlsearch.ndl.go.jp/rnavi/stm/post_398
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  alternative_to: [cpc, fi-fterm]
+  complements: [keyword-design]
+  precedes: [classification-keyword-combination]
+  limited_by: [classification-revision]
+method:
+  questions: [国をまたいで同じ技術の文献をどの記号で拾うか, キーワードで拾った母集団に漏れはないか, 技術分野ごとに出願はどう推移しているか]
+  input:
+    required: [代表特許 3〜5 件に付いている IPC]
+    optional: [公式サイトの検索や IPCCAT で探した候補記号, 掛け合わせるキーワードの式]
+  output: [候補記号の一覧, 記号だけの式と記号×キーワードの式の件数の比較, 検索式に使った IPC の版の記録]
+  suitable_for: [国をまたいだ母集団づくり, 技術分野別の出願動向を見るときの軸, キーワードで拾った母集団の漏れの確認]
+  unsuitable_for: [日本の公報や欧米の公報の細かな切り分け, 記号ごとの件数を足した合計の件数]
+  quality_checks: [上位のグループも併せて検索し件数の差を見る, 版の違う年代を同じ記号で比べていないか確かめる, 複数の記号の件数を足して二重計上していないか確かめる]
+  human_judgment: [代表特許の選び方, 階層のどこまで絞るか, 漏れとノイズの判断]
 ---
 # 国際特許分類 IPC
 

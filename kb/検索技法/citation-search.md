@@ -14,7 +14,21 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/helpful-resources/patent-knowledge-news/navigating-labyrinth-patent-citations
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [patent-family-search]
+method:
+  questions: [核の 1 件と同じ観点の文献はほかにあるか, キーワードや分類で拾えなかった関連文献はあるか, 技術の源流とその後の展開はどれか]
+  input:
+    required: [核になる特許文献（シード）の公報番号]
+    optional: [シードのファミリーの引用, 調査報告書の引用の種類（X・Y・A）]
+  output: [追加した文献のリスト, 見つかった新しい分類と用語]
+  suitable_for: [先行技術調査・無効資料調査での同じ観点の文献集め, 検索式を作る前の用語と分類のヒント探し, 技術の源流とその後の展開の把握]
+  unsuitable_for: [引用だけでの母集団づくり, 公開直後の文献の前方引用でのたどり, 引用し合う文献どうしの技術が同じとの断定]
+  quality_checks: [X・Y の文献を優先して読み関連を確かめる, シードのファミリーの引用も集めたか確かめる, キーワード・分類の検索と併用して漏れを確かめる]
+  human_judgment: [核になる特許（シード）の選び方, たどった文献を母集団に入れるかどうか]
 ---
 # 引用と被引用をたどる検索
 

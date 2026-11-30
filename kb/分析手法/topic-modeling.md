@@ -17,7 +17,22 @@ sources:
     url: https://arxiv.org/abs/2203.05794
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  alternative_to: [text-mining, embedding-clustering]
+  precedes: [problem-solution-matrix]
+method:
+  questions: [母集団にはどんな技術テーマがどの程度含まれているか, どの話題の出願が伸びているか, 分類コードの粒度に合わない新領域の中身は何か]
+  input:
+    required: [特許の文章（要約・請求項または両方）]
+    optional: [出願年, 出願人]
+  output: [トピックの一覧（名前・上位語・代表文書）, トピック別の件数・年次推移・出願人別の集計表]
+  suitable_for: [大きな母集団の読まずにおおまかなテーマ分け, 伸びている話題の探索, 課題×解決手段マトリクスの分類の下書き]
+  unsuitable_for: [技術の定義や最終的な分類, 割り当て方の約束に依らない 1 件 1 テーマの件数]
+  quality_checks: [複数の K で安定して出るテーマだけを採る, 乱数の種を記録する, 定型語が上位を占めていないか確かめる]
+  human_judgment: [トピック数 K の決め方, トピックへの名前の付け方, 文書をトピックに割り当てる約束]
 ---
 # トピックモデル
 

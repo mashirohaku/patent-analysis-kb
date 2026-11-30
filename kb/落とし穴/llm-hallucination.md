@@ -17,6 +17,8 @@ sources:
     url: https://arxiv.org/abs/2401.01301
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 生成 AI の誤り：番号・出願人の捏造

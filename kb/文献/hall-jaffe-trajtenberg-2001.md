@@ -14,6 +14,8 @@ sources:
     url: https://www.nber.org/papers/w8498
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）

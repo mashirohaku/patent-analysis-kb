@@ -17,6 +17,8 @@ sources:
     url: https://www.wipo.int/patents/en/faq_patents.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 国による出願の性格の違い

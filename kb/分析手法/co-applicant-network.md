@@ -17,7 +17,23 @@ sources:
     url: https://wipo-analytics.github.io/handbook/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [applicant-name-normalization]
+  complements: [applicant-ranking, inventor-analysis]
+  limited_by: [applicant-change]
+method:
+  questions: [誰と誰が共同研究をしているか, どの組織が橋渡し役になっているか, 産学連携は大学と企業のどちらが中心にいるか, 競合は単独型か連携型か]
+  input:
+    required: [母集団の文献ごとの出願人の一覧（2 者以上の特許）]
+    optional: [組織の種類（企業・大学・公的機関）, 出願日（時期を区切るため）]
+  output: [組織どうしのつながりの表（辺の一覧）, ネットワーク図, 次数・近接中心性・媒介中心性などの指標]
+  suitable_for: [提携先・共同研究先の探索, 産学連携の構造の把握, 競合の動き方の理解]
+  unsuitable_for: [共同研究のすべてを捉えること, 中心性から技術的な力の強さを言うこと, 慣行の違う国をまたいだ単純な比較]
+  quality_checks: [名寄せで 1 組織が複数のノードに割れていないか, 子会社・合併で組織名が変わっていないか, 共有特許の持ち合いだけの関係が混じっていないか]
+  human_judgment: [時期の区切り方, 結果から優先して当たる相手の判断]
 ---
 # 共同出願ネットワーク分析
 

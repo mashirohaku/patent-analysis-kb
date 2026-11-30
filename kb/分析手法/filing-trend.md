@@ -20,7 +20,23 @@ sources:
     url: https://www.epo.org/en/service-support/faq/searching-patents/patent-statistics/why-are-patent-statistics-important
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  precedes: [patent-map, technology-life-cycle]
+  complements: [growth-rate]
+  limited_by: [publication-lag, family-double-counting]
+method:
+  questions: [分野の出願は伸びているか横ばいか減っているか, 業界は新しい技術分野にどれだけ力を入れ始めたか, 競合の出願は特定の年から増えたか止まったか]
+  input:
+    required: [母集団の文献ごとの年（優先日・出願日・公開日のいずれか）]
+    optional: [出願人, 国, ファミリーの単位, 出願人数]
+  output: [年次の件数グラフ, 変化点の説明文]
+  suitable_for: [分野全体の勢いを最初に示す, 競合の出願の増減の把握, 他の分析の入口]
+  unsuitable_for: [右端の落ち込みから衰退を言うこと, 件数から発明の価値を言うこと, 国内の件数だけで国の技術力を比べること]
+  quality_checks: [直近 1〜2 年を公開の遅れの分だけ割り引いて読む, ファミリー単位で数えるかを決めたか, 母数が小さいときの伸び率を件数と併せて見る, 変化点の理由を出来事の記事で裏を取る]
+  human_judgment: [集計する年の基準の選び方, 変化点の理由の解釈]
 ---
 # 出願件数の推移分析
 

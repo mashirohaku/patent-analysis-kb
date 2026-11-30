@@ -14,7 +14,22 @@ sources:
     url: https://en.wikipedia.org/wiki/Precision_and_recall
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [recall-precision, applicant-name-normalization]
+  limited_by: [keyword-bias]
+method:
+  questions: [母集団にどれだけノイズが混ざっているか, ノイズは何が原因で混ざったか, 除外条件が当たりの文献まで削っていないか]
+  input:
+    required: [検索で集めた母集団の題名・要約・請求項]
+    optional: [見本にする既知の当たり文献, ノイズの多い分類の情報]
+  output: [ノイズの割合とノイズに共通する語・分類, 除外語や分類の限定を加えた検索式, 除いた条件と前後の件数の記録]
+  suitable_for: [件数や出願人ランキングがノイズで歪むのを防ぐ, 多すぎて全件を読めない検索結果の整理, 多義語を含む検索式の結果の精査]
+  unsuitable_for: [件数の多いテーマでのノイズの割合の確定, 再現率を下げずに適合率だけを上げること]
+  quality_checks: [既知の当たり文献が除外のあとも残っているか確かめる, 無作為に抜いた 50〜100 件でノイズの割合を見る, 除外語の選び方が偏っていないか確かめる]
+  human_judgment: [当たりとノイズの判定, 除外条件の付け方, 検索式で除けないものを除くルール]
 ---
 # ノイズ除去と母集団の精査
 

@@ -17,7 +17,21 @@ sources:
     url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2013/06/measuring-patent-quality_g17a22f5/5k4522wkw1r8-en.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [backward-citations]
+  validated_by: [oecd-patent-quality-indicators]
+method:
+  questions: [別の分野の技術を持ち込んだ発明はどれか, 既存の延長でない発明の候補はどれか]
+  input:
+    required: [注目する特許の分類コード, 後方引用先の特許の分類コード]
+  output: [急進性指数（0〜1。高いほど依拠する技術の幅が広い）, 値の高い特許の候補の一覧]
+  suitable_for: [既存の延長でない発明の候補を絞る]
+  unsuitable_for: [同時期・同分野の特許と比べた独自さの判断, 後の技術にもたらした変化の判断, 新しいことの証明]
+  quality_checks: [分類の付与数が少ない特許で値が高く出ていないか見る, 分類改訂で付与数が変わっていないか確かめる, 独創性指数と併用するときは重複を意識する]
+  human_judgment: [引用が発明者の発想の源かどうかの見極め, 候補を本当に新しい発明とみなすかの判断]
 ---
 # 急進性指数
 

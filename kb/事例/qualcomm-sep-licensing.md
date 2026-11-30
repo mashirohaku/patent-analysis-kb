@@ -17,6 +17,8 @@ sources:
     url: https://www.sullcrom.com/insights/memo/2020/August/Ninth-Circuit-Holds-That-Qualcomms-Patent-Licensing-Program-Does-Not-Violate-US-Antitrust-Law
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # クアルコムの標準必須特許ライセンス

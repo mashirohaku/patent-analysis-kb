@@ -23,6 +23,8 @@ sources:
     url: https://www.nber.org/papers/w7741
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 非特許情報と組み合わせる：論文・市場・IR

@@ -17,6 +17,8 @@ sources:
     url: https://tind.wipo.int/record/28858/files/wipo_pub_946.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 政策立案での技術動向把握

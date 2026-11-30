@@ -17,6 +17,8 @@ sources:
     url: https://kpmg.com/jp/ja/insights/2023/06/sx-intellectual-property02.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 知財・無形資産ガバナンスガイドライン

@@ -17,7 +17,22 @@ sources:
     url: https://www.j-platpat.inpit.go.jp/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  precedes: [classification-keyword-combination, proximity-operators, recall-precision]
+  limited_by: [keyword-bias]
+method:
+  questions: [調べたい技術はどの概念に分けられるか, 概念ごとに言い換えの語は何があるか, 抜けと混入のどちらを優先するか]
+  input:
+    required: [調査の依頼文や代表的な特許 1〜2 件]
+    optional: [代表特許の本文, 既存の検索結果の頻出語, 分類の定義文, 見つかるべき既知の特許]
+  output: [概念の一覧表, 概念ごとの語の一覧（同義語・表記ゆれ・上位と下位）, 概念内を OR・概念間を AND でつないだ検索式]
+  suitable_for: [先行技術調査や技術動向調査の最初の母集団づくり, 分類が追いついていない新しい技術の検索, 検索結果が多すぎる・少なすぎるときの調整]
+  unsuitable_for: [語を増やして再現率と適合率を同時に上げること, 思い込みの語だけで偏りの無い母集団を作ること]
+  quality_checks: [結果の上位と無作為の一部を読み混入の原因の語を調べる, 見つからなかった既知の特許の語を調べる, 語の出どころを記録したか確かめる, 表記ゆれがどこまで吸収されるかを使う前に確かめる]
+  human_judgment: [上位概念まで広げるか下位概念に絞るか, 自動で提案された同義語の採否, 再現率と適合率のどちらを優先するか, 検索対象の項目（請求項・要約・全文）]
 ---
 # キーワードの設計（同義語・上位概念と下位概念）
 

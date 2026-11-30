@@ -20,6 +20,8 @@ sources:
     url: https://epo.org/en/searching-for-patents/helpful-resources/first-time-here/patent-families/inpadoc
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # パテントファミリー調査

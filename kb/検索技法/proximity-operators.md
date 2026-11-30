@@ -17,7 +17,22 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/helpful-resources/patent-knowledge-news/did-you-know-espacenet-has-special
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [keyword-design]
+  precedes: [recall-precision]
+method:
+  questions: [語 A と語 B が近くにある関連の強い文献はどれか, 語の活用や綴りの違いをまとめて拾えるか]
+  input:
+    required: [キーワードの設計で集めた概念ごとの語]
+    optional: [使うデータベースの演算子の書式, 再現率を確かめる既知の特許]
+  output: [近傍演算とトランケーションを使った検索式, 距離と語幹の長さを調整したあとの件数]
+  suitable_for: [一般的な語どうしの AND で無関係な特許が混ざる調査, 同じ文脈で使われてほしい語を組にする検索, 英語の単数・複数・派生形を漏らさず拾う検索]
+  unsuitable_for: [近傍演算に対応していないデータベースでの検索, 書き換えずに別のデータベースへ式を移すこと, Google Patents で取得する文献の範囲を近傍演算で絞ること]
+  quality_checks: [使うデータベースの書式を確かめる, 上位と無作為に抜いた結果の中身を読む, 距離を短くしすぎて既知の特許を落としていないか確かめる, 語幹が短すぎて無関係な語を拾っていないか確かめる]
+  human_judgment: [語の距離の指定, 語の順序を問うかどうか, トランケーションの語幹の長さ]
 ---
 # 近傍演算とトランケーション
 

@@ -17,7 +17,22 @@ sources:
     url: https://www.brookings.edu/articles/patent-renewal-data/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [forward-citations, family-size]
+  limited_by: [application-vs-grant, count-is-not-value]
+method:
+  questions: [権利者がその特許を価値ありと見て維持しているか, どの出願人が保有特許を選別して維持しているか]
+  input:
+    required: [登録日, 年金納付の履歴, 消滅日（権利状況）]
+    optional: [国ごとの料金表, 出願人]
+  output: [特許ごとの権利維持年数, 登録年のコホートごとの n 年目の維持率, 維持率の曲線]
+  suitable_for: [権利者にとっての価値の推測, 出願人ごとの維持の運用の比較]
+  unsuitable_for: [発明の技術的・社会的な価値の判断, 国をまたいだ比較, 登録から日の浅い特許の評価]
+  quality_checks: [同じ国・同じ制度の中で比べる, 登録から 10 年に満たないコホートの比較を避ける, 被引用数やファミリーサイズと食い違わないか見る]
+  human_judgment: [防御目的や税務上の整理など企業の方針の混ざりの読み]
 ---
 # 権利維持年数と維持率
 

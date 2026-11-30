@@ -14,7 +14,23 @@ sources:
     url: https://wipo-analytics.github.io/handbook/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [applicant-name-normalization]
+  precedes: [portfolio-analysis]
+  limited_by: [count-is-not-value, applicant-change, family-double-counting]
+method:
+  questions: [この分野の主要プレイヤーは誰か, 上位の数者に出願が集中しているか, 直近で伸びている新規参入者は誰か, 期間ごとに勢力の交代が起きているか]
+  input:
+    required: [母集団の文献ごとの出願人・権利者名]
+    optional: [出願日（期間で区切るため）, ファミリーの単位, 登録の有無]
+  output: [出願人ごとの件数表とシェア, 上位 10〜20 者の棒グラフ, 期間ごとの順位の変化]
+  suitable_for: [競合の洗い出し, 提携先・買収先の候補探し, 分野の集中度の把握]
+  unsuitable_for: [件数の多さから出願人の強さや価値を断定すること, 公開前の直近の出願の把握]
+  quality_checks: [名寄せで表記ゆれと旧社名がそろっているか, 数える単位を決めて報告に明記したか, 子会社・合併・譲渡で出願人が変わっていないか, 国を混ぜずに比べているか]
+  human_judgment: [数える単位（出願・ファミリー・登録）の選び方, 共同出願を各者に数えるか按分するか, グループ単位に束ねるかどうか, 期間の区切り方]
 ---
 # 出願人ランキングとシェア
 

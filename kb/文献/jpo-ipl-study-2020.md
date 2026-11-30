@@ -13,6 +13,8 @@ sources:
     url: https://portal.shojihomu.jp/archives/33025
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）

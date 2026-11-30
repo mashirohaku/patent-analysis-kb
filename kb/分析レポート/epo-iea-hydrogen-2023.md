@@ -17,6 +17,8 @@ sources:
     url: https://www.epo.org/en/news-events/news/hydrogen-patents-shift-towards-clean-technologies-europe-and-japan-lead
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # EPO・IEA 水素の特許 2023

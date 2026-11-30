@@ -17,6 +17,8 @@ sources:
     url: https://monoist.itmedia.co.jp/mn/articles/2109/01/news051.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 特許庁 AI 関連発明の出願状況調査

@@ -17,7 +17,22 @@ sources:
     url: https://patents.google.com/patent/US20130085947A1/en
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [patent-map, problem-solution-matrix, technology-convergence]
+  limited_by: [trade-secret-blindspot]
+method:
+  questions: [出願が少ない・無い技術の組み合わせはどこか, その空白はなぜ空いているか, 自社技術の新しい用途の候補はどこか]
+  input:
+    required: [再現率を高めに設計した母集団, 各特許への二つの観点（課題×解決手段など）の付与]
+    optional: [需要や市場を確かめる特許以外の情報]
+  output: [観点×観点のセルごとの件数の表またはヒートマップ, 件数の少ないセルの候補と空白の理由]
+  suitable_for: [競合が少ない技術の組み合わせを探すテーマ選び, 出願方針で広げる分野の候補出し, 既存の技術を別の用途に当てはめる候補探し]
+  unsuitable_for: [空白が未開拓であることの証明, 公開前の直近の領域の空白の判断]
+  quality_checks: [母集団から漏れた特許が空白に見えていないか, 軸の粒度を変えて 2〜3 通り試す, 他国・非公開の領域に出ていないか確かめる]
+  human_judgment: [目的と範囲の限り方, 二つの観点の選び方と粒度, 空白の理由（技術的な両立・需要）の判断]
 ---
 # ホワイトスペース分析
 

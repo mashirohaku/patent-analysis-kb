@@ -17,7 +17,23 @@ sources:
     url: https://nber.org/papers/w5741
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [family-size]
+  limited_by: [count-is-not-value]
+  validated_by: [hall-jaffe-trajtenberg-2001]
+method:
+  questions: [後続の技術開発の土台になった特許はどれか, 件数では見えない質の差はどこにあるか, 同じ時期の中で目立つ特許はどれか]
+  input:
+    required: [特許ごとの引用関係（引用元と引用先の番号）, 出願日・公開日]
+    optional: [技術分野, 引用した側の出願人（自己引用の判定用）]
+  output: [特許 1 件あたりの被引用数, 同じ公開年・分野の平均を 1 とした値, 他社からの被引用だけの数]
+  suitable_for: [技術的な影響力の目安, 個々の特許の注目度の比較]
+  unsuitable_for: [特許の価値そのものの断定, 公開年の違う特許の生の数での比較]
+  quality_checks: [発行からの年数と技術分野をそろえる, 打ち切りの補正（年・分野の平均で割るなど）を入れる, 国をまたぐときは同じ基準で数え直す]
+  human_judgment: [自己引用を除くかどうか, 被引用の多さを価値とどこまで結びつけるか]
 ---
 # 被引用数
 

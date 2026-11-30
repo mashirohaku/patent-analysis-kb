@@ -17,6 +17,8 @@ sources:
     url: https://www.japaneselawtranslation.go.jp/en/laws/view/4097
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 出願から公開までの 18 か月の空白

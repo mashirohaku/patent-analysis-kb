@@ -14,7 +14,23 @@ sources:
     url: https://www.uspto.gov/patents/basics/patent-process-overview
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [grant-rate, claim-analysis, fto-search, invalidity-search]
+  requires: [global-dossier]
+  limited_by: [application-vs-grant]
+method:
+  questions: [審査の中で権利範囲はどう絞られたか, 審査で使われた資料と使われなかった資料は何か, 重要な特許の権利は確かか, 分野ごとの拒絶されやすさや補正の傾向はどうか]
+  input:
+    required: [対象特許の経過書類（拒絶理由通知・意見書・補正書など）, 登録された請求項]
+    optional: [各国の審査経過]
+  output: [拒絶理由の種類と使われた引用文献の一覧, 補正前後の請求項の比較, 拒絶理由・補正の回数と審査期間の整理]
+  suitable_for: [侵害予防調査での権利範囲の確認, 無効資料調査での審査資料の整理, 買収や提携の前の権利の確かさの評価]
+  unsuitable_for: [査定率の統計だけでの個別特許の範囲の判断, 補正の多さからの質の高さの判断]
+  quality_checks: [登録された請求項と経過書類がそろっているか確かめる, 未取得の経過があれば結論を保留する]
+  human_judgment: [補正と意見書が権利範囲の解釈に与える影響, 抵触リスクの判断]
 ---
 # 審査経過の分析
 

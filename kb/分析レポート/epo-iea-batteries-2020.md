@@ -17,6 +17,8 @@ sources:
     url: https://www.epo.org/en/news-events/press-centre/press-release/2020/451909
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # EPO・IEA 電池と電気の貯蔵の特許 2020

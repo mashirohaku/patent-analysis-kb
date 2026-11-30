@@ -14,6 +14,8 @@ sources:
     url: https://www.inpit.go.jp/j-platpat_info/
     accessed: 2026-11-29
 verification: 未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 特許庁の特許情報標準データと API

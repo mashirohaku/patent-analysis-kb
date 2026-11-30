@@ -14,6 +14,8 @@ sources:
     url: https://www.etsi.org/intellectual-property-rights
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 標準必須特許の分析

@@ -20,7 +20,23 @@ sources:
     url: https://arxiv.org/abs/2203.05794
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  precedes: [patent-map]
+  complements: [llm-patent-analysis]
+  alternative_to: [topic-modeling]
+method:
+  questions: [分類もキーワードも共通しない技術的に近い特許群はどれか, 母集団はどんな意味のまとまりに分かれるか, 自社の技術と意味が近い他社特許はどれか]
+  input:
+    required: [母集団の文章（請求項または要約）]
+    optional: [分類コード（グループとの突き合わせのため）]
+  output: [グループの一覧（名前・件数・代表文書）, 文書の散布図（技術の地図）]
+  suitable_for: [分類の境界をまたぐ技術のまとまりの発見, パテントマップの土台づくり, 類似文書の検索]
+  unsuitable_for: [散布図の見た目の距離から近さを言うこと, 1 つの設定だけでグループの境界を確定すること, 同じグループになった理由の説明]
+  quality_checks: [複数の設定で結論が変わらないか, 距離を元のベクトルの類似度で確かめる, 使ったモデルと設定を記録したか, 代表語と代表文書を読んで根拠を示したか]
+  human_judgment: [入力の文章と埋め込みモデルの選び方, グループの数などの設定, グループの名付け]
 ---
 # 文書の埋め込みとクラスタリング
 

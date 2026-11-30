@@ -14,7 +14,22 @@ sources:
     url: https://www.wipo.int/edocs/mdocs/cws/en/cws_wk_ge_16/cws_wk_ge_16_oecd.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  precedes: [applicant-ranking, co-applicant-network]
+  limited_by: [applicant-change]
+method:
+  questions: [この母集団で同じ出願人はどれとどれか, 名寄せで出願人の順位はどう変わるか]
+  input:
+    required: [母集団の出願人欄]
+    optional: [略称・翻訳名・綴りの誤りの辞書, 親会社と子会社・合併・社名変更の情報]
+  output: [元の出願人名から名寄せ後の名前への対応表, 名寄せ前後の出願人数と上位の順位の比較]
+  suitable_for: [出願人ランキングやシェアの算出, 競合数社の出願動向の比較, 特許データと財務・投資データの接続, 共同出願の相手先のネットワーク分析]
+  unsuitable_for: [取りこぼしも混入も無い完全な名寄せ, 文字列だけでの親子会社・合併のまとめ方の判断]
+  quality_checks: [上位の出願人から人手で同一かを確かめる, 名寄せ前後の出願人数と順位を見比べる, 辞書と判断の記録を残したか確かめる]
+  human_judgment: [親子会社・合併をどこまで 1 つにまとめるか, 現在の姿で見るか出願時点の名前で見るか, 同一とみなす類似度のしきい値, 人手で確かめる範囲]
 ---
 # 出願人の名寄せ
 

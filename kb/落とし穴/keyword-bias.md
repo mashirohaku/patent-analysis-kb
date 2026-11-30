@@ -17,6 +17,8 @@ sources:
     url: https://en.wikipedia.org/wiki/Confirmation_bias
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
 ---
 # キーワードの偏りで母集団がゆがむ

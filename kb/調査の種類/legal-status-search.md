@@ -17,6 +17,8 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/legal
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
 ---
 # 権利状況調査

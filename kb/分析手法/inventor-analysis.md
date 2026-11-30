@@ -14,7 +14,23 @@ sources:
     url: https://wipo-analytics.github.io/manual/introduction.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [applicant-name-normalization]
+  complements: [co-applicant-network, applicant-ranking]
+  limited_by: [count-is-not-value]
+method:
+  questions: [競合や提携候補のキーパーソンは誰か, 研究開発チームの規模と共同の広がりはどうか, 発明者の移動から技術の移転や引き抜きが読めるか, 大学・研究機関の研究者はどんな特許活動をしているか]
+  input:
+    required: [発明者名, 出願人, 出願日, 分類]
+    optional: [所属企業・住所（同姓同名の判定のため）]
+  output: [発明者ランキング, チーム規模の推移, キーパーソンの一覧, 共発明のネットワーク図や発明者×分類の表]
+  suitable_for: [技術人材の探索, 研究開発チームの規模の把握, 大学・研究機関の特許活動の棚卸し]
+  unsuitable_for: [件数から発明者の優劣を言うこと, 所属の移動から技術の移転を確定すること, 個人の評価や勧誘の根拠]
+  quality_checks: [上位の人物の名寄せを目で確かめる, 同姓同名の別人が混ざっていないか, 筆頭のみか全発明者かの数え方を決めたか, 推測を人事や論文など別の情報で確かめる]
+  human_judgment: [同一人物かどうかの判定, 公開資料に載せる個人の情報の範囲]
 ---
 # 発明者分析
 

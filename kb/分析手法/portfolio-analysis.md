@@ -17,7 +17,22 @@ sources:
     url: https://www.nber.org/papers/w8498
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [applicant-ranking, patent-map, forward-citations]
+  limited_by: [count-is-not-value]
+method:
+  questions: [自社と競合はどの分野に厚くどこが薄いか, 件数が多く質も高い主力の分野はどこか, 件数は少ないが質の高い尖った技術はどこか]
+  input:
+    required: [名寄せ済みの対象出願人の特許群, 技術分野の区分（特許分類か独自の区分）]
+    optional: [被引用数, ファミリーの大きさ, 権利維持の長さ]
+  output: [分野×出願人ごとの指標の集計表, バブルチャートと象限のラベル]
+  suitable_for: [自社と競合の分野ごとの特許の厚みの比較, 研究開発や出願の重点分野の決定, 提携先や買収先候補の技術の偏りの確認]
+  unsuitable_for: [件数が多い分野を価値の高い分野とみなすこと]
+  quality_checks: [被引用数を同じ年・同じ分野の平均で補正したか, 新しい特許の被引用数が低く出ていないか確かめる, 分野の切り方を報告書に残したか確かめる]
+  human_judgment: [技術分野の切り口と分類の階層, 質の指標の選び方, 象限のラベルの付け方, 比べる出願人の絞り込み]
 ---
 # ポートフォリオ分析・バブルチャート
 

@@ -14,7 +14,22 @@ sources:
     url: https://www.prisma-statement.org/prisma-search
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [recall-precision, noise-reduction]
+  limited_by: [publication-lag, classification-revision]
+method:
+  questions: [前回と今回の数字の違いは何が理由か, なぜこの特許が母集団に入っていないのか, 第三者が同じ手順で母集団を作り直せるか]
+  input:
+    required: [母集団の目的と範囲（国・期間・文献種別）, 使ったデータベース名と検索した日付, 画面に入力した検索式の全文, 絞り込み条件とヒット件数]
+    optional: [人が読んで外した特許の番号と理由, 生成 AI や意味検索のモデル名・版・入力した文・取得日]
+  output: [検索ごとの式・条件・件数・変更理由の記録表, 人手で除外した特許の一覧, 作成日と版を付けた最終母集団の特許番号一覧]
+  suitable_for: [報告書の付録で母集団の作り方を示す, 半年後・1 年後の作り直しと定期監視, 担当者の交代や第三者による検証, 母集団に入っていない理由の説明]
+  unsuitable_for: [後日に式を流し直して同じ件数が出ることの保証]
+  quality_checks: [保存した式を別の日に流し件数が大きく違わないか見る, 件数の違いに更新や改訂などの理由を書き足したか確かめる, 公開する式から顧客や案件が特定できる語を除いたか確かめる]
+  human_judgment: [除外の基準（複数の人で揃える）, 本文に書く範囲と付録に回す範囲, 公開する報告書で出す範囲]
 ---
 # 検索式の記録と再現性
 

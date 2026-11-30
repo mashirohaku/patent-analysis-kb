@@ -20,7 +20,23 @@ sources:
     url: https://www.jpaa.or.jp/cms/wp-content/uploads/2026/02/patentmap_03.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [filing-trend, patent-map, growth-rate]
+  requires: [applicant-name-normalization]
+  limited_by: [publication-lag, family-double-counting]
+method:
+  questions: [技術は立ち上がり・成長・成熟・衰退のどの段階にあるか, 候補技術にまだ参入余地があるか, 競合が集まり始めた時期や撤退し始めた時期はいつか]
+  input:
+    required: [年ごとのファミリー件数（優先日または出願日基準）, 年ごとの名寄せ済みの出願人数]
+    optional: [登録件数, 市場・製品・代替技術の情報]
+  output: [成熟度マップ（出願人数×ファミリー件数の年の線）, 段階ごとの年の区切りと根拠の件数・出願人数の表]
+  suitable_for: [新規事業の候補技術の段階の見極め, 主力技術の成熟の確認と研究開発の配分の見直し, 競合の参入と撤退の時期の把握]
+  unsuitable_for: [市場での普及の段階の判断, 直近 2〜3 年の件数の下落からの衰退の断定]
+  quality_checks: [直近の件数の少なさが公開の遅れによるものでないか, 出願方針や制度の変化で件数が動いていないか, 市場・製品など特許以外の情報で裏を取る]
+  human_judgment: [段階の境目の決め方, 線の動きからの段階の解釈]
 ---
 # 技術ライフサイクル分析
 

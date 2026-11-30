@@ -14,7 +14,23 @@ sources:
     url: https://ndlsearch.ndl.go.jp/rnavi/stm/post_398
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  alternative_to: [ipc, cpc]
+  complements: [keyword-design]
+  limited_by: [classification-revision]
+method:
+  questions: [日本の公報だけで精度の高い母集団をどう作るか, 同じ技術を目的・用途・材料などの別の切り口で拾えるか]
+  input:
+    required: [代表特許に付いている FI と F ターム]
+    optional: [パテントマップガイダンスの説明文, テーマの統合・分割の情報]
+  output: [候補の FI とテーマコードの一覧, テーマ内の観点を AND でつないだ検索式, 検索式の記録]
+  suitable_for: [日本の公報だけでの精度の高い母集団づくり, 目的・用途・材料など別の切り口からの抽出, IPC・CPC では粗すぎてノイズが多い調査]
+  unsuitable_for: [海外の公報の検索, F タームが作られていないテーマの分類だけでの抽出]
+  quality_checks: [テーマの統合・分割など改廃の影響を点検する, 年代をまたいで同じ F タームで比べてよいか確かめる, F タームの無いテーマをキーワードで補ったか確かめる]
+  human_judgment: [テーマと観点の選び方, どの観点を AND で組み合わせるか]
 ---
 # FI と F ターム
 

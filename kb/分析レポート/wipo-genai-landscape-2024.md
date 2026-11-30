@@ -17,6 +17,8 @@ sources:
     url: https://www.wipo.int/web-publications/patent-landscape-report-generative-artificial-intelligence-genai/en/index.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # WIPO 生成 AI の特許ランドスケープ 2024

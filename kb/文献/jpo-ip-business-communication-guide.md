@@ -17,6 +17,8 @@ sources:
     url: https://chizai-portal.inpit.go.jp/madoguchi/iwate/news/post_76.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 特許庁 知財経営の実践に向けたコミュニケーションガイドブック

@@ -17,6 +17,8 @@ sources:
     url: https://ipbase.go.jp/learn/content/due-diligence2/pdf/due_diligence.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # M&A・投資の知財デューデリジェンス

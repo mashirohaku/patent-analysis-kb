@@ -14,6 +14,8 @@ sources:
     url: https://global.toyota/jp/newsroom/corporate/27511695.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # トヨタの電動化関連特許の無償開放

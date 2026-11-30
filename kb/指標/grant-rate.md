@@ -14,7 +14,21 @@ sources:
     url: https://www.jpo.go.jp/resources/report/nenji/2025/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  limited_by: [application-vs-grant]
+method:
+  questions: [どの出願人が通る見込みのある出願を選んで出しているか, 分野ごとに審査の厳しさや先行技術の密度は違うか]
+  input:
+    required: [出願ごとの最終処分（特許査定・拒絶査定・取り下げなど）, 出願人と出願年]
+    optional: [審査請求の件数, 技術分野]
+  output: [定義を明記した特許査定率, 出願人別・分野別の査定率, 出願年ごとの査定率の推移]
+  suitable_for: [出願人の出願前の選別の丁寧さを推し量る, 分野ごとの審査の厳しさの比較]
+  unsuitable_for: [権利の広さの判断, 国をまたいだ比較, 審査が終わっていない新しい出願年の評価]
+  quality_checks: [分母と分子の定義を明記する, 審査が出揃っていない出願年を除くか分けて追う, 出願と権利を取り違えていないか確かめる]
+  human_judgment: [分母と分子にどの定義を使うか, 査定率の高低の理由の読み]
 ---
 # 特許査定率
 

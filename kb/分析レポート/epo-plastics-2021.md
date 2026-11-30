@@ -20,6 +20,8 @@ sources:
     url: https://link.epo.org/web/patents_for_tomorrows_plastics_study_key_findings_en.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # EPO プラスチックの循環の特許 2021

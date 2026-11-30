@@ -17,7 +17,22 @@ sources:
     url: https://www.wipo.int/en/web/ip-statistics
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  complements: [filing-trend, technology-life-cycle]
+  limited_by: [publication-lag]
+method:
+  questions: [この分野・出願人の出願はどれだけの速さで増減しているか, 件数は少なくても勢いのある技術はどれか, 分野の伸びは全体の伸びより速いか]
+  input:
+    required: [年ごとの出願件数（出願日か優先日で数える）]
+    optional: [ファミリーの情報（同じ出願の重複を除く）, 比べる基準になる全体の出願件数]
+  output: [前年比, 期間を明記した年平均成長率（CAGR）, 分野の CAGR と全体の CAGR の差]
+  suitable_for: [立ち上がっている技術の候補を見つける, 成熟や縮小の兆候をつかむ]
+  unsuitable_for: [直近 1〜2 年の伸びの判断, 事業の拡大の断定, 件数が少ない分野の勢いの断定]
+  quality_checks: [始点と終点の年を明記する, 件数と一緒に報告する, 折れ線グラフで途中の山と谷を見る, 分類の改訂や制度の変更が無いか確かめる]
+  human_judgment: [始点と終点の年の選び方, 母集団と数える日付の決め方]
 ---
 # 出願の伸び率
 

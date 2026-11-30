@@ -17,7 +17,24 @@ sources:
     url: https://www.mdpi.com/2071-1050/12/7/2655
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  requires: [ipc, cpc]
+  precedes: [patent-map, whitespace-analysis]
+  complements: [technology-life-cycle]
+  limited_by: [classification-revision]
+method:
+  questions: [離れた分野の技術が交わり始めているか, 自社の技術分野はどの隣接分野と近づいているか, 分類が交わる提携先の候補はどこか]
+  input:
+    required: [特許ごとの分類コード（IPC や CPC のサブクラスなど粒度をそろえる）]
+    optional: [候補の組み合わせの特許の本文・請求項]
+  output: [分類×分類の共起表, 共起の行列・ネットワーク図, 融合が進む組み合わせの候補の一覧]
+  suitable_for: [異業種からの参入や新しい用途の芽の早期発見, 自社の技術分野と隣接分野の近づきの把握, 提携先の候補探し]
+  unsuitable_for: [融合の証明（共起は手がかりにとどまる）, まだ分類が無い新しい概念の把握]
+  quality_checks: [期待される共起の件数と比べて補正したか, 分類の改訂や付与方針の変化による見かけの増減でないか, 候補の特許を読み技術が混ざっているか確かめる]
+  human_judgment: [分類コードの粒度の決め方, 期間の区切り方, 候補が本当に融合しているかの判断]
 ---
 # 技術融合の分析（分類の共起）
 

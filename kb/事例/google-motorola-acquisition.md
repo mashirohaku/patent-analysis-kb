@@ -17,6 +17,8 @@ sources:
     url: https://techcrunch.com/2014/01/29/google-keeps-vast-majority-of-motorola-mobility-patents-in-sale-to-lenovo
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # グーグルのモトローラ・モビリティ買収と特許

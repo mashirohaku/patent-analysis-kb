@@ -17,7 +17,22 @@ sources:
     url: https://arxiv.org/abs/2504.15524
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [embedding-clustering]
+  limited_by: [llm-hallucination]
+method:
+  questions: [母集団の各件はどの独自の分類（課題・解決手段・用途）に入るか, 数千件の要約を同じ観点で書き揃えられるか, 請求項の構成要件はどう分けられるか]
+  input:
+    required: [請求項と要約, 人が作った分類の定義（含める例・含めない例つき）]
+    optional: [必要な段落に絞った明細書, 少数の件の人手の正解]
+  output: [件ごとの分類・根拠・確信度, 人の判断との一致率の記録, 同じ観点で揃えた要約]
+  suitable_for: [独自の分類の付与, 数千件の要約の書き揃え, 構成要件の分解の下ごしらえ]
+  unsuitable_for: [全件の結果を無検証で信じること, 番号・出願人・年などの事実を出させること]
+  quality_checks: [少数の件で人の判断との一致を確かめる, 無作為に抽出した件を人が再確認する, 根拠の語句が原文にあるかを照合する, 実行日とモデル名・版を記録したか]
+  human_judgment: [分類の定義と粒度, 重要な件の原文での確認]
 ---
 # 生成 AI による特許の分類・要約
 

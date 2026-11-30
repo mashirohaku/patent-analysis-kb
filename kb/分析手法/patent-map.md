@@ -20,7 +20,21 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/helpful-resources/patent-knowledge-news/assessing-life-cycle-technologies
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [filing-trend, problem-solution-matrix, technology-life-cycle, applicant-ranking, portfolio-analysis]
+method:
+  questions: [誰がどの技術に出願しているか, 混んでいる領域と空いている領域はどこか, 競合の出願は増えているか減っているか]
+  input:
+    required: [母集団の書誌（出願日・出願人・分類）]
+    optional: [公報の本文（内容解析型の分類に使う）]
+  output: [件数・時間・比率・比較の切り口の図や表, 図と「何が言えるか」の 1〜2 文]
+  suitable_for: [参入分野の出願状況の経営層への説明, 研究開発テーマ候補の混み具合の比較, 競合の出願の増減の確認]
+  unsuitable_for: [件数の多さからの技術の価値の判断, 分類軸に依らない空白の位置の断定]
+  quality_checks: [出願人の名寄せ漏れが無いか確かめる, 同じ発明の二重計上が無いか確かめる]
+  human_judgment: [目的に合う図の種類の選び方, 内容解析型の分類軸の切り方, 図から言えることの解釈（So What）]
 ---
 # パテントマップ
 

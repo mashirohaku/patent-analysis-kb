@@ -14,7 +14,22 @@ sources:
     url: https://www.nber.org/papers/w8498
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  precedes: [generality-originality]
+  validated_by: [hall-jaffe-trajtenberg-2001]
+method:
+  questions: [この特許は何の上に立っているか, 先行技術が厚く積み上がった分野か, 科学研究と近い分野か]
+  input:
+    required: [各特許の引用文献リスト]
+    optional: [引用を付けたのが出願人か審査官か, 引用先の出願年と技術分野]
+  output: [特許 1 件あたりの後方引用数, 特許文献と非特許文献に分けた引用数, 同じ国・年・分野の平均との比べ]
+  suitable_for: [技術の背景にある知識の幅と量をつかむ, 論文や共同研究先を調べる手がかり]
+  unsuitable_for: [技術的な影響を受けた系譜の断定, 国や年をまたいだそのままの比較]
+  quality_checks: [引用の取得元と付けた人を明記する, 同じ国・同じ年・同じ分野の中で比べる, 年をまたぐときは年での補正を入れる]
+  human_judgment: [審査官の引用を技術の系譜と読んでよいか, 比べる国・年・分野の範囲]
 ---
 # 引用数・後方引用
 

@@ -17,6 +17,8 @@ sources:
     url: https://www.asahi-kasei.com/jp/news/2025/ze250418_2.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 旭化成の IP ランドスケープ

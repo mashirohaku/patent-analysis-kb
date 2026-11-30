@@ -20,7 +20,22 @@ sources:
     url: https://www.jpaa.or.jp/cms/wp-content/uploads/2026/02/patentmap_03.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [patent-map, claim-analysis, llm-patent-analysis]
+  precedes: [whitespace-analysis]
+method:
+  questions: [競合はどの課題にどの手段で取り組んでいるか, 各社が集まる升目と手つかずの升目はどこか, 自社の特許はどの課題と手段に偏っているか]
+  input:
+    required: [母集団の特許の本文（課題と解決手段の記述）]
+    optional: [請求項]
+  output: [課題×解決手段の升目ごとの件数の表または泡の図, 表の読み解き]
+  suitable_for: [研究開発テーマの選定, 競合の取り組みの推測, 自社特許の偏りの点検]
+  unsuitable_for: [空の升目が機会か成り立たない組み合わせかの断定]
+  quality_checks: [機械の判定を抜き取りで確かめる, 1 件を複数の升目に入れるかを決めて報告に書く, 空の升目を公報の内容や論文で裏取りする]
+  human_judgment: [課題と解決手段の軸の切り方と粒度, 各特許をどの升目に入れるかの判定]
 ---
 # 課題×解決手段マトリクス
 

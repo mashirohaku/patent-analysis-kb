@@ -17,7 +17,21 @@ sources:
     url: https://www.uspto.gov/patents/basics/patent-process-overview
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [prosecution-history-analysis, patent-scope, llm-patent-analysis]
+method:
+  questions: [自社製品が他社の請求項に当たるか, 請求項の各要素が先行文献に書かれているか, 競合の特許群はどの要素を押さえているか, 登録された特許の範囲はどれだけ広いか]
+  input:
+    required: [請求項（独立請求項と従属請求項）, 比べる対象の資料（自社製品・先行文献・他社特許）]
+    optional: [明細書の用語の定義, 審査経過で補正された内容]
+  output: [構成要件に番号を振った分解の表, 要素ごとに「あり・なし・不明」を示すクレームチャート]
+  suitable_for: [侵害予防調査での対比, 無効資料調査での要素の確認, 競合の特許群の比較, 範囲の広さの見積もり]
+  unsuitable_for: [侵害・無効の法的な最終判断, 均等まで含めた当否の判断]
+  quality_checks: [明細書で用語の定義の広さを確かめる, 審査経過の補正を踏まえて解釈を確かめる, 機械や生成 AI の分解結果を人が目で確かめる, 従属請求項も確かめる]
+  human_judgment: [構成要件の切り分け方, 用語の広さと言い回しの解釈, 当たるかどうかの最終判断（専門家）]
 ---
 # クレーム分析・構成要件の分解
 

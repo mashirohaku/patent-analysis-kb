@@ -20,6 +20,8 @@ sources:
     url: https://link.epo.org/web/epo_patent_insight_report-quantum_computing_en.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # EPO 量子計算の特許 2023

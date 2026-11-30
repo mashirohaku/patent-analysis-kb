@@ -17,6 +17,8 @@ sources:
     url: https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/new-patent-landscape-report-wipo-covid-19-related-vaccines-and-therapeutics-2022-03-16_en
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # WIPO 新型コロナのワクチンと治療薬の特許ランドスケープ

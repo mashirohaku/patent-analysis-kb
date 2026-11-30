@@ -17,7 +17,21 @@ sources:
     url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2013/06/measuring-patent-quality_g17a22f5/5k4522wkw1r8-en.pdf
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  requires: [forward-citations, backward-citations]
+  validated_by: [hall-jaffe-trajtenberg-2001, oecd-patent-quality-indicators]
+method:
+  questions: [自分の分野の外にも役立った汎用的な技術か, 多様な分野の知識を組み合わせて生まれた特許か]
+  input:
+    required: [被引用の一覧と引用してきた特許の分類コード（一般性）, 引用した先行特許の一覧とその分類コード（独創性）]
+  output: [一般性指数（0〜1。1 に近いほど散らばりが大きい）, 独創性指数（0〜1。同じ読み方）, 同じ分類の細かさ・同じ時期の中での比べ]
+  suitable_for: [汎用技術の候補を見つける, 多様な知識を組み合わせた特許を見つける]
+  unsuitable_for: [近い分野と遠い分野の区別, 最近の特許の一般性の評価, 国・庁をまたいだ比較]
+  quality_checks: [引用の数が少ない特許は値が小さめに偏ると見る, 比べる対象の分類の細かさを揃える, 被引用を数える期間を揃える]
+  human_judgment: [使う分類の階層（細かさ）の選び方, 散らばった先が近い分類か遠い分類かの読み]
 ---
 # 一般性指数と独創性指数
 

@@ -20,6 +20,8 @@ sources:
     url: https://www.wipo.int/edocs/mdocs/mdocs/en/wipo_ip_mnl_13/wipo_ip_mnl_13_2.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # WIPO 特許ランドスケープ報告書作成のガイドライン

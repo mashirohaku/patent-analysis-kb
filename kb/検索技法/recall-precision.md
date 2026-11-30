@@ -14,7 +14,21 @@ sources:
     url: https://en.wikipedia.org/wiki/Precision_and_recall
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [noise-reduction, search-strategy-documentation]
+method:
+  questions: [拾うべき文献のうちどれだけ拾えたか, 拾った文献のうちどれだけが当たりか, 検索式を広げるべきか絞るべきか]
+  input:
+    required: [既知の当たり文献（正解の見本）のリスト, 検索式で拾った文献]
+    optional: [調査の目的と見逃しの損失の大きさ]
+  output: [見本との照合による再現率の概算, 無作為抽出による適合率の概算, F 値（再現率と適合率の調和平均）]
+  suitable_for: [検索式を広げるか絞るかの判断, 調査の種類ごとに許容する見逃しとノイズの水準の決定, 検索結果の網羅性の第三者への説明]
+  unsuitable_for: [特許調査での真の再現率の測定, 見本の選び方に左右されない網羅性の保証]
+  quality_checks: [見本が検索式の発想に近すぎないか確かめる, 無作為に 50〜100 件を読んで適合率を数える, 数字を検索式とセットで記録したか確かめる]
+  human_judgment: [再現率と適合率のどちらを優先するか, 正解の見本の選び方, 当たりかどうかの判定]
 ---
 # 再現率と適合率
 

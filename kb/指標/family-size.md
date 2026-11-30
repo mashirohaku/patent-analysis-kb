@@ -17,7 +17,22 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/helpful-resources/first-time-here/patent-families
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [forward-citations, patent-renewal]
+  limited_by: [family-double-counting]
+method:
+  questions: [出願人が価値を高く見込んでいる発明はどれか, 競合はどこの市場に力を入れているか]
+  input:
+    required: [優先権の主張関係（出願どうしのつながり）]
+    optional: [ファミリー内の出願国・地域, 使うファミリーの定義（簡易か拡大か）]
+  output: [ファミリーごとの文献の数, ファミリーごとの重複しない国・地域の数, 同じ分野の平均との比べ]
+  suitable_for: [国内だけの出願が多い母集団から本命を絞り込む, 競合が力を入れる市場の推測]
+  unsuitable_for: [技術的に優れているかどうかの判断, ファミリーが出そろわない公開前の出願の評価]
+  quality_checks: [簡易ファミリーか拡大ファミリーかを決めて書く, 母集団内のファミリーの重複を取る, 公開前の新しい出願が多くないか確かめる]
+  human_judgment: [PCT 経由の一括移行や資力の差を価値と分けて読む]
 ---
 # ファミリーサイズ
 

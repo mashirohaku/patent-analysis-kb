@@ -17,7 +17,23 @@ sources:
     url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2013/06/measuring-patent-quality_g17a22f5/5k4522wkw1r8-en.pdf
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  alternative_to: [patent-scope]
+  complements: [family-size, forward-citations, backward-citations]
+  limited_by: [count-is-not-value, country-filing-differences]
+method:
+  questions: [出願人がその特許をどれだけ重く見ているか, 守りたい技術の側面がどれだけ多いか]
+  input:
+    required: [特許ごとの請求項の本数]
+    optional: [後方引用数, 出願年と技術分野, 登録済みか審査中かの別]
+  output: [1 件あたりの請求項の数, 後方引用数で割った補正済みの値, 同じ年・分野の最大値で割った 0〜1 の値]
+  suitable_for: [価値の代理の一つとして合成指標に入れる, 同じ分野・同じ出願年の中での比較]
+  unsuitable_for: [権利範囲の広さの判断, 庁をまたいだ比較や古い特許との比較]
+  quality_checks: [登録時か公開時か、使う本数の時点を揃える, 制度や料金の変わり目をまたいでいないか確かめる, 審査中の出願が多い群は平均が高めに出ると見る]
+  human_judgment: [重要な特許は独立請求項を読んで実際の広さを確かめる]
 ---
 # 請求項の数
 

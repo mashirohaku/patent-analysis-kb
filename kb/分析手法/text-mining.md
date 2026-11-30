@@ -14,7 +14,23 @@ sources:
     url: https://arxiv.org/abs/2403.04105
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  alternative_to: [topic-modeling]
+  precedes: [problem-solution-matrix]
+  limited_by: [keyword-bias]
+method:
+  questions: [母集団にはどんな技術が含まれているか, 分類コードに現れない新しい用語や技術の組み合わせはあるか, 課題と解決手段の分類にどんな語があるか]
+  input:
+    required: [特許の要約と請求項の文章]
+    optional: [明細書全体の文章]
+  output: [頻出語の表, 共起ネットワーク図, 語のまとまりの一覧]
+  suitable_for: [母集団の技術的な内訳の最初の把握, 新しい用語や技術の組み合わせの探索, 課題と解決手段の分類を作る前の語の洗い出し]
+  unsuitable_for: [因果や技術的な依存関係の証明]
+  quality_checks: [設定を記録し複数の設定で同じ傾向が出るか確かめる, 出願人ごとの用語の違いで技術が分かれていないか, 頻度の低い語も別に見る]
+  human_judgment: [語の選び方と除外語の設定, 表記ゆれをどの語にそろえるか, 語のまとまりへの名前の付け方]
 ---
 # テキストマイニング・共起ネットワーク
 

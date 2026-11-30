@@ -17,7 +17,22 @@ sources:
     url: https://www.epo.org/en/searching-for-patents/helpful-resources/first-time-here/patent-families
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  complements: [family-size]
+  limited_by: [family-double-counting, country-filing-differences]
+method:
+  questions: [発明の数で比べると出願人の差はどうなるか, 競合はどの国の市場を重視しているか, 海外出願の比率や特定国への出願は増えているか]
+  input:
+    required: [母集団の各出願のファミリーの識別子, ファミリーごとの出願先の国・地域]
+    optional: [出願人, 出願年, PCT 出願の国内移行の有無]
+  output: [国別のファミリー数, 出願先の数の分布, 母国のみのファミリーの比率, 出願人別・年別の国の組み合わせ]
+  suitable_for: [二重計上を避けた発明の数での比較, 競合が重視する市場の把握, 事業展開の推測]
+  unsuitable_for: [出願先の数から個別案件の発明への期待を断定すること, 国が出そろっていない直近の出願の評価]
+  quality_checks: [ファミリーの定義（単純・拡大）を決めて記録したか, PCT 出願の国内移行の有無を見たか, 直近の出願の時間差を考慮したか, 拡大ファミリーが関連の薄い出願を束ねていないか]
+  human_judgment: [目的に合うファミリーの定義の選び方]
 ---
 # ファミリー分析・国別の出願戦略
 

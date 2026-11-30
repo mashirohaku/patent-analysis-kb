@@ -20,7 +20,23 @@ sources:
     url: https://www.wipo.int/en/web/classification-ipc
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  alternative_to: [ipc]
+  complements: [fi-fterm]
+  limited_by: [classification-revision]
+method:
+  questions: [米国・欧州を含む母集団をどの CPC で細かく切るか, IPC では埋もれていた小さな技術群はあるか]
+  input:
+    required: [代表特許に付いている CPC]
+    optional: [IPC だけで引いた場合の件数, 使う CPC の版]
+  output: [技術の範囲に合う CPC のグループの一覧, IPC だけで引いた場合との件数の比較, 版を併記した検索式]
+  suitable_for: [米国・欧州を含む母集団を IPC より細かく切る, 無料の検索サービスでの分類による絞り込み]
+  unsuitable_for: [改訂で意味や範囲が変わった記号のままの年次比較]
+  quality_checks: [改訂で記号の意味や範囲が変わっていないか確かめる, IPC だけで引いた場合と件数を比べる, 検索式に使った版を併記したか確かめる]
+  human_judgment: [代表特許の選び方, 技術の範囲に合うグループの選び方]
 ---
 # 共通特許分類 CPC
 

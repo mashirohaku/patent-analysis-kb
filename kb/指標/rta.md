@@ -17,7 +17,21 @@ sources:
     url: https://oecd-ilibrary.org/science-and-technology/data/oecd-science-technology-and-industry-outlook/revealed-technology-advantage-in-selected-fields_data-00673-en
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  limited_by: [count-is-not-value, country-filing-differences]
+method:
+  questions: [この国・企業はどの技術分野に偏って出願しているか, 得意な分野と手薄な分野はどこか]
+  input:
+    required: [主体（国・出願人）ごと・技術分野ごとの特許件数]
+    optional: [ファミリーの情報（同じ出願の重複を除く）, 分野の対応表]
+  output: [主体×分野の RTA の表, 1 を境にした得意・手薄の読み分け]
+  suitable_for: [件数の大小によらない構成の偏りの比較, 小さな主体が特化している分野の発見]
+  unsuitable_for: [件数が少ない主体や分野の偏りの断定, 市場の大きさと切り離した技術力の比較]
+  quality_checks: [最低件数の足切りか複数年の合算を入れる, 分類の粒度で結論が変わらないか確かめる, 平均や回帰には対称にする変換を使う]
+  human_judgment: [技術分野の分類の粒度の選び方, 出願制度や出願先の違いの混ざりの読み]
 ---
 # 顕示技術優位（RTA）
 

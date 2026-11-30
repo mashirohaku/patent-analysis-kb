@@ -17,6 +17,8 @@ sources:
     url: https://www.jpo.go.jp/resources/report/takoku/document/zaisanken_kouhyou/2022_03-summary.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # ライセンス機会の探索

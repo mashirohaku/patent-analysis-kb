@@ -17,6 +17,8 @@ sources:
     url: https://www.nber.org/papers/w2457
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # Trajtenberg 1990 被引用数で重み付けした特許件数

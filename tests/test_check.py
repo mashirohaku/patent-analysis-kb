@@ -23,7 +23,18 @@ sources:
     url: https://example.com/
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+method:
+  questions: [何が多いか]
+  input:
+    required: [書誌]
+  output: [表]
+  suitable_for: [全体像]
+  unsuitable_for: [権利範囲の判断]
+  quality_checks: [抜き取り]
+  human_judgment: [軸の選び方]
 ---
 
 # テスト
@@ -113,3 +124,58 @@ def test_underscore_folder_is_skipped(tmp_path: Path) -> None:
     write(tmp_path, "分析手法", "a", GOOD.format(id="a", related=""))
     write(tmp_path, "_tool", "x", "メモ")
     assert errors(tmp_path) == {"a": []}
+
+
+PITFALL = GOOD.replace("type: 分析手法", "type: 落とし穴")
+
+
+def test_relations_must_be_in_related_and_typed(tmp_path: Path) -> None:
+    text = GOOD.format(id="a", related="b").replace(
+        "method:", "relations:\n  limited_by: [b]\n  complements: [c]\nmethod:")
+    write(tmp_path, "分析手法", "a", text)
+    write(tmp_path, "分析手法", "b", GOOD.format(id="b", related=""))
+    errs = errors(tmp_path)["a"]
+    assert any("c が related にありません" in e for e in errs)
+    assert any("limited_by の先に 分析手法 は置けません" in e for e in errs)
+
+
+def test_unknown_relation_kind(tmp_path: Path) -> None:
+    text = GOOD.format(id="a", related="b").replace("method:", "relations:\n  likes: [b]\nmethod:")
+    write(tmp_path, "分析手法", "a", text)
+    write(tmp_path, "分析手法", "b", GOOD.format(id="b", related=""))
+    assert any("使えない種類: likes" in e for e in errors(tmp_path)["a"])
+
+
+def test_method_required_for_methods_only(tmp_path: Path) -> None:
+    no_method = GOOD.split("method:")[0] + "---" + GOOD.split("---", 2)[2]
+    write(tmp_path, "分析手法", "a", no_method.format(id="a", related=""))
+    write(tmp_path, "落とし穴", "p", no_method.replace("type: 分析手法", "type: 落とし穴").format(id="p", related=""))
+    errs = errors(tmp_path)
+    assert any("method がありません" in e for e in errs["a"])
+    assert errs["p"] == []
+
+
+def test_method_keys_are_checked(tmp_path: Path) -> None:
+    text = GOOD.format(id="a", related="").replace("  human_judgment: [軸の選び方]\n", "  extra: [x]\n")
+    write(tmp_path, "分析手法", "a", text)
+    errs = errors(tmp_path)["a"]
+    assert any("method.human_judgment がありません" in e for e in errs)
+    assert any("使えないキー: extra" in e for e in errs)
+
+
+def test_status_and_next_review(tmp_path: Path) -> None:
+    text = GOOD.format(id="a", related="").replace("status: 現行", "status: 休止").replace(
+        "next_review: 2027-11-30", "next_review: 来年")
+    write(tmp_path, "分析手法", "a", text)
+    errs = errors(tmp_path)["a"]
+    assert any("status に使えない値" in e for e in errs)
+    assert any("next_review は YYYY-MM-DD" in e for e in errs)
+
+
+def test_index_has_method_table_and_reverse(tmp_path: Path) -> None:
+    text = GOOD.format(id="a", related="p").replace("method:", "relations:\n  limited_by: [p]\nmethod:")
+    write(tmp_path, "分析手法", "a", text)
+    write(tmp_path, "落とし穴", "p", PITFALL.format(id="p", related=""))
+    out = check.build_index(check.load_all(tmp_path))
+    assert "| 何が多いか | 権利範囲の判断 |" in out
+    assert "(kb/落とし穴/p.md) ← [テスト](kb/分析手法/a.md)" in out

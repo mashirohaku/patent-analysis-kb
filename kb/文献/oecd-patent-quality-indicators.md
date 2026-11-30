@@ -14,6 +14,8 @@ sources:
     url: https://ideas.repec.org/p/oec/stiaaa/2013-3-en.html
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # OECD 特許の質の指標

@@ -17,7 +17,23 @@ sources:
     url: https://www.oecd.org/en/publications/measuring-patent-quality_5k4522wkw1r8-en.html
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
+relations:
+  requires: [ipc]
+  alternative_to: [claim-count]
+  limited_by: [classification-revision, count-is-not-value]
+method:
+  questions: [その特許は技術的にどれだけ広い範囲にまたがるか, 技術的・市場的な価値が高い可能性があるか]
+  input:
+    required: [特許ごとの IPC コードの一覧]
+    optional: [出願年と技術分野（規格化に使う）]
+  output: [IPC の 4 桁サブクラスの種類数, 出願年・分野の最大値で割った 0〜1 の値]
+  suitable_for: [価値の代理の一つとして質の指標に入れる, 同じ分野・同じ出願年の中での比較]
+  unsuitable_for: [実際の事業での使われ方の判断, 請求項の権利範囲の広さの判断, 化学と電気など分野をまたいだ比較]
+  quality_checks: [分野と出願年を揃えて比べる, 年をまたぐときは分類の版の違いを補正する, 4 桁のサブクラスで数えているか確かめる]
+  human_judgment: [広さの実体を請求項を読んで確かめる]
 ---
 # 特許の広さ（特許スコープ）
 

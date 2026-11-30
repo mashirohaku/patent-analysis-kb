@@ -36,10 +36,27 @@ STAGES = ("目的設定", "母集団作成", "前処理", "分析", "解釈", "�
 PURPOSES = ("経営戦略", "事業開発", "研究開発", "知財実務", "投資・提携", "政策")
 LEVELS = ("入門", "実務", "応用")
 VERIFICATION = ("確認済み", "一部未検証", "未検証")
+STATUSES = ("現行", "非推奨", "廃止")
 REQUIRED = (
     "id", "title", "type", "stage", "purpose", "level", "tags", "origin",
-    "related", "sources", "verification", "updated",
+    "related", "sources", "verification", "status", "next_review", "updated",
 )
+# 手法の仲間（調べる・探す・読み解く・測る）
+METHOD_FAMILY = ("調査の種類", "検索技法", "分析手法", "指標")
+# 関係の種類と、関係の先に置ける type
+RELATION_TARGETS: dict[str, tuple[str, ...]] = {
+    "requires": METHOD_FAMILY + ("データソース",),
+    "precedes": METHOD_FAMILY,
+    "complements": METHOD_FAMILY + ("データソース",),
+    "alternative_to": METHOD_FAMILY,
+    "limited_by": ("落とし穴",),
+    "validated_by": ("文献",),
+    "demonstrated_by": ("事例", "分析レポート"),
+}
+# method 欄を必須にする type と、その欄の必須キー
+METHOD_TYPES = ("検索技法", "分析手法", "指標")
+METHOD_KEYS = ("questions", "input", "output", "suitable_for", "unsuitable_for",
+               "quality_checks", "human_judgment")
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 CITE_RE = re.compile(r"\[S(\d+)\]")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -112,8 +129,12 @@ def check_item(item: Item) -> None:
         item.errors.append(f"level に使えない値: {m['level']}")
     if m.get("verification") and m["verification"] not in VERIFICATION:
         item.errors.append(f"verification に使えない値: {m['verification']}")
-    if m.get("updated") and not DATE_RE.match(str(m["updated"])):
-        item.errors.append("updated は YYYY-MM-DD で書きます")
+    if m.get("status") and m["status"] not in STATUSES:
+        item.errors.append(f"status に使えない値: {m['status']}")
+    for key in ("updated", "next_review"):
+        if m.get(key) and not DATE_RE.match(str(m[key])):
+            item.errors.append(f"{key} は YYYY-MM-DD で書きます")
+    check_method(item)
     sources = m.get("sources") or []
     if not isinstance(sources, list) or not sources:
         item.errors.append("sources が 1 件もありません")
@@ -138,6 +159,68 @@ def check_item(item: Item) -> None:
             item.errors.append(f"{label}が含まれています")
 
 
+def _strings(value: Any) -> bool:
+    """空でない文字列のリストかどうか."""
+    return isinstance(value, list) and bool(value) and all(
+        isinstance(v, str) and v.strip() for v in value)
+
+
+def check_method(item: Item) -> None:
+    """手法の欄（問い・入出力・向き不向き・確かめ方・人の判断）を確かめる."""
+    m = item.meta
+    method = m.get("method")
+    if method is None:
+        if m.get("type") in METHOD_TYPES:
+            item.errors.append("method がありません（検索技法・分析手法・指標は必須）")
+        return
+    if not isinstance(method, dict):
+        item.errors.append("method は辞書で書きます")
+        return
+    for key in method:
+        if key not in METHOD_KEYS:
+            item.errors.append(f"method に使えないキー: {key}")
+    for key in METHOD_KEYS:
+        if key not in method:
+            item.errors.append(f"method.{key} がありません")
+        elif key == "input":
+            inp = method["input"]
+            if not isinstance(inp, dict) or not _strings(inp.get("required")):
+                item.errors.append("method.input.required は文字列のリストで書きます")
+            elif set(inp) - {"required", "optional"}:
+                item.errors.append("method.input に使えるのは required と optional だけです")
+            elif "optional" in inp and not _strings(inp["optional"]):
+                item.errors.append("method.input.optional は文字列のリストで書きます")
+        elif not _strings(method[key]):
+            item.errors.append(f"method.{key} は文字列のリストで書きます")
+
+
+def check_relations(it: Item, by_id: dict[str, Item]) -> None:
+    """relations の種類・先・向きを確かめる. 先は related に入っている項目に限る."""
+    rel = it.meta.get("relations")
+    if rel is None:
+        return
+    if not isinstance(rel, dict):
+        it.errors.append("relations は辞書で書きます")
+        return
+    related = set(_as_list(it.meta.get("related")))
+    seen: dict[str, str] = {}
+    for kind, targets in rel.items():
+        if kind not in RELATION_TARGETS:
+            it.errors.append(f"relations に使えない種類: {kind}")
+            continue
+        for t in _as_list(targets):
+            if t not in related:
+                it.errors.append(f"relations.{kind} の {t} が related にありません")
+                continue
+            if t in seen:
+                it.errors.append(f"{t} が relations の {seen[t]} と {kind} の両方にあります")
+            seen[t] = kind
+            target = by_id.get(t)
+            if target and target.meta.get("type") not in RELATION_TARGETS[kind]:
+                it.errors.append(
+                    f"relations.{kind} の先に {target.meta.get('type')} は置けません（{t}）")
+
+
 def load_all(kb: Path = KB) -> list[Item]:
     """kb/ の全項目を読み、個別の検査と相互参照の検査をする."""
     # 先頭が _ のフォルダ（手元の道具が作る補助フォルダなど）は項目として扱わない
@@ -157,6 +240,9 @@ def load_all(kb: Path = KB) -> list[Item]:
                 it.errors.append(f"related の {r} が見つかりません")
             elif r == it.meta.get("id"):
                 it.errors.append("related に自分自身が入っています")
+    by_id = {it.meta["id"]: it for it in items if it.meta.get("id")}
+    for it in items:
+        check_relations(it, by_id)
     return items
 
 
@@ -171,7 +257,8 @@ def build_index(items: list[Item]) -> str:
     lines = [
         "# 一覧", "",
         f"全 {len(items)} 件（{date.today().isoformat()} 生成。`scripts/check.py --index` で作り直す）", "",
-        "- [種類ごと](#種類ごと)", "- [段階ごと](#段階ごと)", "- [目的ごと](#目的ごと)", "",
+        "- [種類ごと](#種類ごと)", "- [段階ごと](#段階ごと)", "- [目的ごと](#目的ごと)",
+        "- [手法の早見表](#手法の早見表)", "- [関係の逆引き](#関係の逆引き)", "",
         "## 種類ごと", "",
     ]
     for folder, typ in FOLDER_TYPE.items():
@@ -202,7 +289,64 @@ def build_index(items: list[Item]) -> str:
             lines += [f"### {v}（{len(group)} 件）", ""]
             lines += [f"- {it.meta.get('type', '')}: {_link(it)}" for it in group]
             lines.append("")
+    lines += _method_table(items)
+    lines += _reverse_relations(items)
     return "\n".join(lines)
+
+
+def _cell(values: Any) -> str:
+    """表の升目用に、リストを「／」でつなぐ（| は表を壊すので置き換える）."""
+    return "／".join(str(v).replace("|", "｜") for v in _as_list(values))
+
+
+def _method_table(items: list[Item]) -> list[str]:
+    """検索技法・分析手法・指標を、答える問いと向かない用途で引ける表."""
+    lines = ["## 手法の早見表", "",
+             "検索技法・分析手法・指標が答える問いと、その手法では言えないこと。", ""]
+    for typ in METHOD_TYPES:
+        group = sorted((it for it in items if it.meta.get("type") == typ
+                        and isinstance(it.meta.get("method"), dict)),
+                       key=lambda x: str(x.meta.get("title", "")))
+        if not group:
+            continue
+        lines += [f"### {typ}", "", "| 名前 | 答える問い | 言えないこと |", "|---|---|---|"]
+        for it in group:
+            m = it.meta["method"]
+            lines.append(f"| {_link(it)} | {_cell(m.get('questions'))} | {_cell(m.get('unsuitable_for'))} |")
+        lines.append("")
+    return lines
+
+
+REVERSE_HEADINGS = (
+    ("limited_by", "落とし穴", "この落とし穴に気をつける項目"),
+    ("validated_by", "文献", "この文献を根拠にする項目"),
+    ("demonstrated_by", "事例・分析レポート", "この事例・レポートで使われている項目"),
+    ("alternative_to", "別の手法", "同じ問いに答える別の手法"),
+)
+
+
+def _reverse_relations(items: list[Item]) -> list[str]:
+    """relations を先の項目から引けるように並べ直す."""
+    by_id = {it.meta.get("id"): it for it in items}
+    lines = ["## 関係の逆引き", "",
+             "各項目の relations を、関係の先の項目から引けるように並べ直したもの。", ""]
+    for kind, _label, heading in REVERSE_HEADINGS:
+        back: dict[str, list[Item]] = {}
+        for it in items:
+            rel = it.meta.get("relations")
+            if isinstance(rel, dict):
+                for t in _as_list(rel.get(kind)):
+                    back.setdefault(t, []).append(it)
+        if not back:
+            continue
+        lines += [f"### {heading}（{kind}）", ""]
+        for t in sorted(back, key=lambda x: str(by_id[x].meta.get("title", "")) if x in by_id else x):
+            if t not in by_id:
+                continue
+            srcs = "、".join(_link(s) for s in sorted(back[t], key=lambda x: str(x.meta.get("title", ""))))
+            lines.append(f"- {_link(by_id[t])} ← {srcs}")
+        lines.append("")
+    return lines
 
 
 def main() -> int:

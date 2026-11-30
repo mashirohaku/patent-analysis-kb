@@ -14,6 +14,8 @@ sources:
     url: https://fortune.com/2014/06/12/elon-musk-offers-teslas-patents-to-everyone/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # テスラの特許開放

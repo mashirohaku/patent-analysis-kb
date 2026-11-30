@@ -17,6 +17,8 @@ sources:
     url: https://www.jpo.go.jp/system/design/gaiyo/seidogaiyo/document/isyou_kaisei_2019/image-chosa-manual.pdf
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # 意匠調査

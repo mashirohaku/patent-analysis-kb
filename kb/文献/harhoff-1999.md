@@ -14,6 +14,8 @@ sources:
     url: https://ideas.repec.org/a/tpr/restat/v81y1999i3p511-515.html
     accessed: 2026-11-29
 verification: 確認済み
+status: 現行
+next_review: 2027-11-30
 updated: 2026-11-29
 ---
 # Harhoff ほか 1999 特許の価値と被引用

@@ -17,7 +17,23 @@ sources:
     url: https://wipo-analytics.github.io/handbook/
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
+relations:
+  precedes: [main-path-analysis]
+  complements: [forward-citations, backward-citations]
+  limited_by: [count-is-not-value]
+method:
+  questions: [分野で広く参照される基本特許の候補はどれか, どの企業の技術がどの企業に参照されているか, 被引用数で見て価値の高い特許の候補はどれか]
+  input:
+    required: [母集団の特許の引用データ（後方引用・前方引用）]
+    optional: [出願年と分野（被引用数の補正のため）, 出願人（自己引用と引用マトリクスのため）, 非特許文献の引用]
+  output: [被引用数の上位特許の一覧, 出願人×出願人の引用マトリクス, 同じ年・分野の平均で補正した被引用数]
+  suitable_for: [基本特許の候補探し, 企業間の技術の流れの推測, 特許の価値評価の材料]
+  unsuitable_for: [被引用数だけで事業上の重要さを断定すること, 直近の特許の評価, 補正なしでの国をまたいだ被引用数の比較]
+  quality_checks: [年代と分野で被引用数を補正したか, 母集団の国・公報で引用データが取れるか, 上位特許の請求項と明細書を読み引用が多い理由を確かめる, 審査官と出願人の引用の混ざり方を国ごとに確かめる]
+  human_judgment: [数える対象（前方・後方・非特許文献・自己引用）の選び方, 上位特許が基本的な構成か周辺技術かの判断]
 ---
 # 引用分析
 

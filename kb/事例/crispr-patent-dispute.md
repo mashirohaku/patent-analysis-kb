@@ -17,6 +17,8 @@ sources:
     url: https://www.dlapiper.com/en/insights/publications/synthesis/2025/federal-circuit-draws-a-crisp-line-between-conception-and-reduction-to-practice
     accessed: 2026-11-29
 verification: 一部未検証
+status: 現行
+next_review: 2027-02-28
 updated: 2026-11-29
 ---
 # CRISPR-Cas9 の特許をめぐる争い
