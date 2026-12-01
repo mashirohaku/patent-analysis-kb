@@ -1,6 +1,6 @@
 # 一覧
 
-全 147 件（2026-11-30 生成。`scripts/check.py --index` で作り直す）
+全 155 件（2026-12-01 生成。`scripts/check.py --index` で作り直す）
 
 - [種類ごと](#種類ごと)
 - [段階ごと](#段階ごと)
@@ -41,10 +41,11 @@
 | [無効資料調査](kb/調査の種類/invalidity-search.md) | 目的設定・母集団作成・解釈 | 知財実務・事業開発 | 実務 | 一部未検証 |
 | [非特許文献調査](kb/調査の種類/non-patent-literature-search.md) | 母集団作成 | 知財実務・研究開発 | 実務 | 一部未検証 |
 
-### 検索技法（12 件）
+### 検索技法（13 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
+| [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md) | 母集団作成・解釈 | 知財実務・研究開発・事業開発 | 応用 | 確認済み |
 | [FI と F ターム](kb/検索技法/fi-fterm.md) | 母集団作成 | 知財実務・研究開発 | 実務 | 一部未検証 |
 | [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md) | 母集団作成 | 知財実務・研究開発・経営戦略 | 入門 | 一部未検証 |
 | [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md) | 母集団作成・前処理 | 知財実務・経営戦略・研究開発 | 実務 | 一部未検証 |
@@ -58,7 +59,7 @@
 | [概念検索・セマンティック検索](kb/検索技法/semantic-search.md) | 母集団作成・分析 | 知財実務・研究開発・事業開発 | 応用 | 一部未検証 |
 | [近傍演算とトランケーション](kb/検索技法/proximity-operators.md) | 母集団作成 | 知財実務・研究開発 | 実務 | 一部未検証 |
 
-### 分析手法（24 件）
+### 分析手法（25 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -81,6 +82,7 @@
 | [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 応用 | 一部未検証 |
 | [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) | 分析・解釈 | 研究開発・事業開発・経営戦略 | 応用 | 確認済み |
 | [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md) | 前処理 | 経営戦略・研究開発・知財実務・事業開発 | 実務 | 確認済み |
+| [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md) | 前処理・分析 | 経営戦略・研究開発・事業開発 | 応用 | 一部未検証 |
 | [独自分類の設計と付与](kb/分析手法/custom-classification.md) | 前処理・分析 | 経営戦略・研究開発・事業開発・知財実務 | 実務 | 一部未検証 |
 | [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md) | 前処理・分析 | 知財実務・研究開発・事業開発 | 応用 | 一部未検証 |
 | [発明者分析](kb/分析手法/inventor-analysis.md) | 前処理・分析・解釈 | 研究開発・事業開発・投資・提携 | 実務 | 一部未検証 |
@@ -124,11 +126,12 @@
 | [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md) | 分析・解釈・報告・活用 | 研究開発・経営戦略・事業開発 | 実務 | 一部未検証 |
 | [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md) | 分析・解釈・報告・活用 | 経営戦略・事業開発・研究開発 | 実務 | 一部未検証 |
 
-### 事例（11 件）
+### 事例（12 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
 | [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
+| [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md) | 母集団作成・解釈 | 知財実務・政策 | 実務 | 一部未検証 |
 | [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
 | [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md) | 解釈・報告・活用 | 経営戦略・知財実務・政策 | 応用 | 一部未検証 |
 | [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md) | 解釈・報告・活用 | 経営戦略・投資・提携 | 実務 | 一部未検証 |
@@ -159,15 +162,20 @@
 | [特許庁 特許出願技術動向調査](kb/分析レポート/jpo-tech-trend-surveys.md) | 目的設定・母集団作成・分析・報告・活用 | 研究開発・政策・経営戦略 | 入門 | 一部未検証 |
 | [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md) | 目的設定・分析・解釈 | 知財実務・政策・経営戦略 | 入門 | 一部未検証 |
 
-### 文献（12 件）
+### 文献（17 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
 | [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md) | 分析・解釈 | 研究開発・知財実務・経営戦略 | 応用 | 確認済み |
 | [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md) | 分析・解釈 | 研究開発・政策・経営戦略 | 応用 | 一部未検証 |
+| [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md) | 母集団作成・分析・報告・活用 | 知財実務・研究開発・経営戦略 | 応用 | 確認済み |
 | [NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）](kb/文献/hall-jaffe-trajtenberg-2001.md) | 前処理・分析 | 研究開発・政策 | 応用 | 一部未検証 |
 | [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md) | 分析・解釈 | 政策・知財実務・研究開発 | 応用 | 一部未検証 |
 | [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md) | 前処理・分析・解釈 | 政策・研究開発・経営戦略 | 応用 | 未検証 |
+| [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md) | 母集団作成・分析・解釈 | 知財実務・研究開発 | 応用 | 確認済み |
+| [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md) | 母集団作成・解釈 | 知財実務・研究開発 | 応用 | 一部未検証 |
+| [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md) | 母集団作成・分析 | 知財実務・研究開発・事業開発 | 応用 | 確認済み |
+| [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md) | 母集団作成・分析・解釈 | 知財実務・事業開発 | 応用 | 確認済み |
 | [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md) | 分析・解釈 | 研究開発・政策・経営戦略 | 応用 | 一部未検証 |
 | [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md) | 母集団作成・前処理・分析・報告・活用 | 知財実務・研究開発・政策 | 実務 | 一部未検証 |
 | [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md) | 目的設定・母集団作成・報告・活用 | 政策・知財実務・研究開発 | 入門 | 一部未検証 |
@@ -255,7 +263,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 母集団作成（54 件）
+### 母集団作成（61 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [母集団が結論を決める](kb/考え方/population-determines-conclusion.md)
@@ -269,6 +277,7 @@
 - 調査の種類: [権利状況調査](kb/調査の種類/legal-status-search.md)
 - 調査の種類: [無効資料調査](kb/調査の種類/invalidity-search.md)
 - 調査の種類: [非特許文献調査](kb/調査の種類/non-patent-literature-search.md)
+- 検索技法: [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)
 - 検索技法: [FI と F ターム](kb/検索技法/fi-fterm.md)
 - 検索技法: [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -287,8 +296,14 @@
 - ユースケース: [技術シーズの用途探索](kb/ユースケース/use-discovery.md)
 - ユースケース: [提携先・共同研究先の探索](kb/ユースケース/partner-search.md)
 - ユースケース: [標準必須特許の分析](kb/ユースケース/sep-analysis.md)
+- 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 分析レポート: [WIPO 新型コロナのワクチンと治療薬の特許ランドスケープ](kb/分析レポート/wipo-covid-vaccines-2022.md)
 - 分析レポート: [特許庁 特許出願技術動向調査](kb/分析レポート/jpo-tech-trend-surveys.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
+- 文献: [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md)
+- 文献: [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md)
+- 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
+- 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
@@ -312,7 +327,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 前処理（28 件）
+### 前処理（29 件）
 
 - 調査の種類: [パテントファミリー調査](kb/調査の種類/patent-family-search.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -322,6 +337,7 @@
 - 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
 - 分析手法: [分類付与の精度の確かめ方：抜き取りと一致率](kb/分析手法/classification-accuracy-check.md)
 - 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)
 - 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
@@ -343,7 +359,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 分析（103 件）
+### 分析（108 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -368,6 +384,7 @@
 - 分析手法: [技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
+- 分析手法: [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)
 - 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
@@ -419,9 +436,13 @@
 - 分析レポート: [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md)
 - 文献: [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md)
 - 文献: [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
 - 文献: [NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）](kb/文献/hall-jaffe-trajtenberg-2001.md)
 - 文献: [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md)
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
+- 文献: [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md)
+- 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
+- 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
@@ -449,7 +470,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 解釈（93 件）
+### 解釈（98 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -465,6 +486,7 @@
 - 調査の種類: [先行技術調査](kb/調査の種類/prior-art-search.md)
 - 調査の種類: [権利状況調査](kb/調査の種類/legal-status-search.md)
 - 調査の種類: [無効資料調査](kb/調査の種類/invalidity-search.md)
+- 検索技法: [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)
 - 検索技法: [再現率と適合率](kb/検索技法/recall-precision.md)
 - 分析手法: [クレーム分析・構成要件の分解](kb/分析手法/claim-analysis.md)
 - 分析手法: [トピックモデル](kb/分析手法/topic-modeling.md)
@@ -508,6 +530,7 @@
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
+- 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
 - 事例: [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md)
@@ -528,6 +551,9 @@
 - 文献: [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md)
 - 文献: [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md)
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
+- 文献: [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md)
+- 文献: [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md)
+- 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - データソース: [グローバル・ドシエ](kb/データソース/global-dossier.md)
 - 落とし穴: [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md)
@@ -545,7 +571,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 報告・活用（53 件）
+### 報告・活用（54 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -585,6 +611,7 @@
 - 分析レポート: [EPO・IEA 電池と電気の貯蔵の特許 2020](kb/分析レポート/epo-iea-batteries-2020.md)
 - 分析レポート: [WIPO 特許ランドスケープ報告書の一覧](kb/分析レポート/wipo-plr-collection.md)
 - 分析レポート: [特許庁 特許出願技術動向調査](kb/分析レポート/jpo-tech-trend-surveys.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
@@ -603,7 +630,7 @@
 
 ## 目的ごと
 
-### 経営戦略（113 件）
+### 経営戦略（115 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -642,6 +669,7 @@
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
 - 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)
 - 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [課題×解決手段マトリクス](kb/分析手法/problem-solution-matrix.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
@@ -693,6 +721,7 @@
 - 分析レポート: [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md)
 - 文献: [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md)
 - 文献: [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
@@ -719,7 +748,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 事業開発（70 件）
+### 事業開発（74 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -736,6 +765,7 @@
 - 調査の種類: [意匠調査](kb/調査の種類/design-search.md)
 - 調査の種類: [権利状況調査](kb/調査の種類/legal-status-search.md)
 - 調査の種類: [無効資料調査](kb/調査の種類/invalidity-search.md)
+- 検索技法: [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)
 - 検索技法: [出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)
 - 検索技法: [検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)
 - 検索技法: [概念検索・セマンティック検索](kb/検索技法/semantic-search.md)
@@ -754,6 +784,7 @@
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
 - 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)
 - 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
@@ -778,6 +809,8 @@
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
 - 事例: [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md)
+- 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
+- 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
 - データソース: [Google Patents](kb/データソース/google-patents.md)
@@ -792,7 +825,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 研究開発（96 件）
+### 研究開発（102 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -807,6 +840,7 @@
 - 調査の種類: [先行技術調査](kb/調査の種類/prior-art-search.md)
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
 - 調査の種類: [非特許文献調査](kb/調査の種類/non-patent-literature-search.md)
+- 検索技法: [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)
 - 検索技法: [FI と F ターム](kb/検索技法/fi-fterm.md)
 - 検索技法: [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -831,6 +865,7 @@
 - 分析手法: [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)
 - 分析手法: [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md)
 - 分析手法: [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md)
+- 分析手法: [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)
 - 分析手法: [独自分類の設計と付与](kb/分析手法/custom-classification.md)
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
@@ -864,9 +899,13 @@
 - 分析レポート: [特許庁 特許出願技術動向調査](kb/分析レポート/jpo-tech-trend-surveys.md)
 - 文献: [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md)
 - 文献: [Hummon と Doreian 1989 主経路分析](kb/文献/hummon-doreian-1989.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
 - 文献: [NBER 特許引用データファイル（Hall・Jaffe・Trajtenberg 2001）](kb/文献/hall-jaffe-trajtenberg-2001.md)
 - 文献: [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md)
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
+- 文献: [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md)
+- 文献: [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md)
+- 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
@@ -891,7 +930,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 知財実務（77 件）
+### 知財実務（84 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -909,6 +948,7 @@
 - 調査の種類: [権利状況調査](kb/調査の種類/legal-status-search.md)
 - 調査の種類: [無効資料調査](kb/調査の種類/invalidity-search.md)
 - 調査の種類: [非特許文献調査](kb/調査の種類/non-patent-literature-search.md)
+- 検索技法: [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)
 - 検索技法: [FI と F ターム](kb/検索技法/fi-fterm.md)
 - 検索技法: [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -943,12 +983,18 @@
 - ユースケース: [係争リスクの監視](kb/ユースケース/litigation-risk-monitoring.md)
 - ユースケース: [標準必須特許の分析](kb/ユースケース/sep-analysis.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
+- 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
 - 分析レポート: [WIPO 世界知的所有権指標](kb/分析レポート/wipo-world-ip-indicators.md)
 - 分析レポート: [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md)
 - 文献: [Harhoff ほか 1999 特許の価値と被引用](kb/文献/harhoff-1999.md)
+- 文献: [Jiang ほか 2026 特許の一生を通じた大規模言語モデルの体系的レビュー](kb/文献/llm-patent-lifecycle-review-2026.md)
 - 文献: [OECD 特許の質の指標](kb/文献/oecd-patent-quality-indicators.md)
+- 文献: [PANORAMA 2025 審査の判断の跡を残した特許データと評価基準](kb/文献/panorama-2025.md)
+- 文献: [PatEx-Gym 2026 AI が自ら探す先行技術調査の評価基盤](kb/文献/patex-gym-2026.md)
+- 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
+- 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
@@ -1018,7 +1064,7 @@
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 - 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 
-### 政策（40 件）
+### 政策（41 件）
 
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
 - 分析手法: [ファミリー単位への集約](kb/分析手法/family-aggregation.md)
@@ -1031,6 +1077,7 @@
 - 指標: [集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
 - 指標: [顕示技術優位（RTA）](kb/指標/rta.md)
 - ユースケース: [政策立案での技術動向把握](kb/ユースケース/policy-making.md)
+- 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
 - 分析レポート: [EPO プラスチックの循環の特許 2021](kb/分析レポート/epo-plastics-2021.md)
 - 分析レポート: [EPO 第 4 次産業革命の特許 2020](kb/分析レポート/epo-4ir-2020.md)
@@ -1148,6 +1195,7 @@
 
 | 名前 | 答える問い | 言えないこと |
 |---|---|---|
+| [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md) | この発明の新規性を崩しうる文献はどこにあるか／人の検索式で取りこぼした型の文献は無いか | 新規性・進歩性の結論をそのまま採ること／網羅性を保証すべき調査を AI だけで済ませること |
 | [FI と F ターム](kb/検索技法/fi-fterm.md) | 日本の公報だけで精度の高い母集団をどう作るか／同じ技術を目的・用途・材料などの別の切り口で拾えるか | 海外の公報の検索／F タームが作られていないテーマの分類だけでの抽出 |
 | [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md) | 調べたい技術はどの概念に分けられるか／概念ごとに言い換えの語は何があるか／抜けと混入のどちらを優先するか | 語を増やして再現率と適合率を同時に上げること／思い込みの語だけで偏りの無い母集団を作ること |
 | [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md) | 母集団にどれだけノイズが混ざっているか／ノイズは何が原因で混ざったか／除外条件が当たりの文献まで削っていないか | 件数の多いテーマでのノイズの割合の確定／再現率を下げずに適合率だけを上げること |
@@ -1184,6 +1232,7 @@
 | [技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md) | 離れた分野の技術が交わり始めているか／自社の技術分野はどの隣接分野と近づいているか／分類が交わる提携先の候補はどこか | 融合の証明（共起は手がかりにとどまる）／まだ分類が無い新しい概念の把握 |
 | [文書の埋め込みとクラスタリング](kb/分析手法/embedding-clustering.md) | 分類もキーワードも共通しない技術的に近い特許群はどれか／母集団はどんな意味のまとまりに分かれるか／自社の技術と意味が近い他社特許はどれか | 散布図の見た目の距離から近さを言うこと／1 つの設定だけでグループの境界を確定すること／同じグループになった理由の説明 |
 | [書誌データの整形：欠け・表記ゆれ・重複](kb/分析手法/bibliographic-data-cleansing.md) | 取り出した書誌のどこが欠け、どこの形が揃っていないか／1 つの欄に複数の値が入った件をどう数えるか／同じ公報や事務的な再公開が二重に入っていないか | 検索の当たり外れ（目的との関係）の判断／文字列だけでの企業グループの判断 |
+| [構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md) | キーワードでは拾いにくい細かい技術区分に、各件をどう振り分けるか／技術×用途の表のどの升目に誰が出願しているか | 根拠の原文を確かめずに結論に使うこと／権利範囲の判断 |
 | [独自分類の設計と付与](kb/分析手法/custom-classification.md) | 母集団を事業や研究の見方に合う技術の区分にどう分けるか／各件はどの区分に入るか／区分ごとの件数・出願人・時期はどうなっているか | 別の報告書の区分との数字の直接比較／区分の切り方に左右されない結論を出すこと |
 | [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md) | 母集団の各件はどの独自の分類（課題・解決手段・用途）に入るか／数千件の要約を同じ観点で書き揃えられるか／請求項の構成要件はどう分けられるか | 全件の結果を無検証で信じること／番号・出願人・年などの事実を出させること |
 | [発明者分析](kb/分析手法/inventor-analysis.md) | 競合や提携候補のキーパーソンは誰か／研究開発チームの規模と共同の広がりはどうか／発明者の移動から技術の移転や引き抜きが読めるか／大学・研究機関の研究者はどんな特許活動をしているか | 件数から発明者の優劣を言うこと／所属の移動から技術の移転を確定すること／個人の評価や勧誘の根拠 |
@@ -1220,7 +1269,7 @@
 - [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) ← [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許査定率](kb/指標/grant-rate.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
 - [分類の改訂](kb/落とし穴/classification-revision.md) ← [FI と F ターム](kb/検索技法/fi-fterm.md)、[共通特許分類 CPC](kb/検索技法/cpc.md)、[国際特許分類 IPC](kb/検索技法/ipc.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)
 - [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) ← [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
-- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 - [結論ありきの分析](kb/落とし穴/confirmation-bias.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 - [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)

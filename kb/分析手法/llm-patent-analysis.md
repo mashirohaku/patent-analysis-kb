@@ -16,10 +16,13 @@ sources:
   - title: 'IPBench（Wang ら, 2025）'
     url: https://arxiv.org/abs/2504.15524
     accessed: 2026-11-29
+  - title: 'Large language models in the patent lifecycle: A systematic review（Jiang ほか, World Patent Information, 2026, 102506）'
+    url: https://doi.org/10.1016/j.wpi.2026.102506
+    accessed: 2026-12-01
 verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
-updated: 2026-11-29
+updated: 2026-12-01
 relations:
   complements: [embedding-clustering]
   limited_by: [llm-hallucination]
@@ -67,7 +70,7 @@ IPBench は、知的財産分野の知識を測る 8 制度・20 課題のベン
 
 - 同じ指示でも出力が揺れる。温度設定を下げ、実行日とモデル名・版を記録する。
 - 要約は、元にない内容を足したり、技術用語を言い換えて意味を変えたりすることがある。重要な件は原文に当たる。
-- 番号・出願人・年のような事実は、LLM に思い出させず、データベースの値を使う。
+- 番号・出願人・年のような事実は、LLM に思い出させず、データベースの値を使う。2018〜2026 年初めの査読付き研究 129 件を整理した体系的レビューでも、作り話への対策として、確かな資料を検索して根拠にしながら文章を作る仕組み（RAG: Retrieval-Augmented Generation、検索拡張生成）が主流になったとされ、LLM は人が見張る補助の道具として使うのが良いと結論している [S3]。
 - 分類の一致率は分類の粒度に左右される。細かい分類ほど一致率は下がる。
 - 特許の分類や要約に LLM を使う各方式の精度比較は、研究ごとに条件が異なる。個別の数値は本項で未確認（未検証）。
 
