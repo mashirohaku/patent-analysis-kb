@@ -19,10 +19,13 @@ sources:
   - title: 'WIPO Patent Landscape Report - Generative Artificial Intelligence (GenAI) 目次と各章の要旨'
     url: https://www.wipo.int/web-publications/patent-landscape-report-generative-artificial-intelligence-genai/en/index.html
     accessed: 2026-11-30
+  - title: 'Rezazadegan and Moein Farsani, Unsupervised Interpretable Similarity (UIS): A zero-shot framework and benchmark for patent landscaping and technology mapping, World Patent Information 87, 102514, 2026（書誌）'
+    url: https://doi.org/10.1016/j.wpi.2026.102514
+    accessed: 2026-12-02
 verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
-updated: 2026-11-30
+updated: 2026-12-02
 relations:
   requires: [family-aggregation]
   precedes: [classification-accuracy-check, problem-solution-matrix]
@@ -34,12 +37,12 @@ method:
   questions: [母集団を事業や研究の見方に合う技術の区分にどう分けるか, 各件はどの区分に入るか, 区分ごとの件数・出願人・時期はどうなっているか]
   input:
     required: [ファミリー単位に集約した母集団の題名・要約・独立請求項]
-    optional: [公的分類（IPC・CPC・FI）, 分野の専門家の意見, 業界で通用している技術の区分け]
+    optional: [公的分類（IPC・CPC・FI）, 分野の専門家の意見, 業界で通用している技術の区分け, 区分ごとの説明文（教師データ無しで類似度により付けるとき）]
   output: [件ごとの独自分類の列, 区分の定義書, 区分ごとの件数・出願人の表]
   suitable_for: [公的分類が事業の見方と合わない分野の整理, 課題×解決手段マトリクスなど区分を軸にした表の下ごしらえ, 公的分類が追いついていない新しい技術の区分]
   unsuitable_for: [別の報告書の区分との数字の直接比較, 区分の切り方に左右されない結論を出すこと]
-  quality_checks: [付与の結果を抜き取りで確かめる, 1 区分か複数区分かの扱いと付与の方法を記録したか確かめる, 人手で付けたとき前半と後半で判断がぶれていないか 2 周目で見直す, ファミリーの代表の選び方で区分が変わらないか確かめる]
-  human_judgment: [区分の切り方と粒度, 区分の合意, 1 件を複数区分に入れるかどうか, 迷った件の判定]
+  quality_checks: [付与の結果を抜き取りで確かめる, 1 区分か複数区分かの扱いと付与の方法を記録したか確かめる, 人手で付けたとき前半と後半で判断がぶれていないか 2 周目で見直す, ファミリーの代表の選び方で区分が変わらないか確かめる, 類似度で付けたとき区分の説明文の書き方を変えても結果が保たれるか確かめる]
+  human_judgment: [区分の切り方と粒度, 区分の合意, 1 件を複数区分に入れるかどうか, 迷った件の判定, 類似度で付けるときの区分の説明文と振り分けの閾値]
 ---
 # 独自分類の設計と付与
 
@@ -64,6 +67,8 @@ method:
 7. 精度を確かめ、方法を記録する。区分の作り方、付与の方法、複数区分の扱いは、報告書の方法の節に明記する [S1]。
 
 出力は、件ごとの区分の列（元のデータの列は残して足す）、区分の定義書、区分ごとの件数・出願人の表である。
+
+付与の方法には、正解を付けた教師データを用意せずに（ゼロショットで）、区分の説明文と特許の文章の似かよりで振り分けるやり方もある。Rezazadegan と Moein Farsani は、解釈できる教師なしの類似度（UIS: Unsupervised Interpretable Similarity）と名付けた枠組みと、特許ランドスケープと技術の地図づくりのための評価用データ（ベンチマーク）を発表した [S4]（題名と書誌の範囲。類似度の計算のしかた、どの単位で解釈できるのか、精度は未検証）。教師データを作る手間が要らないので、区分を何度か作り直す初期の段階に向く（未検証）。一方で、説明文の書き方が付与の結果を左右するので、定義書の定義文をそのまま説明文に使い、抜き取りで確かめる手順は人が付けるときと変わらない（このデータベースでの整理）。
 
 ## 具体例
 
