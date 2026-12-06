@@ -300,8 +300,8 @@ def build_index(items: list[Item]) -> str:
         "# 一覧", "",
         f"全 {len(items)} 件（{date.today().isoformat()} 生成。`scripts/check.py --index` で作り直す）", "",
         "- [種類ごと](#種類ごと)", "- [段階ごと](#段階ごと)", "- [目的ごと](#目的ごと)",
-        "- [ワークフローの工程](#ワークフローの工程)", "- [手法の早見表](#手法の早見表)",
-        "- [関係の逆引き](#関係の逆引き)", "",
+        "- [失敗事例](#失敗事例)", "- [ワークフローの工程](#ワークフローの工程)",
+        "- [手法の早見表](#手法の早見表)", "- [関係の逆引き](#関係の逆引き)", "",
         "## 種類ごと", "",
     ]
     for folder, typ in FOLDER_TYPE.items():
@@ -332,10 +332,31 @@ def build_index(items: list[Item]) -> str:
             lines += [f"### {v}（{len(group)} 件）", ""]
             lines += [f"- {it.meta.get('type', '')}: {_link(it)}" for it in group]
             lines.append("")
+    lines += _failure_cases(items)
     lines += _workflow_steps(items)
     lines += _method_table(items)
     lines += _reverse_relations(items)
     return "\n".join(lines)
+
+
+def _failure_cases(items: list[Item]) -> list[str]:
+    """tags に「失敗事例」を持つ項目を、つながる落とし穴と並べる."""
+    by_id = {it.meta.get("id"): it for it in items}
+    group = sorted((it for it in items if "失敗事例" in _as_list(it.meta.get("tags"))),
+                   key=lambda x: str(x.meta.get("title", "")))
+    if not group:
+        return []
+    lines = ["## 失敗事例", "",
+             "特許情報の読み方や使い方を誤った事例。どの落とし穴の実例かを並べる。", "",
+             "| 事例 | 実例になる落とし穴 | 確認 |", "|---|---|---|"]
+    for it in group:
+        rel = it.meta.get("relations") or {}
+        pits = [by_id[t] for t in _as_list(rel.get("limited_by")) if t in by_id] \
+            if isinstance(rel, dict) else []
+        lines.append(f"| {_link(it)} | {'、'.join(_link(p) for p in pits)} "
+                     f"| {it.meta.get('verification', '')} |")
+    lines.append("")
+    return lines
 
 
 def _workflow_steps(items: list[Item]) -> list[str]:

@@ -1,10 +1,11 @@
 # 一覧
 
-全 209 件（2026-12-02 生成。`scripts/check.py --index` で作り直す）
+全 225 件（2026-12-06 生成。`scripts/check.py --index` で作り直す）
 
 - [種類ごと](#種類ごと)
 - [段階ごと](#段階ごと)
 - [目的ごと](#目的ごと)
+- [失敗事例](#失敗事例)
 - [ワークフローの工程](#ワークフローの工程)
 - [手法の早見表](#手法の早見表)
 - [関係の逆引き](#関係の逆引き)
@@ -147,25 +148,41 @@
 | [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md) | 分析・解釈・報告・活用 | 研究開発・経営戦略・事業開発 | 実務 | 一部未検証 |
 | [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md) | 分析・解釈・報告・活用 | 経営戦略・事業開発・研究開発 | 実務 | 一部未検証 |
 
-### 事例（17 件）
+### 事例（33 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
+| [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md) | 前処理・分析・解釈 | 政策・経営戦略・研究開発 | 実務 | 確認済み |
+| [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md) | 母集団作成・解釈 | 政策・経営戦略・研究開発 | 実務 | 確認済み |
 | [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md) | 目的設定・報告・活用 | 経営戦略・知財実務・研究開発 | 実務 | 一部未検証 |
 | [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md) | 報告・活用 | 経営戦略・研究開発 | 実務 | 確認済み |
 | [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
 | [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md) | 母集団作成・分析・解釈 | 事業開発・研究開発・投資・提携 | 実務 | 一部未検証 |
 | [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md) | 母集団作成・解釈 | 知財実務・政策 | 実務 | 一部未検証 |
 | [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
+| [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md) | 目的設定・母集団作成・分析・解釈 | 経営戦略・事業開発・研究開発・知財実務 | 実務 | 一部未検証 |
 | [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md) | 解釈・報告・活用 | 経営戦略・知財実務・政策 | 応用 | 一部未検証 |
+| [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md) | 母集団作成・前処理・解釈 | 政策・研究開発・経営戦略 | 実務 | 確認済み |
 | [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md) | 解釈・報告・活用 | 経営戦略・投資・提携 | 実務 | 一部未検証 |
 | [テスラの特許開放](kb/事例/tesla-patent-pledge.md) | 解釈・報告・活用 | 経営戦略・事業開発 | 入門 | 一部未検証 |
 | [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md) | 解釈・報告・活用 | 経営戦略・事業開発・投資・提携 | 入門 | 一部未検証 |
 | [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md) | 分析・報告・活用 | 経営戦略・事業開発・投資・提携 | 実務 | 一部未検証 |
 | [ノーテルの特許競売](kb/事例/nortel-patent-auction.md) | 解釈・報告・活用 | 経営戦略・投資・提携 | 実務 | 一部未検証 |
 | [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md) | 分析・報告・活用 | 経営戦略・事業開発 | 実務 | 一部未検証 |
+| [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md) | 解釈・報告・活用 | 政策・経営戦略・研究開発 | 実務 | 確認済み |
 | [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md) | 目的設定・分析・報告・活用 | 政策・投資・提携・知財実務 | 実務 | 確認済み |
+| [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md) | 前処理・分析 | 研究開発・政策・投資・提携 | 実務 | 確認済み |
+| [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md) | 分析・解釈 | 政策・研究開発 | 実務 | 確認済み |
+| [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md) | 前処理・分析・報告・活用 | 経営戦略・知財実務・政策 | 実務 | 一部未検証 |
+| [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md) | 分析・解釈 | 経営戦略・研究開発・知財実務 | 実務 | 一部未検証 |
+| [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md) | 分析・解釈・報告・活用 | 経営戦略・研究開発・事業開発 | 入門 | 一部未検証 |
+| [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md) | 前処理・分析 | 経営戦略・事業開発・知財実務 | 実務 | 一部未検証 |
+| [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md) | 目的設定・報告・活用 | 経営戦略・事業開発・知財実務 | 入門 | 一部未検証 |
+| [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md) | 母集団作成・前処理 | 知財実務・研究開発・経営戦略 | 実務 | 一部未検証 |
+| [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md) | 母集団作成・解釈 | 知財実務・研究開発 | 実務 | 一部未検証 |
 | [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md) | 目的設定・解釈 | 経営戦略・事業開発・研究開発 | 入門 | 一部未検証 |
+| [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md) | 分析・解釈 | 研究開発・政策・経営戦略 | 実務 | 確認済み |
+| [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md) | 分析・解釈 | 政策・研究開発 | 応用 | 確認済み |
 | [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md) | 分析・報告・活用 | 経営戦略・事業開発 | 実務 | 一部未検証 |
 | [欧州委員会の Dow・DuPont 合併審査での研究開発の競争の分析](kb/事例/ec-dow-dupont-merger-review.md) | 分析・解釈 | 政策・投資・提携 | 実務 | 一部未検証 |
 
@@ -282,7 +299,7 @@
 
 ## 段階ごと
 
-### 目的設定（37 件）
+### 目的設定（39 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)
@@ -300,7 +317,9 @@
 - ユースケース: [提携先・共同研究先の探索](kb/ユースケース/partner-search.md)
 - ユースケース: [政策立案での技術動向把握](kb/ユースケース/policy-making.md)
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
 - 分析レポート: [WIPO 世界知的所有権指標](kb/分析レポート/wipo-world-ip-indicators.md)
 - 分析レポート: [WIPO 特許ランドスケープ報告書の一覧](kb/分析レポート/wipo-plr-collection.md)
@@ -322,7 +341,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 母集団作成（77 件）
+### 母集団作成（82 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [母集団が結論を決める](kb/考え方/population-determines-conclusion.md)
@@ -356,8 +375,13 @@
 - ユースケース: [技術シーズの用途探索](kb/ユースケース/use-discovery.md)
 - ユースケース: [提携先・共同研究先の探索](kb/ユースケース/partner-search.md)
 - ユースケース: [標準必須特許の分析](kb/ユースケース/sep-analysis.md)
+- 事例: [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
 - 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
+- 事例: [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)
+- 事例: [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md)
 - 分析レポート: [EPO デジタル農業の技術の報告 2025](kb/分析レポート/epo-digital-agriculture.md)
 - 分析レポート: [EPO 生活支援・リハビリのロボットの報告 2024](kb/分析レポート/epo-assistive-robotics.md)
 - 分析レポート: [EPO・EIB クリーンテックの資金調達と事業化](kb/分析レポート/epo-eib-cleantech-scaleup.md)
@@ -402,7 +426,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 前処理（35 件）
+### 前処理（41 件）
 
 - 調査の種類: [パテントファミリー調査](kb/調査の種類/patent-family-search.md)
 - 検索技法: [ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)
@@ -419,6 +443,12 @@
 - 分析手法: [生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)
 - 分析手法: [発明者分析](kb/分析手法/inventor-analysis.md)
 - 分析手法: [集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
+- 事例: [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)
+- 事例: [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)
 - 分析レポート: [台湾の研究機関の、ワークフロー自動化と生成 AI による多言語の特許監視](kb/分析レポート/llm-multilingual-patent-monitoring.md)
 - 分析レポート: [米国の特許の取引情報の所在地を、自然言語処理と知識グラフでそろえる](kb/分析レポート/patent-transaction-location-normalization.md)
 - 分析レポート: [韓国の電気自動車関連 8 社の要約のテキストマイニングとクラスタ](kb/分析レポート/korea-ev-text-mining.md)
@@ -440,7 +470,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 分析（156 件）
+### 分析（166 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -518,10 +548,20 @@
 - ユースケース: [知財・無形資産の開示とサステナビリティ](kb/ユースケース/ip-disclosure-esg.md)
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md)
+- 事例: [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)
+- 事例: [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md)
+- 事例: [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md)
 - 事例: [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md)
 - 事例: [欧州委員会の Dow・DuPont 合併審査での研究開発の競争の分析](kb/事例/ec-dow-dupont-merger-review.md)
 - 分析レポート: [CureVac の保護の国・発明者の所在地・技術ポートフォリオ](kb/分析レポート/curevac-portfolio-profile.md)
@@ -599,7 +639,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 解釈（129 件）
+### 解釈（140 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -674,16 +714,27 @@
 - ユースケース: [知財・無形資産の開示とサステナビリティ](kb/ユースケース/ip-disclosure-esg.md)
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
+- 事例: [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
 - 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
 - 事例: [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md)
 - 事例: [テスラの特許開放](kb/事例/tesla-patent-pledge.md)
 - 事例: [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md)
 - 事例: [ノーテルの特許競売](kb/事例/nortel-patent-auction.md)
+- 事例: [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)
+- 事例: [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md)
+- 事例: [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
+- 事例: [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md)
+- 事例: [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md)
 - 事例: [欧州委員会の Dow・DuPont 合併審査での研究開発の競争の分析](kb/事例/ec-dow-dupont-merger-review.md)
 - 分析レポート: [CureVac の保護の国・発明者の所在地・技術ポートフォリオ](kb/分析レポート/curevac-portfolio-profile.md)
 - 分析レポート: [EPO デジタル農業の技術の報告 2025](kb/分析レポート/epo-digital-agriculture.md)
@@ -731,7 +782,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 報告・活用（70 件）
+### 報告・活用（74 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -769,7 +820,11 @@
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [ノーテルの特許競売](kb/事例/nortel-patent-auction.md)
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
+- 事例: [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
 - 事例: [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md)
 - 分析レポート: [EPO 第 4 次産業革命の特許 2020](kb/分析レポート/epo-4ir-2020.md)
 - 分析レポート: [EPO・EIB クリーンテックの資金調達と事業化](kb/分析レポート/epo-eib-cleantech-scaleup.md)
@@ -806,7 +861,7 @@
 
 ## 目的ごと
 
-### 経営戦略（145 件）
+### 経営戦略（157 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -882,18 +937,30 @@
 - ユースケース: [知財・無形資産の開示とサステナビリティ](kb/ユースケース/ip-disclosure-esg.md)
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
+- 事例: [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
 - 事例: [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
 - 事例: [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md)
 - 事例: [テスラの特許開放](kb/事例/tesla-patent-pledge.md)
 - 事例: [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md)
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [ノーテルの特許競売](kb/事例/nortel-patent-auction.md)
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
+- 事例: [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)
+- 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
+- 事例: [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
+- 事例: [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md)
 - 事例: [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md)
 - 分析レポート: [CureVac の保護の国・発明者の所在地・技術ポートフォリオ](kb/分析レポート/curevac-portfolio-profile.md)
 - 分析レポート: [EPO デジタル農業の技術の報告 2025](kb/分析レポート/epo-digital-agriculture.md)
@@ -954,7 +1021,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 事業開発（94 件）
+### 事業開発（98 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -1022,10 +1089,14 @@
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [テスラの特許開放](kb/事例/tesla-patent-pledge.md)
 - 事例: [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md)
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)
+- 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
 - 事例: [旭化成の IP ランドスケープ](kb/事例/asahi-kasei-ipl.md)
 - 分析レポート: [EPO・EIB クリーンテックの資金調達と事業化](kb/分析レポート/epo-eib-cleantech-scaleup.md)
@@ -1051,7 +1122,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 研究開発（141 件）
+### 研究開発（154 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -1130,10 +1201,23 @@
 - ユースケース: [提携先・共同研究先の探索](kb/ユースケース/partner-search.md)
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
+- 事例: [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
 - 事例: [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
+- 事例: [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)
+- 事例: [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md)
+- 事例: [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md)
+- 事例: [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)
+- 事例: [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)
+- 事例: [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)
+- 事例: [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md)
 - 事例: [富士フイルムの写真技術の転用](kb/事例/fujifilm-tech-diversification.md)
+- 事例: [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md)
+- 事例: [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md)
 - 分析レポート: [EPO デジタル農業の技術の報告 2025](kb/分析レポート/epo-digital-agriculture.md)
 - 分析レポート: [EPO プラスチックの循環の特許 2021](kb/分析レポート/epo-plastics-2021.md)
 - 分析レポート: [EPO 生活支援・リハビリのロボットの報告 2024](kb/分析レポート/epo-assistive-robotics.md)
@@ -1195,7 +1279,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 知財実務（101 件）
+### 知財実務（108 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -1257,8 +1341,15 @@
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
 - 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
+- 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)
+- 事例: [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)
+- 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
+- 事例: [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)
+- 事例: [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md)
 - 分析レポート: [LTE-Advanced の標準必須特許の分析](kb/分析レポート/lte-a-sep-landscape.md)
 - 分析レポート: [WIPO 世界知的所有権指標](kb/分析レポート/wipo-world-ip-indicators.md)
 - 分析レポート: [台湾の研究機関の、ワークフロー自動化と生成 AI による多言語の特許監視](kb/分析レポート/llm-multilingual-patent-monitoring.md)
@@ -1299,7 +1390,7 @@
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 
-### 投資・提携（62 件）
+### 投資・提携（63 件）
 
 - 考え方: [先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md)
 - 考え方: [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)
@@ -1341,6 +1432,7 @@
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [ノーテルの特許競売](kb/事例/nortel-patent-auction.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md)
 - 事例: [欧州委員会の Dow・DuPont 合併審査での研究開発の競争の分析](kb/事例/ec-dow-dupont-merger-review.md)
 - 分析レポート: [CureVac の保護の国・発明者の所在地・技術ポートフォリオ](kb/分析レポート/curevac-portfolio-profile.md)
 - 分析レポート: [EPO・EIB クリーンテックの資金調達と事業化](kb/分析レポート/epo-eib-cleantech-scaleup.md)
@@ -1364,7 +1456,7 @@
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 - 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 
-### 政策（68 件）
+### 政策（77 件）
 
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
 - 検索技法: [種の特許から機械学習で母集団を広げる（半自動の母集団作り）](kb/検索技法/automated-patent-landscaping.md)
@@ -1383,9 +1475,18 @@
 - 指標: [集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
 - 指標: [顕示技術優位（RTA）](kb/指標/rta.md)
 - ユースケース: [政策立案での技術動向把握](kb/ユースケース/policy-making.md)
+- 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
+- 事例: [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)
 - 事例: [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
+- 事例: [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)
+- 事例: [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
+- 事例: [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md)
+- 事例: [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md)
+- 事例: [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)
+- 事例: [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md)
+- 事例: [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md)
 - 事例: [欧州委員会の Dow・DuPont 合併審査での研究開発の競争の分析](kb/事例/ec-dow-dupont-merger-review.md)
 - 分析レポート: [CureVac の保護の国・発明者の所在地・技術ポートフォリオ](kb/分析レポート/curevac-portfolio-profile.md)
 - 分析レポート: [EPO デジタル農業の技術の報告 2025](kb/分析レポート/epo-digital-agriculture.md)
@@ -1434,6 +1535,29 @@
 - データソース: [USPTO オープンデータポータル](kb/データソース/uspto-open-data.md)
 - 落とし穴: [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md)
 - 分析ワークフロー: [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)
+
+## 失敗事例
+
+特許情報の読み方や使い方を誤った事例。どの落とし穴の実例かを並べる。
+
+| 事例 | 実例になる落とし穴 | 確認 |
+|---|---|---|
+| [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md) | [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) | 確認済み |
+| [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md) | [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md) | 確認済み |
+| [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md) | [結論ありきの分析](kb/落とし穴/confirmation-bias.md)、[キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md)、[件数は価値ではない](kb/落とし穴/count-is-not-value.md) | 一部未検証 |
+| [グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md) | [分類の改訂](kb/落とし穴/classification-revision.md) | 確認済み |
+| [中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md) | [件数は価値ではない](kb/落とし穴/count-is-not-value.md)、[国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) | 確認済み |
+| [名前の突き合わせの方法しだいで発明者の特許の束に誤りが残る（Raffo・Lhuillery 2009）](kb/事例/inventor-name-matching-errors.md) |  | 確認済み |
+| [大学の特許の「質の低下」は被引用の打ち切りが生んだ見かけだった（Sampat ほか 2003）](kb/事例/university-patent-quality-truncation.md) |  | 確認済み |
+| [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md) | [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) | 一部未検証 |
+| [実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md) | [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md)、[国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) | 一部未検証 |
+| [実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md) | [件数は価値ではない](kb/落とし穴/count-is-not-value.md)、[結論ありきの分析](kb/落とし穴/confirmation-bias.md) | 一部未検証 |
+| [実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md) | [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) | 一部未検証 |
+| [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md) | [件数は価値ではない](kb/落とし穴/count-is-not-value.md) | 一部未検証 |
+| [実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md) | [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md)、[結論ありきの分析](kb/落とし穴/confirmation-bias.md) | 一部未検証 |
+| [実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md) | [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) | 一部未検証 |
+| [審査官が付けた引用を発明者の知識の流れとして数えていた（Alcácer・Gittelman 2006）](kb/事例/examiner-citations-knowledge-flow.md) |  | 確認済み |
+| [引用の地域への集中は、比べる対照の特許の選び方で結論が割れた（Thompson・Fox-Kean 2005）](kb/事例/citation-localization-control-debate.md) |  | 確認済み |
 
 ## ワークフローの工程
 
@@ -1610,17 +1734,17 @@
 
 ### この落とし穴に気をつける項目（limited_by）
 
-- [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md) ← [キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[形態分析による技術機会の探索](kb/分析手法/morphology-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [キーワードの偏りで母集団がゆがむ](kb/落とし穴/keyword-bias.md) ← [AI 特許は定義しだいで別の集合になる（Hötte ほか 2025）](kb/事例/ai-patent-definition-divergence.md)、[「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)、[キーワードの設計（同義語・上位概念と下位概念）](kb/検索技法/keyword-design.md)、[テキストマイニング・共起ネットワーク](kb/分析手法/text-mining.md)、[ノイズ除去と母集団の精査](kb/検索技法/noise-reduction.md)、[実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)、[形態分析による技術機会の探索](kb/分析手法/morphology-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[独自分類の設計と付与](kb/分析手法/custom-classification.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 - [ファミリーの二重計上](kb/落とし穴/family-double-counting.md) ← [ファミリーサイズ](kb/指標/family-size.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[ファミリー単位への集約](kb/分析手法/family-aggregation.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
-- [件数は価値ではない](kb/落とし穴/count-is-not-value.md) ← [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[引用分析](kb/分析手法/citation-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[欧州委員会 M&A がイノベーションと価格の上乗せに与える影響](kb/分析レポート/ec-ma-innovation-markup.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[被引用数](kb/指標/forward-citations.md)、[請求項の数](kb/指標/claim-count.md)、[請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
-- [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md) ← [WIPO 農業・食品技術の特許ランドスケープ](kb/分析レポート/wipo-agrifood.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[生成位相マッピング（GTM）による技術機会の探索](kb/分析手法/gtm-technology-opportunity.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
-- [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) ← [審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許査定率](kb/指標/grant-rate.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
-- [分類の改訂](kb/落とし穴/classification-revision.md) ← [FI と F ターム](kb/検索技法/fi-fterm.md)、[共通特許分類 CPC](kb/検索技法/cpc.md)、[国際特許分類 IPC](kb/検索技法/ipc.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
-- [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) ← [ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[技術の性能の改善率（特許の引用の中心性による推定）](kb/指標/technology-improvement-rate.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
-- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)、[技術×機能のマトリクスと根拠つき生成（RAG）による発明の検討の支援（研究段階）](kb/分析手法/rag-opportunity-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)、[異分野の技術機会の分析（機能の階層化・トピック・生成 AI）](kb/分析手法/cross-field-opportunity-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
+- [件数は価値ではない](kb/落とし穴/count-is-not-value.md) ← [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)、[M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)、[ポートフォリオ分析・バブルチャート](kb/分析手法/portfolio-analysis.md)、[中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)、[実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)、[引用分析](kb/分析手法/citation-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[欧州委員会 M&A がイノベーションと価格の上乗せに与える影響](kb/分析レポート/ec-ma-innovation-markup.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[発明者分析](kb/分析手法/inventor-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[被引用数](kb/指標/forward-citations.md)、[請求項の数](kb/指標/claim-count.md)、[請求項の文章による影響の大きい特許の早期発見](kb/分析手法/breakthrough-prediction.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
+- [出願から公開までの 18 か月の空白](kb/落とし穴/publication-lag.md) ← [WIPO 農業・食品技術の特許ランドスケープ](kb/分析レポート/wipo-agrifood.md)、[出願の伸び率（前年比と年平均成長率）](kb/指標/growth-rate.md)、[出願件数の推移分析](kb/分析手法/filing-trend.md)、[実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[技術ライフサイクル分析](kb/分析手法/technology-life-cycle.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[生成位相マッピング（GTM）による技術機会の探索](kb/分析手法/gtm-technology-opportunity.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
+- [出願と権利の取り違え](kb/落とし穴/application-vs-grant.md) ← [実務家の記事に見る失敗：データの欠けと文献の種別の混在で順位と推移を誤った](kb/事例/failure-data-gaps-corrected.md)、[審査経過の分析](kb/分析手法/prosecution-history-analysis.md)、[権利維持年数と維持率](kb/指標/patent-renewal.md)、[特許査定率](kb/指標/grant-rate.md)、[集計に使う日付の選び方：出願日・優先日・公開日](kb/分析手法/date-basis-selection.md)
+- [分類の改訂](kb/落とし穴/classification-revision.md) ← [FI と F ターム](kb/検索技法/fi-fterm.md)、[グリーン特許は分類表で数えると混入も漏れも多い（Santarlasci ほか、Barbieri ほか）](kb/事例/green-patent-classification-divergence.md)、[共通特許分類 CPC](kb/検索技法/cpc.md)、[国際特許分類 IPC](kb/検索技法/ipc.md)、[技術融合の分析（分類の共起）](kb/分析手法/technology-convergence.md)、[検索式の記録と再現性](kb/検索技法/search-strategy-documentation.md)、[特許の広さ（特許スコープ）](kb/指標/patent-scope.md)、[組み合わせの新規性（技術分類の初めての組み合わせ）](kb/指標/recombinant-novelty.md)
+- [国による出願の性格の違い](kb/落とし穴/country-filing-differences.md) ← [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)、[ファミリー分析・国別の出願戦略](kb/分析手法/family-analysis.md)、[中国の出願の補助金と特許件数の水増し、国家知識産権局による是正](kb/事例/china-patent-subsidy-counts.md)、[実務家の記事に見る失敗：公開の遅れの読み違え](kb/事例/failure-publication-timing.md)、[技術の性能の改善率（特許の引用の中心性による推定）](kb/指標/technology-improvement-rate.md)、[請求項の数](kb/指標/claim-count.md)、[顕示技術優位（RTA）](kb/指標/rta.md)
+- [生成 AI の誤り：番号・出願人の捏造](kb/落とし穴/llm-hallucination.md) ← [AI エージェントによる先行技術の探索](kb/検索技法/agentic-prior-art-search.md)、[実務家の記事に見る失敗：生成 AI に存在しない公報や誤った分類を出された](kb/事例/failure-genai-patent-search.md)、[技術×機能のマトリクスと根拠つき生成（RAG）による発明の検討の支援（研究段階）](kb/分析手法/rag-opportunity-analysis.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[構造化した要約を介した生成 AI の細かい分類](kb/分析手法/structured-summary-classification.md)、[生成 AI による特許の分類・要約](kb/分析手法/llm-patent-analysis.md)、[異分野の技術機会の分析（機能の階層化・トピック・生成 AI）](kb/分析手法/cross-field-opportunity-analysis.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - [秘匿された技術は見えない](kb/落とし穴/trade-secret-blindspot.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[ホワイトスペース分析](kb/分析手法/whitespace-analysis.md)、[技術シーズの用途を探す流れ](kb/分析ワークフロー/use-discovery-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
-- [結論ありきの分析](kb/落とし穴/confirmation-bias.md) ← [技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
-- [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
+- [結論ありきの分析](kb/落とし穴/confirmation-bias.md) ← [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)、[実務家の記事に見る失敗：出願の急減を撤退と読みかけた](kb/事例/failure-filing-drop-misread.md)、[実務家の記事に見る失敗：母集団の作り方の誤り](kb/事例/failure-population-design.md)、[技術の動向をつかむ流れ](kb/分析ワークフロー/technology-trend-workflow.md)、[研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
+- [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md) ← [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)、[共同出願ネットワーク分析](kb/分析手法/co-applicant-network.md)、[出願人の名寄せ](kb/検索技法/applicant-name-normalization.md)、[出願人ランキングとシェア](kb/分析手法/applicant-ranking.md)、[実務家の記事に見る失敗：出願人の名寄せの漏れ・誤り](kb/事例/failure-applicant-normalization.md)、[提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)、[競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)、[集中度（ハーフィンダール・ハーシュマン指数 HHI）](kb/指標/hhi.md)
 
 ### この文献を根拠にする項目（validated_by）
 

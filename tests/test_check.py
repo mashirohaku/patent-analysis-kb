@@ -223,3 +223,15 @@ def test_workflow_needs_steps(tmp_path: Path) -> None:
     text = GOOD.format(id="w", related="").replace("type: 分析手法", "type: 分析ワークフロー")
     write(tmp_path, "分析ワークフロー", "w", text)
     assert any("steps がありません" in e for e in errors(tmp_path)["w"])
+
+
+def test_index_lists_failure_cases(tmp_path: Path) -> None:
+    text = (GOOD.format(id="a", related="p")
+            .replace("tags: [可視化]", "tags: [失敗事例]")
+            .replace("method:", "relations:\n  limited_by: [p]\nmethod:"))
+    write(tmp_path, "分析手法", "a", text)
+    write(tmp_path, "落とし穴", "p", PITFALL.format(id="p", related=""))
+    out = check.build_index(check.load_all(tmp_path))
+    assert "## 失敗事例" in out
+    assert "| [テスト](kb/分析手法/a.md) | [" in out
+    assert "(kb/落とし穴/p.md) | 確認済み |" in out
