@@ -8,7 +8,7 @@ purpose: [経営戦略, 投資・提携]
 level: 入門
 tags: [開示, 経営判断, 政策]
 origin: 東京証券取引所（2021 年 6 月 11 日改訂）
-related: [ip-governance-guideline, ip-disclosure-esg, patent-vs-business-reality, ip-landscape]
+related: [ip-governance-guideline, ip-disclosure-esg, patent-vs-business-reality, ip-landscape, corporate-governance-code-2026]
 sources:
   - title: PwC Japan 知的財産・人的資本の開示に関する解説（2022 年 1 月）
     url: https://www.pwc.com/jp/ja/knowledge/prmagazine/pwcs-view/202201/36-02.html
@@ -16,10 +16,16 @@ sources:
   - title: KPMG ジャパン 知財・無形資産に関する記事（2023 年 6 月）
     url: https://kpmg.com/jp/ja/insights/2023/06/sx-intellectual-property02.html
     accessed: 2026-11-29
+  - title: 金融庁 コーポレートガバナンス・コード（2026 年改訂版）の確定について
+    url: https://www.fsa.go.jp/news/r7/singi/20260721.html
+    accessed: 2026-12-08
+  - title: EY Japan コーポレートガバナンス・コード 2026 年 7 月改訂の解説（2026 年 7 月 23 日）
+    url: https://www.ey.com/ja_jp/insights/climate-change-sustainability-services/revision-of-corporate-governance-code-july-2026
+    accessed: 2026-12-08
 verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
-updated: 2026-11-29
+updated: 2026-12-08
 ---
 # コーポレートガバナンス・コード 2021 年改訂の知財の項
 
@@ -41,4 +47,6 @@ updated: 2026-11-29
 
 ## 限界・その後
 
-コードは法律ではなく、守らない場合は理由を説明する方式（コンプライ・オア・エクスプレイン）で運用される（未検証）。2025 年 12 月には、知財投資を補充原則から格上げして原則に位置づけるよう求める意見が出ているとの情報があり、見直しが議論されている可能性がある（未検証）。最新の条文は日本取引所グループの公式ページで確かめること。
+コードは法律ではなく、守らない場合は理由を説明する方式（コンプライ・オア・エクスプレイン）で運用される [S4]。
+
+コードは 2026 年 7 月 21 日に 3 回目の改訂が確定した [S3]。解説によれば原則の数は 83 から 30 に減り、知的財産などの無形資産への投資は、取締役会が説明すべき成長投資の例として原則の本文に入った [S4]。この項目の補充原則 3-1③と 4-2②の番号は 2021 年改訂のものであり、改訂後の対応先は本文で確かめていない（未検証）。2026 年改訂の内容は corporate-governance-code-2026 にまとめた。最新の条文は金融庁と日本取引所グループの公式ページで確かめること。

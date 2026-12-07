@@ -8,7 +8,7 @@ purpose: [経営戦略, 投資・提携, 政策]
 level: 入門
 tags: [開示, 経営判断, 政策]
 origin: 内閣府 知的財産戦略推進事務局・経済産業省（Ver.1.0 は 2022 年 1 月、Ver.2.0 は 2023 年 3 月）
-related: [ip-disclosure-esg, ip-landscape, purpose-driven-analysis, patent-vs-business-reality, corporate-governance-code-2021]
+related: [ip-disclosure-esg, ip-landscape, purpose-driven-analysis, patent-vs-business-reality, corporate-governance-code-2021, ip-intangibles-investment-guidance-2026]
 sources:
   - title: KPMG ジャパン 知財・無形資産ガバナンスガイドラインの解説（2023 年 2 月）
     url: https://kpmg.com/jp/ja/home/insights/2023/02/sx-intellectual-property.html
@@ -16,16 +16,25 @@ sources:
   - title: KPMG ジャパン 知財・無形資産に関する記事（2023 年 6 月）
     url: https://kpmg.com/jp/ja/insights/2023/06/sx-intellectual-property02.html
     accessed: 2026-11-29
+  - title: 内閣官房 知財投資・活用戦略の有効な開示及びガバナンスに関する検討会（開催状況と資料の一覧）
+    url: https://www.cas.go.jp/jp/seisakukaigi/titeki2/tyousakai/tousi_kentokai/index.html
+    accessed: 2026-12-08
+  - title: デロイト トーマツ グループ Legal Newsletter 2026 年 9 月 17 日号（ガイダンスの概要）
+    url: https://www.deloitte.com/jp/ja/services/legal/perspectives/legal-newsletter20260917.html
+    accessed: 2026-12-08
+  - title: 首相官邸 総理の一日「知的財産戦略本部」（2026 年 6 月 12 日）
+    url: https://www.kantei.go.jp/jp/105/actions/202606/12chizai.html
+    accessed: 2026-12-08
 verification: 一部未検証
 status: 現行
 next_review: 2027-02-28
-updated: 2026-11-29
+updated: 2026-12-08
 ---
 # 知財・無形資産ガバナンスガイドライン
 
 ## 書誌
 
-正式名称は「知財・無形資産の投資・活用戦略の開示及びガバナンスに関するガイドライン」で、略して知財・無形資産ガバナンスガイドラインと呼ばれる。内閣府の知的財産戦略推進事務局と経済産業省が事務局を務める検討会がまとめ、Ver.1.0 が 2022 年 1 月に公表された [S1]。Ver.2.0 は 2023 年 3 月の公表とされる [S2]。政府の一次ページ（内閣府・首相官邸）は、今回の作業では開けなかったため、公表日や構成は民間の解説から確かめた範囲に限る（未検証）。
+正式名称は「知財・無形資産の投資・活用戦略の開示及びガバナンスに関するガイドライン」で、略して知財・無形資産ガバナンスガイドラインと呼ばれる。内閣府の知的財産戦略推進事務局と経済産業省が事務局を務める検討会がまとめ、Ver.1.0 が 2022 年 1 月に公表された [S1]。Ver.2.0 は 2023 年 3 月 27 日に策定された [S4]。Ver.1.0 と Ver.2.0 は内閣官房の検討会のページに載っている [S3]。本文の PDF は開いていないため、下の原則とアクションの言い回しは民間の解説から確かめた範囲に限る（未検証）。
 
 ## 何を示したか
 
@@ -41,4 +50,6 @@ updated: 2026-11-29
 
 ## 限界・その後
 
-指針であって法的な義務ではなく、どの指標をどの粒度で開示するかは各社の判断に任される。内閣府の検討会では、さらに知財の組織への浸透といった観点を加える改訂が議論されているとの情報があるが、確認できていない（未検証）。利用時は最新版を内閣府のページで確かめるとよい。
+指針であって法的な義務ではなく、どの指標をどの粒度で開示するかは各社の判断に任される。
+
+2026 年 12 月の時点で、内閣官房の検討会のページに載っている最新版は Ver.2.0 である [S3]。検討会は 2026 年 8 月 3 日に「価値創造を加速する知財・無形資産投資・活用のガイダンス」を公表し、その評価を踏まえてこのガイドラインの改訂につなげる予定とされている [S4]。政府も 2026 年 6 月の知的財産推進計画 2026 の決定の際に、ガイドラインを改訂する方針を示した [S5]。検討会は 2026 年 9 月と 10 月にも開かれているが、改訂版はまだ公表されていない [S3]。ガイダンスの中身は ip-intangibles-investment-guidance-2026 にまとめた。利用時は最新版を内閣官房のページで確かめるとよい。

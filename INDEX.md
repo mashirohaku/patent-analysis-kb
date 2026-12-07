@@ -1,6 +1,6 @@
 # 一覧
 
-全 225 件（2026-12-06 生成。`scripts/check.py --index` で作り直す）
+全 230 件（2026-12-08 生成。`scripts/check.py --index` で作り直す）
 
 - [種類ごと](#種類ごと)
 - [段階ごと](#段階ごと)
@@ -148,7 +148,7 @@
 | [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md) | 分析・解釈・報告・活用 | 研究開発・経営戦略・事業開発 | 実務 | 一部未検証 |
 | [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md) | 分析・解釈・報告・活用 | 経営戦略・事業開発・研究開発 | 実務 | 一部未検証 |
 
-### 事例（33 件）
+### 事例（34 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -158,6 +158,7 @@
 | [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md) | 報告・活用 | 経営戦略・研究開発 | 実務 | 確認済み |
 | [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
 | [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md) | 母集団作成・分析・解釈 | 事業開発・研究開発・投資・提携 | 実務 | 一部未検証 |
+| [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md) | 目的設定・分析・報告・活用 | 経営戦略・事業開発・投資・提携 | 入門 | 確認済み |
 | [USPTO の AI による審査前の自動検索の試行（ASAP!）](kb/事例/uspto-asap-pilot.md) | 母集団作成・解釈 | 知財実務・政策 | 実務 | 一部未検証 |
 | [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md) | 解釈・報告・活用 | 経営戦略・知財実務・投資・提携 | 実務 | 一部未検証 |
 | [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md) | 目的設定・母集団作成・分析・解釈 | 経営戦略・事業開発・研究開発・知財実務 | 実務 | 一部未検証 |
@@ -225,7 +226,7 @@
 | [英国知的財産庁 熱電発電の特許ランドスケープ](kb/分析レポート/ukipo-thermoelectric.md) | 母集団作成・分析・報告・活用 | 研究開発・政策・投資・提携 | 実務 | 確認済み |
 | [韓国の電気自動車関連 8 社の要約のテキストマイニングとクラスタ](kb/分析レポート/korea-ev-text-mining.md) | 前処理・分析・解釈 | 研究開発・経営戦略・事業開発 | 応用 | 確認済み |
 
-### 文献（24 件）
+### 文献（28 件）
 
 | 名前 | 段階 | 目的 | レベル | 確認 |
 |---|---|---|---|---|
@@ -245,11 +246,15 @@
 | [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md) | 目的設定・母集団作成・報告・活用 | 政策・知財実務・研究開発 | 入門 | 一部未検証 |
 | [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md) | 母集団作成・前処理・分析 | 知財実務・研究開発・政策 | 応用 | 確認済み |
 | [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md) | 目的設定・報告・活用 | 経営戦略・投資・提携 | 入門 | 一部未検証 |
+| [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md) | 目的設定・報告・活用 | 経営戦略・投資・提携 | 入門 | 一部未検証 |
 | [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md) | 目的設定・分析・報告・活用 | 経営戦略・研究開発 | 実務 | 一部未検証 |
+| [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md) | 目的設定・報告・活用 | 経営戦略・投資・提携・政策 | 入門 | 一部未検証 |
 | [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md) | 目的設定・分析 | 研究開発・知財実務・政策 | 実務 | 確認済み |
 | [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md) | 目的設定・分析 | 研究開発・事業開発・経営戦略 | 実務 | 確認済み |
 | [特許分析の研究の総説（World Patent Information 2013）](kb/文献/patent-analysis-review-2013.md) | 分析 | 知財実務・研究開発 | 実務 | 一部未検証 |
 | [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md) | 目的設定・報告・活用 | 経営戦略・知財実務 | 入門 | 一部未検証 |
+| [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md) | 目的設定・分析・報告・活用 | 経営戦略・事業開発・知財実務 | 入門 | 一部未検証 |
+| [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md) | 目的設定・報告・活用 | 政策・経営戦略・投資・提携 | 入門 | 確認済み |
 | [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md) | 目的設定・報告・活用 | 経営戦略・投資・提携・政策 | 入門 | 一部未検証 |
 | [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md) | 目的設定・報告・活用 | 経営戦略・事業開発・知財実務 | 入門 | 一部未検証 |
 | [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md) | 母集団作成・分析・解釈 | 知財実務・政策・経営戦略 | 入門 | 確認済み |
@@ -299,7 +304,7 @@
 
 ## 段階ごと
 
-### 目的設定（39 件）
+### 目的設定（44 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [仮説思考で進める特許分析](kb/考え方/hypothesis-driven-analysis.md)
@@ -317,6 +322,7 @@
 - ユースケース: [提携先・共同研究先の探索](kb/ユースケース/partner-search.md)
 - ユースケース: [政策立案での技術動向把握](kb/ユースケース/policy-making.md)
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [医薬品特許プール（MPP）のライセンス対象の優先順位付け](kb/事例/mpp-licensing-prioritisation.md)
 - 事例: [実務家の記事に見る失敗：分析が経営の判断に使われない](kb/事例/failure-analysis-not-used.md)
@@ -327,10 +333,14 @@
 - 分析レポート: [特許行政年次報告書](kb/分析レポート/jpo-annual-report.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
+- 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
+- 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
+- 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - 落とし穴: [結論ありきの分析](kb/落とし穴/confirmation-bias.md)
@@ -470,7 +480,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 分析（166 件）
+### 分析（168 件）
 
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
 - 考え方: [マクロ・セミマクロ・ミクロの 3 段の分析](kb/考え方/macro-semi-micro.md)
@@ -550,6 +560,7 @@
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
 - 事例: [1 つの特許庁の件数で国を並べると順位が 10 位以上動く（de Rassenfosse ほか 2013）](kb/事例/single-office-country-ranking.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [ナブテスコの IP ランドスケープ](kb/事例/nabtesco-ipl.md)
 - 事例: [三井化学の IP ランドスケープ](kb/事例/mitsui-chemicals-ipl.md)
@@ -612,6 +623,7 @@
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
 - 文献: [特許分析の研究の総説（World Patent Information 2013）](kb/文献/patent-analysis-review-2013.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
 - データソース: [Google Patents](kb/データソース/google-patents.md)
@@ -782,7 +794,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 報告・活用（74 件）
+### 報告・活用（79 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -812,6 +824,7 @@
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
 - 事例: [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
 - 事例: [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md)
@@ -845,8 +858,12 @@
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
+- 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
+- 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
+- 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - 落とし穴: [件数は価値ではない](kb/落とし穴/count-is-not-value.md)
@@ -861,7 +878,7 @@
 
 ## 目的ごと
 
-### 経営戦略（157 件）
+### 経営戦略（162 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -942,6 +959,7 @@
 - 事例: [Airbus の知財情報分析を含む組織の力の評価](kb/事例/airbus-ip-capability.md)
 - 事例: [BASF の報告書での特許の競争力の指標の開示](kb/事例/basf-patent-indicator-disclosure.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
 - 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [クアルコムの標準必須特許ライセンス](kb/事例/qualcomm-sep-licensing.md)
@@ -995,9 +1013,13 @@
 - 文献: [OECD 特許統計マニュアル](kb/文献/oecd-patent-statistics-manual.md)
 - 文献: [Trajtenberg 1990 被引用数で重み付けした特許件数](kb/文献/trajtenberg-1990.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
+- 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
 - 文献: [企業の技術の重点に合わせて分析を設計する（Ena 2021「領域特化」の特許分析）](kb/文献/domain-specific-patent-analytics.md)
+- 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
+- 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
@@ -1021,7 +1043,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 事業開発（98 件）
+### 事業開発（100 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -1089,6 +1111,7 @@
 - ユースケース: [研究開発テーマの選定](kb/ユースケース/rd-theme-selection.md)
 - ユースケース: [競合ベンチマーク](kb/ユースケース/competitor-benchmarking.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [「成功する IP ランドスケープと失敗する IP ランドスケープ」の講演に見る失敗（グローバル知財戦略フォーラム 2023）](kb/事例/ipl-forum-failure-panel-2023.md)
 - 事例: [テスラの特許開放](kb/事例/tesla-patent-pledge.md)
 - 事例: [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md)
@@ -1108,6 +1131,7 @@
 - 文献: [PatenTEB 2025 特許文書の埋め込みの評価基準](kb/文献/patenteb-2025.md)
 - 文献: [PatentAgentBench 2026 特許実務 8 種での AI エージェントの評価](kb/文献/patentagentbench-2026.md)
 - 文献: [技術マイニングの計量書誌的な総説](kb/文献/technology-mining-review.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
 - データソース: [Google Patents](kb/データソース/google-patents.md)
@@ -1279,7 +1303,7 @@
 - 分析ワークフロー: [研究開発テーマを選ぶ流れ](kb/分析ワークフロー/rd-theme-workflow.md)
 - 分析ワークフロー: [競合の技術戦略を読む流れ](kb/分析ワークフロー/competitor-strategy-workflow.md)
 
-### 知財実務（108 件）
+### 知財実務（109 件）
 
 - 考え方: [So What?／Why So? で事実から示唆へ](kb/考え方/so-what-why-so.md)
 - 考え方: [インテリジェンス・サイクル](kb/考え方/intelligence-cycle.md)
@@ -1369,6 +1393,7 @@
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
 - 文献: [特許分析の研究の総説（World Patent Information 2013）](kb/文献/patent-analysis-review-2013.md)
 - 文献: [特許庁 知財経営の実践に向けたコミュニケーションガイドブック](kb/文献/jpo-ip-business-communication-guide.md)
+- 文献: [特許庁 経営戦略に資する IP ランドスケープ実践ガイドブック（2024）](kb/文献/jpo-ipl-practice-guidebook-2024.md)
 - 文献: [経営戦略に資する知財情報分析・活用に関する調査研究（令和 2 年度）](kb/文献/jpo-ipl-study-2020.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [Espacenet](kb/データソース/espacenet.md)
@@ -1390,7 +1415,7 @@
 - 落とし穴: [譲渡・合併・子会社で出願人が変わる](kb/落とし穴/applicant-change.md)
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 
-### 投資・提携（63 件）
+### 投資・提携（67 件）
 
 - 考え方: [先行指標としての特許と弱いシグナル](kb/考え方/patents-as-leading-indicator.md)
 - 考え方: [特許の数と事業の実態のずれ](kb/考え方/patent-vs-business-reality.md)
@@ -1426,6 +1451,7 @@
 - ユースケース: [知財・無形資産の開示とサステナビリティ](kb/ユースケース/ip-disclosure-esg.md)
 - 事例: [CRISPR-Cas9 の特許をめぐる争い](kb/事例/crispr-patent-dispute.md)
 - 事例: [Cognis の市場と特許の情報による事業機会の探索](kb/事例/cognis-business-opportunity.md)
+- 事例: [INPIT の IP ランドスケープ支援事業（中堅・中小企業と研究機関への公的な分析支援）](kb/事例/inpit-ipl-support-program.md)
 - 事例: [mRNA ワクチンの特許](kb/事例/mrna-vaccine-patents.md)
 - 事例: [グーグルのモトローラ・モビリティ買収と特許](kb/事例/google-motorola-acquisition.md)
 - 事例: [トヨタの電動化関連特許の無償開放](kb/事例/toyota-electrification-patents-open.md)
@@ -1445,6 +1471,9 @@
 - 分析レポート: [英国知的財産庁 8 つの重点技術の特許ランドスケープ](kb/分析レポート/ukipo-eight-great-technologies.md)
 - 分析レポート: [英国知的財産庁 熱電発電の特許ランドスケープ](kb/分析レポート/ukipo-thermoelectric.md)
 - 文献: [コーポレートガバナンス・コード 2021 年改訂の知財の項](kb/文献/corporate-governance-code-2021.md)
+- 文献: [コーポレートガバナンス・コード 2026 年改訂と知財・無形資産への投資](kb/文献/corporate-governance-code-2026.md)
+- 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
+- 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - データソース: [MedsPaL（医薬品の特許とライセンスの状況のデータベース）](kb/データソース/medspal.md)
 - 落とし穴: [件数は価値ではない](kb/落とし穴/count-is-not-value.md)
@@ -1456,7 +1485,7 @@
 - 分析ワークフロー: [M&A・投資の対象の知財を評価する流れ](kb/分析ワークフロー/ip-due-diligence-workflow.md)
 - 分析ワークフロー: [提携先・共同研究先を探す流れ](kb/分析ワークフロー/partner-search-workflow.md)
 
-### 政策（77 件）
+### 政策（79 件）
 
 - 調査の種類: [技術動向調査](kb/調査の種類/technology-trend-survey.md)
 - 検索技法: [種の特許から機械学習で母集団を広げる（半自動の母集団作り）](kb/検索技法/automated-patent-landscaping.md)
@@ -1525,7 +1554,9 @@
 - 文献: [WIPO オープンソース特許分析マニュアル](kb/文献/wipo-open-source-patent-analytics.md)
 - 文献: [WIPO 特許ランドスケープ報告書作成のガイドライン](kb/文献/wipo-plr-guidelines.md)
 - 文献: [WIPO 特許分析ハンドブック（2022）](kb/文献/wipo-patent-analytics-handbook.md)
+- 文献: [価値創造を加速する知財・無形資産投資・活用のガイダンス（2026）](kb/文献/ip-intangibles-investment-guidance-2026.md)
 - 文献: [学術文献における特許研究の俯瞰](kb/文献/patent-research-academic-overview.md)
+- 文献: [知的財産推進計画 2026 の IP ランドスケープと開示の位置づけ](kb/文献/ip-promotion-plan-2026.md)
 - 文献: [知財・無形資産ガバナンスガイドライン](kb/文献/ip-governance-guideline.md)
 - 文献: [英国知的財産庁の特許データの分析・解釈の手引き](kb/文献/ukipo-patent-guide.md)
 - データソース: [MedsPaL（医薬品の特許とライセンスの状況のデータベース）](kb/データソース/medspal.md)
