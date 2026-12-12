@@ -2,6 +2,11 @@
 
 新しい回を上に足す。
 
+## 2026-12-12 MCP サーバー
+
+- Claude Code・Claude Desktop から使える MCP サーバー（`scripts/mcp_server.py`）を足した。道具は 7 つ（全体・探す・1 件の全文・関係を両方向で・分析ワークフローの手順・手法の早見表・失敗事例）で、どれも読むだけ。項目のファイルが変わると、次の呼び出しで読み直す
+- 要るものを `requirements.txt` にまとめ、README に準備と登録のしかた（Claude Code・Claude Desktop・uv）を書いた
+
 ## 2026-12-08 定期収集（重点: IP ランドスケープ・知財の開示・ガバナンスの事例と制度）
 
 - 新規: ip-intangibles-investment-guidance-2026（価値創造を加速する知財・無形資産投資・活用のガイダンス（2026））

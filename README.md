@@ -52,6 +52,69 @@
 4. ユースケース「IP ランドスケープ」
 5. 落とし穴「件数は価値ではない」
 
+## MCP で使う（Claude から引く）
+
+MCP（Model Context Protocol）のサーバーを入れてある。Claude Code や Claude Desktop に登録すると、会話の中で項目を探し、手法から前提・落とし穴・実例へたどれる。サーバーは手元のパソコンで動き、ネットにはつながない。
+
+### 準備（最初の 1 回）
+
+Python 3.10 以上と Git が要る。
+
+```bash
+git clone https://github.com/muu4649/patent-analysis-kb.git
+cd patent-analysis-kb
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python scripts/mcp_server.py --check
+```
+
+最後の行で「項目 …… 件」「道具 7 個を登録できました」と出れば準備できている。Windows では `python3` を `py`、`.venv/bin/` を `.venv\Scripts\` に読み替える。
+
+### Claude Code に登録する
+
+リポジトリのフォルダで次を実行し、Claude Code を開き直す。`--scope user` を付けると、どのフォルダで開いても使える。`/mcp` で `patent-analysis-kb` がつながっていれば使える。
+
+```bash
+claude mcp add --scope user patent-analysis-kb -- "$PWD/.venv/bin/python" "$PWD/scripts/mcp_server.py"
+```
+
+### Claude Desktop に登録する
+
+設定ファイル（macOS は `~/Library/Application Support/Claude/claude_desktop_config.json`、Windows は `%APPDATA%\Claude\claude_desktop_config.json`）の `mcpServers` に足し、Claude Desktop を開き直す。`/絶対パス/` は、このリポジトリを置いた場所に置き換える（Windows は `.venv\\Scripts\\python.exe`）。
+
+```json
+{
+  "mcpServers": {
+    "patent-analysis-kb": {
+      "command": "/絶対パス/patent-analysis-kb/.venv/bin/python",
+      "args": ["/絶対パス/patent-analysis-kb/scripts/mcp_server.py"]
+    }
+  }
+}
+```
+
+[uv](https://docs.astral.sh/uv/) を使っているなら、仮想環境を作らずに `uv run --script /絶対パス/patent-analysis-kb/scripts/mcp_server.py` を起動の命令にできる（要るものはファイルの先頭に書いてある）。
+
+### 道具
+
+| 道具 | すること |
+|---|---|
+| `pk_overview` | 種類・段階・目的・水準ごとの件数、よく使うタグ、分析ワークフローの一覧。最初に呼ぶ |
+| `pk_search` | 種類・段階・目的・水準・タグ・確認の状態・語で項目を探す |
+| `pk_get_item` | 項目 1 件の全文（出典つき） |
+| `pk_relations` | 項目の関係を両方向で（前提・次に使う・補い合う・代わり・落とし穴・根拠の文献・実例、それを使うワークフロー） |
+| `pk_workflow` | 目的ごとの分析の手順（工程・使う項目・できあがるもの・進む条件） |
+| `pk_methods` | 検索技法・分析手法・指標の早見表（答える問い・向く用途・言えないこと） |
+| `pk_failure_cases` | 特許情報の読み方や使い方を誤った事例と、実例になる落とし穴 |
+
+どの道具も読むだけで、項目を書き換えない。頼み方の例:
+
+- 「patent-analysis-kb で、提携先を探す分析の手順を工程ごとに教えて。各工程の落とし穴も」
+- 「被引用数で特許の価値を測るときに、気をつける落とし穴と根拠の文献は？」
+- 「母集団作成の段階で使う入門の項目を挙げて」
+
+項目は毎週増える。`git pull` すれば、サーバーは次の呼び出しでファイルを読み直す。
+
 ## 更新のしかた
 
 2026 年 11 月から、週 1 回、新しい分析レポート・手法・事例を探して足していく。方針は [collect/README.md](collect/README.md)、記録は [CHANGELOG.md](CHANGELOG.md)。
@@ -80,7 +143,7 @@ scripts/publish.sh "追加: 〇〇"
 開発環境:
 
 ```bash
-uv venv .venv && uv pip install --python .venv/bin/python pyyaml pytest
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt pytest
 .venv/bin/python -m pytest -q
 ```
 
